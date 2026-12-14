@@ -1,0 +1,11 @@
+legacy/** -text
+skills/**/reference.md -text
+reconstruction/** text eol=lf
+reconstruction/**/*.npz binary
+THERMAL-G3_actual_host/vestibular_rebuild/** -text
+THERMAL-G3_actual_host/execution/thermal_g3_q1/** -text
+THERMAL-G3_actual_host/FREEZE_Q1R.* -text
+THERMAL-G3_actual_host/MANIFEST_host_delivery.json -text
+THERMAL-G3_actual_host/native/models/ekv26_linux.osdi binary
+THERMAL-G3_actual_host/native/b1_klu/** -text
+THERMAL-G3_actual_host/native/b1_klu/ngspice binary
