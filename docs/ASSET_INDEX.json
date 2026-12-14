@@ -1,0 +1,2572 @@
+{
+  "version": 1,
+  "base_git": "cfd0540fa4cd28b22ed1d6c81a2a9cfa8de69c53",
+  "archive_sha256": {
+    "cell-cc (21).zip": "d8d94bf1113d529966a2938b99806f552caac07a547ef5c61f37368bb764d0f0",
+    "tss.zip": "577a2b29556d85ca5204b348402c33e493e93e86475ca9fc3ac4493b60388302",
+    "cholla-palo-verde.zip": "c49e1623a3d0e3b14e6da4d40655d408ecaca6a3bdcb5cc496e5438603db33d8"
+  },
+  "original_sources": {
+    "legacy/governance/__init__.py": {
+      "archive": "cell-cc (21).zip",
+      "member": "governance/__init__.py",
+      "sha256": "9b3e4414097cb8bbb9f714083895eef409dbe93b815c72a53036bc93b33b1839"
+    },
+    "legacy/governance/adjudicator.py": {
+      "archive": "cell-cc (21).zip",
+      "member": "governance/adjudicator.py",
+      "sha256": "bca24dce9bf93f6d3341eaf49e5ad752a8a7833309b6657281eecac0e533ac05"
+    },
+    "legacy/governance/fuse.py": {
+      "archive": "cell-cc (21).zip",
+      "member": "governance/fuse.py",
+      "sha256": "8248df84558c47a413e61508e0d294fa6acc9896418db7fcf6101604e51241d8"
+    },
+    "legacy/governance/ledger.py": {
+      "archive": "cell-cc (21).zip",
+      "member": "governance/ledger.py",
+      "sha256": "3b807a8495e2aafdf5c430afd5c3c4661f30025d15694c200d59f890636fb956"
+    },
+    "legacy/governance/math_candidate.py": {
+      "archive": "cell-cc (21).zip",
+      "member": "governance/math_candidate.py",
+      "sha256": "4dc1c3a89b304373838d1ec6af0736eb88bd5abbf9be79735d8b8603565fca70"
+    },
+    "legacy/governance/modeler.py": {
+      "archive": "cell-cc (21).zip",
+      "member": "governance/modeler.py",
+      "sha256": "6c03071a5924cf3ec3aebad82300b456c6c12dea3680b949930603d16018ec0f"
+    },
+    "legacy/governance/validator.py": {
+      "archive": "cell-cc (21).zip",
+      "member": "governance/validator.py",
+      "sha256": "33017148f9b4db213e692094bdc0cfba336fec3991e4244b738cee83c0050eda"
+    },
+    "legacy/nexus_v1/RULES.md": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/RULES.md",
+      "sha256": "b9051b7f04b87cfc45bcbb34fef4369d6297182905d8478b6de5376dac9d3ff2"
+    },
+    "legacy/nexus_v1/RULES_METRIC_COMPATIBILITY.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/RULES_METRIC_COMPATIBILITY.py",
+      "sha256": "e1cd1d3af0d1c4a9d8b9a9040a83c604b419ebb56a734a9f2b2cb7a6095685a4"
+    },
+    "legacy/nexus_v1/RULES_STRUCTURAL_COMPUTATION.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/RULES_STRUCTURAL_COMPUTATION.py",
+      "sha256": "a215907a1ef3f9ad3de0ff37538247b82fdf428306f487a9b109bee9be1481a6"
+    },
+    "legacy/nexus_v1/__init__.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/__init__.py",
+      "sha256": "bae2454b7f4e47817a86d329654fd2d5960202e0972c934100f7f9aaa3e1a185"
+    },
+    "legacy/nexus_v1/_feeding_diagnostic.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/_feeding_diagnostic.py",
+      "sha256": "b05be57fd4102102b104f2a2274680404ac8036ffc11b4e9da9686828c309c9c"
+    },
+    "legacy/nexus_v1/_feeding_verify.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/_feeding_verify.py",
+      "sha256": "427e39b61d11a4b4dcfebd0cf35d481c25c07a81f3ad5f2a6a5aedf14e41c2db"
+    },
+    "legacy/nexus_v1/circuit/__init__.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/circuit/__init__.py",
+      "sha256": "c26bdaeffb236bc6738a07b909d097782076764595f0b6210c14c0e1712b41fb"
+    },
+    "legacy/nexus_v1/circuit/bundle.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/circuit/bundle.py",
+      "sha256": "bca4b2d177c43d8427c37264158424648b6984de63426d4caa279c80463edbac"
+    },
+    "legacy/nexus_v1/circuit/bundle_v2.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/circuit/bundle_v2.py",
+      "sha256": "f1267e46de48c0fcc6885ee0cd8a256437d063145864026c27a40d7c9d9a6dc7"
+    },
+    "legacy/nexus_v1/circuit/circulation.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/circuit/circulation.py",
+      "sha256": "7560d5922bb1bb02bfc4ea14cf20f911a0e1dcaf49b598726b873e95f9f5ac4f"
+    },
+    "legacy/nexus_v1/circuit/decision_adapter.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/circuit/decision_adapter.py",
+      "sha256": "cb2ee023a04e8d001483fa0d73bd4c6a37bca870a0f95abb1fdc2f1dddd6072d"
+    },
+    "legacy/nexus_v1/circuit/gain_mod_adapter.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/circuit/gain_mod_adapter.py",
+      "sha256": "550a2b24510d5ddd2c49bf9b0af01b94e8bd00d8159aebb5f8be9ed42044f9f8"
+    },
+    "legacy/nexus_v1/circuit/hebbian.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/circuit/hebbian.py",
+      "sha256": "ea114618ffac0e3b882b144d77162f018235bfc871e01840eb176a64d7a6defb"
+    },
+    "legacy/nexus_v1/circuit/motor_decision.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/circuit/motor_decision.py",
+      "sha256": "8ac152e30035cae68c24a686e4f64e22c25bc35d548e461fc59a368b6c3fe8e4"
+    },
+    "legacy/nexus_v1/circuit/noether_probe.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/circuit/noether_probe.py",
+      "sha256": "835ae8a05a2ddbe68e02bd704c20a6ccacdae09554a3e04b3ab8b56037da7328"
+    },
+    "legacy/nexus_v1/circuit/observer.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/circuit/observer.py",
+      "sha256": "11e361003d312b09d0cfc85318031be785ddf6ecec7bcbf9078e4520544d1be6"
+    },
+    "legacy/nexus_v1/circuit/region_topology.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/circuit/region_topology.py",
+      "sha256": "f3e30874d0f2cc570080a6a6a8d13c243f330766c84ccfc0021901640bc5a97c"
+    },
+    "legacy/nexus_v1/circuit/toprxin_ledger.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/circuit/toprxin_ledger.py",
+      "sha256": "5dcd154c398944caee618230e55f73da0f7f0caa34a12311401cad8fa5bacb8b"
+    },
+    "legacy/nexus_v1/circuit/variant_adapter.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/circuit/variant_adapter.py",
+      "sha256": "b1c39968ffb8cd68ca55486f8a4b26ce6aea528a7cc0fe585217fc19aaebd534"
+    },
+    "legacy/nexus_v1/components/__init__.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/__init__.py",
+      "sha256": "d62b28b44eb6f3551c85571a810d947ec68760dbea5c6c813dc7c0c972bd7469"
+    },
+    "legacy/nexus_v1/components/agc.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/agc.py",
+      "sha256": "300ec913add40a979a6ee25fb5d05a4996c5adcb5de7ff6a84ea20f09fa5bea9"
+    },
+    "legacy/nexus_v1/components/binding.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/binding.py",
+      "sha256": "0e14c70c6f0227a8f34da0bf29dc0f85d8fdf4cba5c4f3e97c78e05b9a25f887"
+    },
+    "legacy/nexus_v1/components/binding_temporal.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/binding_temporal.py",
+      "sha256": "9b385f7b986f56b3913368a2c660d70a45abc42a43076a280f94b759870bb81d"
+    },
+    "legacy/nexus_v1/components/calcium_channel.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/calcium_channel.py",
+      "sha256": "cd23a27f9f8e288a2ba47cd127390ad2003a72484710b8cd17c433cd54405a18"
+    },
+    "legacy/nexus_v1/components/circulation_proportion.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/circulation_proportion.py",
+      "sha256": "447d7d1d482ac487449d5cbdff43ed1d36b49c69dc9cae608b84919bcf586622"
+    },
+    "legacy/nexus_v1/components/compensation.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/compensation.py",
+      "sha256": "2e1e16e7933e62b44287a4be01fb74c13a7bf3dd8df18664b0fb854eeb6d2084"
+    },
+    "legacy/nexus_v1/components/cpg_neuron.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/cpg_neuron.py",
+      "sha256": "d8d4244953a9a3c176a3a7f6ca5cb06939a8b9579528f97ac3d94879390c142d"
+    },
+    "legacy/nexus_v1/components/da_differential_gate.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/da_differential_gate.py",
+      "sha256": "6ae845a004cf94545ad54fcef374be44187161ab7983b91250c7d0d85e6a9e64"
+    },
+    "legacy/nexus_v1/components/damper.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/damper.py",
+      "sha256": "c036c2c76eff70c55f0aad1d446813b544a49b54d146843451ea002f43ad9c8c"
+    },
+    "legacy/nexus_v1/components/digestive_interface.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/digestive_interface.py",
+      "sha256": "14b6be2b81d300eb70c4ddd9de4de8f83ab77a8d9fe53415a3d5af9d3c8e8516"
+    },
+    "legacy/nexus_v1/components/dynamic_thermal_field.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/dynamic_thermal_field.py",
+      "sha256": "c731505a440c855bb2704c99370555fdb5a82958f991869d0742d28758dbf671"
+    },
+    "legacy/nexus_v1/components/ecm.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/ecm.py",
+      "sha256": "ddaabf1c1fa55e0352d24dc57226044853e4bd1ffd0568e741c47614ac736278"
+    },
+    "legacy/nexus_v1/components/energy_store.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/energy_store.py",
+      "sha256": "8bf32ca283128af819c772331cfb72a1e5b77c418590d7a48b3bcf6c03954677"
+    },
+    "legacy/nexus_v1/components/entropy_ledger.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/entropy_ledger.py",
+      "sha256": "1065deebe0148e8e633f36e93681d95b162bb5f075d4816e3757b3d482a2f118"
+    },
+    "legacy/nexus_v1/components/gated_reflex.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/gated_reflex.py",
+      "sha256": "9a387c44026ecdd465fb0b0d6599110f3b9a0d0448d13ba849b411d4ca54010e"
+    },
+    "legacy/nexus_v1/components/graded_potential_relay.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/graded_potential_relay.py",
+      "sha256": "27f50df23b87f136ec58697a83f5e707e7db0fb4ce551a94941fa73d2270b24f"
+    },
+    "legacy/nexus_v1/components/heat_source.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/heat_source.py",
+      "sha256": "5701c5fb2538183883e8b7a1c6ab30131a5fcdcfcfc8fa6faf2df3850a8e7fce"
+    },
+    "legacy/nexus_v1/components/joint_thermal_step_plan.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/joint_thermal_step_plan.py",
+      "sha256": "4efcaaafcc13f2924ed4818d04116b95716a1b54626d6ebb84709408a77d5799"
+    },
+    "legacy/nexus_v1/components/langevin_noise.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/langevin_noise.py",
+      "sha256": "7b2efe5e5affc2e751e0bbf2517185bc45f6612dd9677eb3b5bbc4703810eb5e"
+    },
+    "legacy/nexus_v1/components/modulator.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/modulator.py",
+      "sha256": "2db170c03b440c6bda9427dd189f37dec5251088c6d89bb820ba482d63a82c16"
+    },
+    "legacy/nexus_v1/components/muscle.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/muscle.py",
+      "sha256": "d900a2aee78b4250e74804394d394571185f6fe2652d9e5196cda10f55da4516"
+    },
+    "legacy/nexus_v1/components/ndr.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/ndr.py",
+      "sha256": "0a0ae8c363df6fd4bb2b9be4b7a8f57536319676de4d8cc53132dd4fbf3ec935"
+    },
+    "legacy/nexus_v1/components/neuron.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/neuron.py",
+      "sha256": "0aa526782bc952c349340fee4fa52179cbf2dc5f2151f831f6df1b3cd149d3f7"
+    },
+    "legacy/nexus_v1/components/ordered_excess_thermal_energy_link.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/ordered_excess_thermal_energy_link.py",
+      "sha256": "dc04e0d0f0d6a69e99bb2c3aa42ded1b8acefa7fda699778fed8e6d35a6d9ed2"
+    },
+    "legacy/nexus_v1/components/oscillator.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/oscillator.py",
+      "sha256": "e5ee145bf36222ca526fcf771e598806167ead8483eb8fd357874062bb51a7ee"
+    },
+    "legacy/nexus_v1/components/physical_constants.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/physical_constants.py",
+      "sha256": "6f9d47e1c0e9eb5aed715d11d1abcdd2c6ba2c117bf41e291b1e9388fb5dc95b"
+    },
+    "legacy/nexus_v1/components/router.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/router.py",
+      "sha256": "08568e3d12eb43756818f8ad5c61f4ff91795771b5d2c9cc3829d239a6b9ad8c"
+    },
+    "legacy/nexus_v1/components/semiconductor.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/semiconductor.py",
+      "sha256": "fc6eb11b02c3274856976e856918dc96f87f93be76e65bb92b631359b2161690"
+    },
+    "legacy/nexus_v1/components/shadow_sandbox.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/shadow_sandbox.py",
+      "sha256": "8c0d3eb71d122c7dae24d23e8d4ad9197a57829979f0b6e6d9417d8689fd56ba"
+    },
+    "legacy/nexus_v1/components/skin_network.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/skin_network.py",
+      "sha256": "f3ac683f6e5b28737e2501f7755bde4fee13b3ff75581c3225760ef54d9ed135"
+    },
+    "legacy/nexus_v1/components/skin_thermal_contact.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/skin_thermal_contact.py",
+      "sha256": "190933ec2446d601dad316485094ed47a0e940bc728d841072864d893b333fc4"
+    },
+    "legacy/nexus_v1/components/skin_three_point.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/skin_three_point.py",
+      "sha256": "407792ced67c60a2dd178bb650ba268f6d455635d8a929721f14a3d8719b26ee"
+    },
+    "legacy/nexus_v1/components/spinal_reflex.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/spinal_reflex.py",
+      "sha256": "8bc0adacc33d91d6652055caefb224c5c0c3213b13f571829e1ad318d20f675f"
+    },
+    "legacy/nexus_v1/components/structural_address.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/structural_address.py",
+      "sha256": "2ecd40c543fca8be30847d4850ebf7a19b52a4580ad69f5bf79dbaff4c163f28"
+    },
+    "legacy/nexus_v1/components/temporal_coupler.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/temporal_coupler.py",
+      "sha256": "6d4e49b3634b2b2620130fae34a73e59d7fad449070f0cb3c7046746dfe41fa9"
+    },
+    "legacy/nexus_v1/components/thermal_membrane.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/thermal_membrane.py",
+      "sha256": "32021527d406ffd7320c9a0913a93d9a0bcfbea3408f9024e02d733a6d8515b2"
+    },
+    "legacy/nexus_v1/components/thermal_mouth.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/thermal_mouth.py",
+      "sha256": "edbd377909ab3ff8dde950a4e8f78f6d7fbd48c1d330b24609fe045092a9a96d"
+    },
+    "legacy/nexus_v1/components/thermal_source_coupling.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/thermal_source_coupling.py",
+      "sha256": "07dba00a49bf748ef443e1b911caa387981ac0faaa44eace9ea2a05c5f462c25"
+    },
+    "legacy/nexus_v1/components/thermal_transport_plan.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/thermal_transport_plan.py",
+      "sha256": "9485b7f7f1386bf389b0eebd1c650ea4a8f207c7bbccb10e94edafc209dbe3a4"
+    },
+    "legacy/nexus_v1/components/vascular.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/vascular.py",
+      "sha256": "9ae3a3261a0ce8bf4685b2f3ff74ce387fd0c0d446f68ff9cde531fa57ccf593"
+    },
+    "legacy/nexus_v1/components/vital_oscillator.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/vital_oscillator.py",
+      "sha256": "6f8d064b4a28f485bfc833cb8b94f84967663ebebd49610ca6b84eec2b6370fd"
+    },
+    "legacy/nexus_v1/components/world.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/world.py",
+      "sha256": "1eb28c76be2ca8e0ecff830b70437a375252e22cb8b64c0dde942211b4903c45"
+    },
+    "legacy/nexus_v1/components/yolk_sac.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/components/yolk_sac.py",
+      "sha256": "b96e03c57297760dc2b1122c209ed1ce9f3ee8d1c51115f4085abece86c5e97e"
+    },
+    "legacy/nexus_v1/diag.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/diag.py",
+      "sha256": "711bc2d6ffba62e20b0600fc40ece9bfd95026c6a9d357482eb6d1f44162c8f0"
+    },
+    "legacy/nexus_v1/docs/registry.json": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/docs/registry.json",
+      "sha256": "ce58613256b8deb92910e20e03aec0cb8f757ea42827d02e2456ee6502563702"
+    },
+    "legacy/nexus_v1/exp_L2_09_sweep.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/exp_L2_09_sweep.py",
+      "sha256": "c4748f5184e998e405a827d6a0236731a3115d97daf984962aa96a268177b0e2"
+    },
+    "legacy/nexus_v1/exp_L2_screening.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/exp_L2_screening.py",
+      "sha256": "8e53eaff63bd6a8f3d1a4a94f383d1901d35431233fba73624ad8460c97f37d9"
+    },
+    "legacy/nexus_v1/ledger/__init__.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/ledger/__init__.py",
+      "sha256": "e843203ec3405e7ef694d4d29a9f9e15dc7841e3d294b4bd71829bb778baa5bb"
+    },
+    "legacy/nexus_v1/ledger/component_registry.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/ledger/component_registry.py",
+      "sha256": "85a3c459cf8dda204bce9211dbc6a2f347c927fb2f96578650eb967f83cd335a"
+    },
+    "legacy/nexus_v1/ledger/energy_ledger.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/ledger/energy_ledger.py",
+      "sha256": "bd85646cb6571ef86294d8ca14821bcb3bfd7e29fed30ffc469dcb575f6f00e8"
+    },
+    "legacy/nexus_v1/ledger/noether_probe.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/ledger/noether_probe.py",
+      "sha256": "7c7a9c5bf2f00b76ada2d30597223384146881d890b6f40050dcbccb2d718952"
+    },
+    "legacy/nexus_v1/ledger/nu_framework_stub.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/ledger/nu_framework_stub.py",
+      "sha256": "bf50e1a7ab2273e99f4662add48bf5a6d8670bad4f1b9910adc28354782733d3"
+    },
+    "legacy/nexus_v1/ledger/nu_probe.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/ledger/nu_probe.py",
+      "sha256": "71d5559ff6fd86acc7ca986ba00c4c9cf57e25cd6444d599b3793df3d4c748f3"
+    },
+    "legacy/nexus_v1/ledger/signal_path_audit.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/ledger/signal_path_audit.py",
+      "sha256": "7224909da15342f01f36a00c82cc8eefdfab398e4d26785a2199e69b1f5a7846"
+    },
+    "legacy/nexus_v1/ledger/structural.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/ledger/structural.py",
+      "sha256": "bed9ff9877905aa5f9f71740d020bea6560dd8e81ab63a6849dbe9a09f5f7ac4"
+    },
+    "legacy/nexus_v1/ledger/toprxin.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/ledger/toprxin.py",
+      "sha256": "d8ff10aa797917461aa1890577e3a7df4ba45905d6729e114b668b0c614c0c50"
+    },
+    "legacy/nexus_v1/ledger/weight_entropy.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/ledger/weight_entropy.py",
+      "sha256": "fd74784fdbcc96f096c6abdf48c442cea5882a782955c268fa0aad717045b896"
+    },
+    "legacy/nexus_v1/probe_shadow.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/probe_shadow.py",
+      "sha256": "999567ae8af97262beda677900930fb0884984f4e65c90f0d730f1d07614be22"
+    },
+    "legacy/nexus_v1/run_audit.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/run_audit.py",
+      "sha256": "92dc05a6f4d1c3effa3943a22e95ab9ed9e8ca95061065daf692c7d15fd423f9"
+    },
+    "legacy/nexus_v1/run_contracts.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/run_contracts.py",
+      "sha256": "575972cf6740771969bd33edfff64ebc64082bb682ab02b33e8d2eab2f56d921"
+    },
+    "legacy/nexus_v1/run_full_audit.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/run_full_audit.py",
+      "sha256": "39816664d39ae76632aa1b855ef5d8f8b1b0d20f37c59fe79cc4afec7214879a"
+    },
+    "legacy/nexus_v1/run_test.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/run_test.py",
+      "sha256": "a45e09053befaaeaeb912e5b5c88c1e9c1d1cc635fb2e51bbc533d44e9488ee8"
+    },
+    "legacy/nexus_v1/run_variant_contracts.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/run_variant_contracts.py",
+      "sha256": "9beb98baacd782f3d75885fdc83619e5a38c7cf40bf2700e85a247cda7a68f4f"
+    },
+    "legacy/nexus_v1/somatosensory/__init__.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/somatosensory/__init__.py",
+      "sha256": "75060cc6c62f8c6cb525f3e4b9da9ac65f227ae00fcd5ef2b8b30045f8d429f4"
+    },
+    "legacy/nexus_v1/somatosensory/chain.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/somatosensory/chain.py",
+      "sha256": "993e7ba41555b0bc9a722586eb638120dc7047cccbd8238048cb97aec5ab5635"
+    },
+    "legacy/nexus_v1/somatosensory/transducer_neurons.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/somatosensory/transducer_neurons.py",
+      "sha256": "9d48afb1bfde9a6fa5d43c5817e5c66f2ddc55ab4d688b1ee4bb7ce9a25b71e4"
+    },
+    "legacy/nexus_v1/tests/__init__.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/__init__.py",
+      "sha256": "dda2d7cc7e9b18ed9f6915506a360cbe5fd4944a272b6119a27358175c51b382"
+    },
+    "legacy/nexus_v1/tests/_calib_omega_xi_pretrace.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/_calib_omega_xi_pretrace.py",
+      "sha256": "b1d21205a71d9e7a8c52d3230683053724fd86ec8b85f0eb208355146e4f8856"
+    },
+    "legacy/nexus_v1/tests/_calib_t3_path_ab.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/_calib_t3_path_ab.py",
+      "sha256": "3d5521ae174179f289deab00f1bd80561c4e3a5c42c22fef9cd61cb768621206"
+    },
+    "legacy/nexus_v1/tests/_diag_t3_c1_bundle_readout.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/_diag_t3_c1_bundle_readout.py",
+      "sha256": "8027f6c4c084c2f0d2de4edcaab55c0e640a9e0ed6e3ab915e46b05be60792cf"
+    },
+    "legacy/nexus_v1/tests/_diag_t3_c1_dynamic_ratio.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/_diag_t3_c1_dynamic_ratio.py",
+      "sha256": "af3efb963ccd5e6bbc06f9ee03a37f9bbd3d4dc5f83d1b7766ed1ff0a2bbd87a"
+    },
+    "legacy/nexus_v1/tests/_val_20k_both_fixes.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/_val_20k_both_fixes.py",
+      "sha256": "e60ce29e00699f9c639d8f114853817ec92bb14e44751764d7176bd9a4e16ee3"
+    },
+    "legacy/nexus_v1/tests/diag_agc_validation.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/diag_agc_validation.py",
+      "sha256": "310e86f6b4c8657eb31a4f57ed1ecd867014d8df7b84cb7107ef0eb26616c3e3"
+    },
+    "legacy/nexus_v1/tests/diag_bundle_audit.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/diag_bundle_audit.py",
+      "sha256": "224ca433d24b87748d24bfbc358249ca49eafc5834a904f3996448eae20aaeb6"
+    },
+    "legacy/nexus_v1/tests/diag_drain_breakdown.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/diag_drain_breakdown.py",
+      "sha256": "f76e4550a5c5e8068c43d6b0ab5c4653c0da50401543dba8eeb3666fbca7eab2"
+    },
+    "legacy/nexus_v1/tests/diag_energy_budget.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/diag_energy_budget.py",
+      "sha256": "ae953e4a86591ab208ac55fa57c84daf0516a9200ef4ac87df661f64692533c6"
+    },
+    "legacy/nexus_v1/tests/diag_energy_drain.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/diag_energy_drain.py",
+      "sha256": "28067507f5bc064236bd80e56a5987548b66430dcbaca6ec8a8eb37b404eb206"
+    },
+    "legacy/nexus_v1/tests/diag_integration_filter_phase3.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/diag_integration_filter_phase3.py",
+      "sha256": "d4784f67b66a7a12e3bdc8c1a21aa1938f5935888ce48b2cffe1b7673b364321"
+    },
+    "legacy/nexus_v1/tests/diag_long_term_evolution.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/diag_long_term_evolution.py",
+      "sha256": "1debf58380cdfb406f9e48d5cc49657ed453dfe1f77ff52fb0e9be86833c0b96"
+    },
+    "legacy/nexus_v1/tests/diag_metabolic_wall.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/diag_metabolic_wall.py",
+      "sha256": "69281707bff8a86b2cae56b64b27ecd2aeda9fee80e135bb0994c282fbc36926"
+    },
+    "legacy/nexus_v1/tests/diag_noci_sensitivity.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/diag_noci_sensitivity.py",
+      "sha256": "5b59bb089048f558ceb06eae6ff6e9be6e80910a7793e75e90936265d4f4dd87"
+    },
+    "legacy/nexus_v1/tests/diag_position_vs_feed.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/diag_position_vs_feed.py",
+      "sha256": "a630807641f32ec123e8fa71dbe9c5bc09b98dbb284743984c80e2ccbd140b9c"
+    },
+    "legacy/nexus_v1/tests/diag_soma_drive.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/diag_soma_drive.py",
+      "sha256": "6fc1ec6ab56e81a6bc81aafbcf8009f8c7a289b4edc925599b4cf88dd6970890"
+    },
+    "legacy/nexus_v1/tests/diag_step2_satiety_vss.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/diag_step2_satiety_vss.py",
+      "sha256": "4855d1b4507a9f19d805490638dcc5f539b19d55c30c788db9d09b071aa79907"
+    },
+    "legacy/nexus_v1/tests/diag_step4_r1pre_energy.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/diag_step4_r1pre_energy.py",
+      "sha256": "719c6f6a40aeb214139acab6b6d863b1ee4506e596f6de92d1196a8f45925f50"
+    },
+    "legacy/nexus_v1/tests/diag_step5_r2pre_phasic_baseline.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/diag_step5_r2pre_phasic_baseline.py",
+      "sha256": "95c1ff953aa000bf9689ec00fd5b43d6a1b2b65da7bcb6692c9ea53eb474ca27"
+    },
+    "legacy/nexus_v1/tests/diag_t022_cpc.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/diag_t022_cpc.py",
+      "sha256": "7246a090754288e1ed049ba99efacfe99d35aa98599c1db2a9a8d39c6abf7e3a"
+    },
+    "legacy/nexus_v1/tests/diag_t024_vestibular_n3.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/diag_t024_vestibular_n3.py",
+      "sha256": "47858054a982ae1d74a4a4f66ae136066d845bfc94fee217563ab833537d8400"
+    },
+    "legacy/nexus_v1/tests/diag_thermal_gradient.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/diag_thermal_gradient.py",
+      "sha256": "ef8f70245164cfd02ae56e5f4665d87210fa00ed710e952dca2bccd5728ff9f6"
+    },
+    "legacy/nexus_v1/tests/diag_v8_200k.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/diag_v8_200k.py",
+      "sha256": "7697b4361ba5d0cc797f2f00629f12f2e16b11ccd2ae4002c87d61d50d77cbfb"
+    },
+    "legacy/nexus_v1/tests/diag_world2_physics.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/diag_world2_physics.py",
+      "sha256": "4ccd9d7e1d37ff1d9f55fb8ef8c4b0f53cd9e531f6a03e1e997c1c23fa787ce6"
+    },
+    "legacy/nexus_v1/tests/exp_023_500k.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_023_500k.py",
+      "sha256": "486280aa27d588f5f03f17826bb20fe8ac20031f1c29ecb2c7546b5d9bb49be9"
+    },
+    "legacy/nexus_v1/tests/exp_500k_rc4_validation.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_500k_rc4_validation.py",
+      "sha256": "1e10782b1ac29b1a4ae877683209f4b1a009584dd1b1932751c4c7fe5181c488"
+    },
+    "legacy/nexus_v1/tests/exp_P2A1b_1_skin_output_distribution.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_P2A1b_1_skin_output_distribution.py",
+      "sha256": "f8cfb0dc7512d7a5384ef72d35f19f8ef88f80bc704b7e4b4492386ef91ab3c5"
+    },
+    "legacy/nexus_v1/tests/exp_T039b_fraud_validation_p0.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T039b_fraud_validation_p0.py",
+      "sha256": "f46a7330245d3795eb926ee8ce863b0a9e0475c02c3f68b76add30f063a2f0a2"
+    },
+    "legacy/nexus_v1/tests/exp_T054_fraud_validation.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T054_fraud_validation.py",
+      "sha256": "d7c206318234f86a6d54810891fb895132ccb1fac57fbdf491dbd4a4c1f7e511"
+    },
+    "legacy/nexus_v1/tests/exp_T055_coldzone.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T055_coldzone.py",
+      "sha256": "aa4f88d4c1cb3fc7fcdaa394a90bd9351529945840173fa37adb894c690ac792"
+    },
+    "legacy/nexus_v1/tests/exp_T056_first_contact.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T056_first_contact.py",
+      "sha256": "af37b3a20b95ddfaedaae1e05c79427e7f1d66589e95d9d02dec5b2dbf8843f5"
+    },
+    "legacy/nexus_v1/tests/exp_T057_200k_longrun.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T057_200k_longrun.py",
+      "sha256": "d89f67eb4deb23b42b4abd53aac50825e2ad7364f4ebf700a136d56a6fd177cf"
+    },
+    "legacy/nexus_v1/tests/exp_T060_new_metrics_baseline.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T060_new_metrics_baseline.py",
+      "sha256": "e8108b6019404b612c626b9e15a48f1399ea23dacd5665b3412f068dc98d0661"
+    },
+    "legacy/nexus_v1/tests/exp_T061_vestibular_ablation.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T061_vestibular_ablation.py",
+      "sha256": "11ff1e28c78cf9b78780e79a727acabf3184a16e24cf033854de4587f313ce7b"
+    },
+    "legacy/nexus_v1/tests/exp_T062_200k_new_metrics.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T062_200k_new_metrics.py",
+      "sha256": "af1d0d11012026a091a9fadce360bafe7189f47356079cb83213809d3df909db"
+    },
+    "legacy/nexus_v1/tests/exp_T063_dual_heat_source.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T063_dual_heat_source.py",
+      "sha256": "309df36a8677332823ff55e9e7dc37ad9fbdbe29194eba6e85ac63f8e22f2558"
+    },
+    "legacy/nexus_v1/tests/exp_T064_bmr_validation.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T064_bmr_validation.py",
+      "sha256": "11c73ea556a27dd7f9c9ba66187e37928eb0ada9e239cad592ae8afbf174f452"
+    },
+    "legacy/nexus_v1/tests/exp_T065_heat_source_teleport.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T065_heat_source_teleport.py",
+      "sha256": "9508c0cf2d597ca523ec0e41aa2fc75992628cd04b4ef4130bfe6a3b8449ca57"
+    },
+    "legacy/nexus_v1/tests/exp_T066_mirror_geometry.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T066_mirror_geometry.py",
+      "sha256": "89fa8ab89ae47b082fc5562ea57fd4a2ae592a40040df4a843b1cb81ffab2bec"
+    },
+    "legacy/nexus_v1/tests/exp_T067_crosswire_reversal.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T067_crosswire_reversal.py",
+      "sha256": "e08ad87fa129b7be9ed5f6023d3d60777fbcce888d51b6e8170e813829e97641"
+    },
+    "legacy/nexus_v1/tests/exp_T070_eta_validation.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T070_eta_validation.py",
+      "sha256": "54c38a5cca119276a076d3e89c6f21bf04620f79504d239367993349df450e58"
+    },
+    "legacy/nexus_v1/tests/exp_T071_fixA_step3.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T071_fixA_step3.py",
+      "sha256": "66f29cccbbc3785dfb4f7c29aa7a759cecfe69de304740c2b92add679c2148be"
+    },
+    "legacy/nexus_v1/tests/exp_T071_fixA_step4.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T071_fixA_step4.py",
+      "sha256": "5ddbc188d3366a379ed372618dc56aac2abbca89367375d051e04d0d169c59cd"
+    },
+    "legacy/nexus_v1/tests/exp_T071_stdp_circuit_trace.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T071_stdp_circuit_trace.py",
+      "sha256": "fcec5d1c16ebcaccd645117e76061f8fcae3d88c9a08b03d4f91c67b47f29f5b"
+    },
+    "legacy/nexus_v1/tests/exp_T072_heat_source_vanish.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T072_heat_source_vanish.py",
+      "sha256": "7b24a5f08ca78596a4784ed4fabcb9853a98c6015223fa7ed4123c3d1d5f9997"
+    },
+    "legacy/nexus_v1/tests/exp_T072b_cold_period_retention.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T072b_cold_period_retention.py",
+      "sha256": "78ea22cf66187786418a60b5efad63656ac9ebf618bc728e517e6d6f497ca97d"
+    },
+    "legacy/nexus_v1/tests/exp_T073_p0_weight_retention.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T073_p0_weight_retention.py",
+      "sha256": "b82e607ea22c5e6052d0a6ab1b601bd3852096942e0b4f47da6555ffdaa8dd4d"
+    },
+    "legacy/nexus_v1/tests/exp_T074_interface_calibration.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T074_interface_calibration.py",
+      "sha256": "fcba2e2c8ab4689c8feb9765681788d1ff1dcb42ce371ba1ff516068c436d6e8"
+    },
+    "legacy/nexus_v1/tests/exp_T075_friction_noci_calibration.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T075_friction_noci_calibration.py",
+      "sha256": "3386967132f1424bb8703f5e6995da4a8606e14fcc6900db3a409299f55ce227"
+    },
+    "legacy/nexus_v1/tests/exp_T076a_canal_gain_calibration.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T076a_canal_gain_calibration.py",
+      "sha256": "7d19c2d8a3626482114adf72abb5df3cfac14518a909f2d22400918c856ef719"
+    },
+    "legacy/nexus_v1/tests/exp_T076b_rotation_activation.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T076b_rotation_activation.py",
+      "sha256": "84b7b483992674d1bfefe99a605a14d740e20347d0639fe636a5675cbc79e05a"
+    },
+    "legacy/nexus_v1/tests/exp_T078_wcw_trace.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T078_wcw_trace.py",
+      "sha256": "f181d0fb1d52b494feef4aa3a0cbd8fb11c82eeba2fe428b4f40eef84c1372f5"
+    },
+    "legacy/nexus_v1/tests/exp_T080_decision_shadow.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T080_decision_shadow.py",
+      "sha256": "d1fc42a5780f3f7face88ba375f41ce02ac4a19ed9f04dadd6e57b13660d09a7"
+    },
+    "legacy/nexus_v1/tests/exp_T081_fsm_convergence.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T081_fsm_convergence.py",
+      "sha256": "410afa0de9270e9b397e61664d2eb0a69f8ec8801a34028b30c3dfd987842ab9"
+    },
+    "legacy/nexus_v1/tests/exp_T082_motor_connect.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T082_motor_connect.py",
+      "sha256": "3b3ed2c3d5fa8f1185609d15ae6f6a36549722a559699310685b90ff4b4db722"
+    },
+    "legacy/nexus_v1/tests/exp_T083_da_reversibility.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T083_da_reversibility.py",
+      "sha256": "6ad9bcf3f18aaa499860448ab771fc157506964763f4337ad14dfcff19a5a2cc"
+    },
+    "legacy/nexus_v1/tests/exp_T084_T085_smoke.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T084_T085_smoke.py",
+      "sha256": "5ed83d961e2e55f30c23623572145f268dbaf575fd16d8e8ed559237f2daf3bb"
+    },
+    "legacy/nexus_v1/tests/exp_T084_da_source_breakdown.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T084_da_source_breakdown.py",
+      "sha256": "9a4a5d73dbaad70da313bc0980ad8ca50be676f0c0204e2cbccf68ab1b97ae3c"
+    },
+    "legacy/nexus_v1/tests/exp_T088_da_rpe_signature.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T088_da_rpe_signature.py",
+      "sha256": "f3eea997717e7a812b3a9de768e228af03cff0ddd1576babc8c0627487166fb4"
+    },
+    "legacy/nexus_v1/tests/exp_T089_thermotaxis_preservation.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T089_thermotaxis_preservation.py",
+      "sha256": "c07b721d114b3c3f28506a439d5f304652b5fed22e2f261d5a4e6ba0f6822418"
+    },
+    "legacy/nexus_v1/tests/exp_T090_gain_mod_mve.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_T090_gain_mod_mve.py",
+      "sha256": "ff0bd4d623e8f17db62c4c6634a5f99854f5301b08240e9b4a93a39176fe697a"
+    },
+    "legacy/nexus_v1/tests/exp_b0_200k_baseline.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_b0_200k_baseline.py",
+      "sha256": "999574d08b696354d121414ed6d75be88b8c95b6bc051129adb3df391156d59a"
+    },
+    "legacy/nexus_v1/tests/exp_baseline_500k_clean.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_baseline_500k_clean.py",
+      "sha256": "ef496cef2de526041459b3b99d2aabe8014952bac5f614e907a678ac2644a7dc"
+    },
+    "legacy/nexus_v1/tests/exp_calibrate_gain.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_calibrate_gain.py",
+      "sha256": "b3e932b9eca162c16a439415283455c2f04b89d8b484020140e0635e02ecd495"
+    },
+    "legacy/nexus_v1/tests/exp_dual_source_200k.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_dual_source_200k.py",
+      "sha256": "826cf962f9158db7ee791aa1c01431ab5855b147aeb7a3d78f7b104c9b2575e7"
+    },
+    "legacy/nexus_v1/tests/exp_dual_source_long_run.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_dual_source_long_run.py",
+      "sha256": "0e181c151500a2e9e9ae5231fd9869b856dcb3083714c33175ec70cd73786070"
+    },
+    "legacy/nexus_v1/tests/exp_fix004_validation.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_fix004_validation.py",
+      "sha256": "d2d77a6a579d2f08079ad7f58bb7651476bcf57743d76a69b567514e4894f29d"
+    },
+    "legacy/nexus_v1/tests/exp_hc016_200k_longrun.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_hc016_200k_longrun.py",
+      "sha256": "1c945c56dc53cb32f866961da26cb68709f63773487b6221b4467ec2499cd42a"
+    },
+    "legacy/nexus_v1/tests/exp_hc016_lateral_100k.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_hc016_lateral_100k.py",
+      "sha256": "aaae8db9ec1361f5e48d25eeec5e589d8fb24bb3b40794d928bcc6f1e841682c"
+    },
+    "legacy/nexus_v1/tests/exp_nu_probe_smoke.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_nu_probe_smoke.py",
+      "sha256": "c1c95d3ce76af888e7ffbdaac04780bfe4f1b3124818a0e260e491d2a57ab57e"
+    },
+    "legacy/nexus_v1/tests/exp_p3_100k_pushpull.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_p3_100k_pushpull.py",
+      "sha256": "769a9729225cb69a133a65bbb8b10d85361414f24bab4ac1c012e8e459c1cd33"
+    },
+    "legacy/nexus_v1/tests/exp_phase3_1M.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_phase3_1M.py",
+      "sha256": "99c5eeaa4c09997661229a448acb5261a88ca370b76a1fd1f2c5f9ff5e930f76"
+    },
+    "legacy/nexus_v1/tests/exp_phase3_multi_vent.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_phase3_multi_vent.py",
+      "sha256": "0cf7118e695e7c4a2e6563d2c4b3b3e914e7f82dc01204dec3be92e8df5b826e"
+    },
+    "legacy/nexus_v1/tests/exp_phase4_directional.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_phase4_directional.py",
+      "sha256": "0322b971a8332d156c9466c5493fc3953282388a686333d3ebfbb2c23f4f553c"
+    },
+    "legacy/nexus_v1/tests/exp_phase4b_physical_fix.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_phase4b_physical_fix.py",
+      "sha256": "11ea91576d75198ad08a88f8d03ea32961bbd002df281b62724b1df61c7953de"
+    },
+    "legacy/nexus_v1/tests/exp_phase4c_da_directional.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_phase4c_da_directional.py",
+      "sha256": "eabf0c81a54b6c11d8589154fc5ef4966d280e8e391dfed7e376b60e091c3c0a"
+    },
+    "legacy/nexus_v1/tests/exp_phase5_directional.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_phase5_directional.py",
+      "sha256": "1561416a6fd7311d827cd822aa177b741fd425270745d24b461f868ccdc01a3d"
+    },
+    "legacy/nexus_v1/tests/exp_phase5_routeA_scan.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_phase5_routeA_scan.py",
+      "sha256": "3a0674386020cd6dab0ea71c0b86d097e66f985d7957e4c7266db7f0b2fbe41c"
+    },
+    "legacy/nexus_v1/tests/exp_phase5_routeB_probe.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_phase5_routeB_probe.py",
+      "sha256": "cfa17c30b0d49e99117106d20befd1570771970d415a0acf4179ad86cb3065e6"
+    },
+    "legacy/nexus_v1/tests/exp_phase5_v2_main.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_phase5_v2_main.py",
+      "sha256": "11eaa8b31ccf74ddf4fa2ccc2642e40017671ecaaeea9a6f35bcd4cac00dc839"
+    },
+    "legacy/nexus_v1/tests/exp_phase5_v2_probe.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_phase5_v2_probe.py",
+      "sha256": "31adf250556071580bbadcde62b60a3dc8b9bebab3f601fdc8a090b39b3cc6cb"
+    },
+    "legacy/nexus_v1/tests/exp_phase5_v3_probe.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_phase5_v3_probe.py",
+      "sha256": "fe8fb56247d9e8c2aa4d94d2851ff55c67fa72d580ac06f1ae51eb71a782954c"
+    },
+    "legacy/nexus_v1/tests/exp_phase6_dr2correct_main.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_phase6_dr2correct_main.py",
+      "sha256": "490e20508b3d38a9c12ddce63b0a4abd4a7752b4096a96d584dfc1c198119d77"
+    },
+    "legacy/nexus_v1/tests/exp_phase6_p0_main.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_phase6_p0_main.py",
+      "sha256": "5d34f53be3bbd22277a30b07413fe4d528b72ca2ee3486d007057ce473b7685e"
+    },
+    "legacy/nexus_v1/tests/exp_phase6_p0_probe.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_phase6_p0_probe.py",
+      "sha256": "a2fcd9e6bb7179850cee975691dce8636daa0efdd15bcb21b5789c458cc45843"
+    },
+    "legacy/nexus_v1/tests/exp_phase7_6of6.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_phase7_6of6.py",
+      "sha256": "fc05c1fb55366aa110d2f781d61413ffa8e90ee52d66bffb2475439ace65ac20"
+    },
+    "legacy/nexus_v1/tests/exp_phase8_dual_source.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_phase8_dual_source.py",
+      "sha256": "d292cfeac60f2a71ec62a8956c9b2b3618a0955eff1f80a014a1ecdce68c01ac"
+    },
+    "legacy/nexus_v1/tests/exp_t032_200k_satiety_yaw.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_t032_200k_satiety_yaw.py",
+      "sha256": "e0ac948741e98d00e7a1202f5bd493c5c0bf608a35902745615902e7e434eb1b"
+    },
+    "legacy/nexus_v1/tests/exp_t033_50k_p0_verify.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_t033_50k_p0_verify.py",
+      "sha256": "bcb70b3b1b8338a3cc248783be892898814af32047deb9c91f31fb8ae047283a"
+    },
+    "legacy/nexus_v1/tests/exp_t034_cold_zone_bmr.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_t034_cold_zone_bmr.py",
+      "sha256": "6d6076bd68c18c5650ba3ced849771e796c3d657e9b3c0cc58c9bc7532148ab8"
+    },
+    "legacy/nexus_v1/tests/exp_t035_first_contact.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_t035_first_contact.py",
+      "sha256": "47e6b050e7511b55238b23a387160e97f3ce610f2c91fb54adeb8e97b950b500"
+    },
+    "legacy/nexus_v1/tests/exp_t036_longrun_200k.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_t036_longrun_200k.py",
+      "sha256": "ef61f33fa217a61561d26f9bbad7d6fb08d4aa9d80264ec48e8188739496fd69"
+    },
+    "legacy/nexus_v1/tests/exp_t039_ablation.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_t039_ablation.py",
+      "sha256": "430867ebc9f19372c09c900323b567561945038fe3eed13b7eb4dbf88f0a32f1"
+    },
+    "legacy/nexus_v1/tests/exp_t040_direction_flip.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_t040_direction_flip.py",
+      "sha256": "c6c178967357a9feab9b180d5f8441cbc44e186ad2031786636e8e73c50dd79e"
+    },
+    "legacy/nexus_v1/tests/exp_t041_200k_retest.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_t041_200k_retest.py",
+      "sha256": "c21dedfb12585e24d210afe199875163bafe344e99b80349a4f31a405b3f2b80"
+    },
+    "legacy/nexus_v1/tests/exp_t042_fi_curve.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_t042_fi_curve.py",
+      "sha256": "0bcc0d41892c759a96b291d186114db2e19a1edfbc8eb6f1671e397ad9b1c6ff"
+    },
+    "legacy/nexus_v1/tests/exp_t044_50k_cross_inhibition.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_t044_50k_cross_inhibition.py",
+      "sha256": "a864a0a1648ecfce982485287f5a0da0d06f18cf8d8aab68aff1868c54ae1586"
+    },
+    "legacy/nexus_v1/tests/exp_validate_thermal_delta_50k.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_validate_thermal_delta_50k.py",
+      "sha256": "3375e68ad84ec0566f6586f2d4398cdeb5959037da05ef6638d01c5e3946e328"
+    },
+    "legacy/nexus_v1/tests/exp_world2_phase1.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_world2_phase1.py",
+      "sha256": "5704c7060f512632e51c73588f2e7b243f7e7c57bd315079e10a2a103b90bcf9"
+    },
+    "legacy/nexus_v1/tests/exp_world2_phase2.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_world2_phase2.py",
+      "sha256": "c7463b73da5d2a1435fefa16df2455632937ddbb73acbefd63bb23fddbfe0f64"
+    },
+    "legacy/nexus_v1/tests/exp_world2_phase3_tri.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_world2_phase3_tri.py",
+      "sha256": "a6dc5e0d19cb358e0c7ba0279a034561d5e31068bc4dba661a03493c84c02f34"
+    },
+    "legacy/nexus_v1/tests/exp_world2_phase4_1M.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_world2_phase4_1M.py",
+      "sha256": "a510dff32e956fc735847be3d950ff43473dd99a5c2f567b2702bc3e263cf996"
+    },
+    "legacy/nexus_v1/tests/exp_world2_phase4b_radius50.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_world2_phase4b_radius50.py",
+      "sha256": "550551fedd32d014c4f5109dcee44f7a93491d0e2d7f531571e54a85210b64eb"
+    },
+    "legacy/nexus_v1/tests/exp_world2_phase5_hc008_validation.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/exp_world2_phase5_hc008_validation.py",
+      "sha256": "d94b625db498d7b05cdc68293ca3fab061c3ef202aac40f033859fa68e483fe4"
+    },
+    "legacy/nexus_v1/tests/probe_thermal_pathway.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/probe_thermal_pathway.py",
+      "sha256": "25ba702af4c64ee4777de9352355de3ba18a5ba8895a988fe1b05913b3bd7b8b"
+    },
+    "legacy/nexus_v1/tests/project_scan.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/project_scan.py",
+      "sha256": "e28aabda58e12deb40a4e858e26ee05de508eae8933119e6eb25ef7f2c1c157a"
+    },
+    "legacy/nexus_v1/tests/quick_ecm_check.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/quick_ecm_check.py",
+      "sha256": "280e6faad72184a281f7f60a1808f68050ff7b9dcd1c1be1c30415ddd36c4028"
+    },
+    "legacy/nexus_v1/tests/run_structural_audit.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/run_structural_audit.py",
+      "sha256": "127b526e0fde3d3b66dcda7e739ee32304eeb1d3d9b2f2666bb883ca71dfe9f5"
+    },
+    "legacy/nexus_v1/tests/scratch_copy_test.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/scratch_copy_test.py",
+      "sha256": "3de92b29e34874183ae85dd364d8fa2dbd2ac6ad4396b0291b12c3d219ec9a1f"
+    },
+    "legacy/nexus_v1/tests/test_binding_trace.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_binding_trace.py",
+      "sha256": "1286ebf2669f9ba3b6aa9a0b8f22049b56c0c66d81fa5339bc5dd92244bea66c"
+    },
+    "legacy/nexus_v1/tests/test_calcium_channel.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_calcium_channel.py",
+      "sha256": "5c3a98b086b4a4ab174f17c42dad23f4f27062320d4c9df541a28e9ff8feb55f"
+    },
+    "legacy/nexus_v1/tests/test_chain_diagnostic.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_chain_diagnostic.py",
+      "sha256": "eada23dcafc26a6f45a017a2c060c9c09ed93c4c3e70d653e50cba14ced15ed2"
+    },
+    "legacy/nexus_v1/tests/test_combined_entropy_shadow.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_combined_entropy_shadow.py",
+      "sha256": "4d1a0152dba5c6f49f1853be74a70c18a04ff18a478c4928a824fea127f9115f"
+    },
+    "legacy/nexus_v1/tests/test_cv_rootcause.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_cv_rootcause.py",
+      "sha256": "117ab3bd1a0f2de9286e6bbf43e791e22670811b50dd4a049b5cccc4a83da691"
+    },
+    "legacy/nexus_v1/tests/test_delayed_bundle.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_delayed_bundle.py",
+      "sha256": "404405aa067945039f2b3caeee03f822ab87806355e136f3d9698be820d3ef15"
+    },
+    "legacy/nexus_v1/tests/test_directional_learning.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_directional_learning.py",
+      "sha256": "1fac2b1919783541a22f95534cf5d8b901a028eaa22c2b4977e05806aa45d8fa"
+    },
+    "legacy/nexus_v1/tests/test_dynamic_thermal_field.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_dynamic_thermal_field.py",
+      "sha256": "e6c6c97faf18ef9054c6a4de8a8bf8814b43a35263b4ab68684dbc5c3dd06371"
+    },
+    "legacy/nexus_v1/tests/test_dynamic_thermal_field_relations.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_dynamic_thermal_field_relations.py",
+      "sha256": "4d7261c86e7809b2d5ff84196edecc8654f2bd1e06c8573ccb6d56afdd746a1a"
+    },
+    "legacy/nexus_v1/tests/test_ecm_vascular.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_ecm_vascular.py",
+      "sha256": "3c1f8bb46ce37fdb26e87eb23be6690c37131621a085a85bc969f1a68e322165"
+    },
+    "legacy/nexus_v1/tests/test_entropy_ledger.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_entropy_ledger.py",
+      "sha256": "822e176c25f88f51bd8f433a0b809547a5c25d82c7c9243477745823fd6560b2"
+    },
+    "legacy/nexus_v1/tests/test_exp016_vital_thermotaxis.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_exp016_vital_thermotaxis.py",
+      "sha256": "35d062919ff8169d05da90882b53b52ee82b8082c82fdf342bfa32007a7d474a"
+    },
+    "legacy/nexus_v1/tests/test_governance.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_governance.py",
+      "sha256": "8b95ac6d51eae11fcb1e9897e5cadaab40229a226c30de0f4d919c5fc0f54c93"
+    },
+    "legacy/nexus_v1/tests/test_heat_trace.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_heat_trace.py",
+      "sha256": "5590cd8ae11e348053cb9247808c1f07d0c9394ccd8a87a31a111619f967609a"
+    },
+    "legacy/nexus_v1/tests/test_joint_thermal_step_plan.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_joint_thermal_step_plan.py",
+      "sha256": "91da25d258ba805391bd750137bfbf0c3bb8d55e214e7e05941f801225564dd6"
+    },
+    "legacy/nexus_v1/tests/test_joint_thermal_step_plan_c1.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_joint_thermal_step_plan_c1.py",
+      "sha256": "062225998c46732d36cdd7a10342f5d24650c02ec58cc64d7d6b0c068114c34e"
+    },
+    "legacy/nexus_v1/tests/test_joint_thermal_step_plan_c2.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_joint_thermal_step_plan_c2.py",
+      "sha256": "1c3f3fd84eec699d63ad64b89d544430b9e67c21d82faa465dce636a1a5cc52e"
+    },
+    "legacy/nexus_v1/tests/test_longrun_30s.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_longrun_30s.py",
+      "sha256": "8b0ee1fa61cfaf4a39e1ca0e11f1eda411267b1954b7d2c8ef68df458a81b75f"
+    },
+    "legacy/nexus_v1/tests/test_met_range.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_met_range.py",
+      "sha256": "bd8b1674d14384bf3bf25e6e43a1ee436193b2323f74186afbe9b948b1beac44"
+    },
+    "legacy/nexus_v1/tests/test_motion_imprint.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_motion_imprint.py",
+      "sha256": "dcb9f890103d083664e1e64e706d7abd2deacc93c969529c0708adb30f4367e4"
+    },
+    "legacy/nexus_v1/tests/test_motor_fix.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_motor_fix.py",
+      "sha256": "9d8539c9d3dd6e8802d923b5612dfbd9d916f3dc5e129509f186365d587ee78f"
+    },
+    "legacy/nexus_v1/tests/test_motor_isolation.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_motor_isolation.py",
+      "sha256": "3cc2c9c0fe802ef10da17c1ddb7eb2665b164c2e17dae64dd13af0bfb8afb52c"
+    },
+    "legacy/nexus_v1/tests/test_multiaxis.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_multiaxis.py",
+      "sha256": "f2fd8841fd62e3d3394459e14aa05889523d1ee79c52a38ea4aee74ff35e535f"
+    },
+    "legacy/nexus_v1/tests/test_new_systems.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_new_systems.py",
+      "sha256": "415188f6945b96985644cbe242e04cbbc6d01441f0cf522abf361673752e4e2d"
+    },
+    "legacy/nexus_v1/tests/test_ordered_excess_thermal_energy_link.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_ordered_excess_thermal_energy_link.py",
+      "sha256": "84abccc33a53c69a0722c12cba7c6a3a58342f24992e72343343866e98c968b2"
+    },
+    "legacy/nexus_v1/tests/test_p2_a0_entry_contracts.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_p2_a0_entry_contracts.py",
+      "sha256": "784c140385b9d7e0609d7bf5266274cf8eb4bbc4ed8b51e0dca37fe17a40a3fd"
+    },
+    "legacy/nexus_v1/tests/test_phase3_da_loop.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_phase3_da_loop.py",
+      "sha256": "de3bd2204f13d5f44111272c815c963ed9ddd1679073efe6da7cf8408be51d85"
+    },
+    "legacy/nexus_v1/tests/test_phase3_eligibility.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_phase3_eligibility.py",
+      "sha256": "4d01711cab08a49d5c1885177e0afc795d16a406c514983eb506d4c4c09fd923"
+    },
+    "legacy/nexus_v1/tests/test_phase5_signal_probe.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_phase5_signal_probe.py",
+      "sha256": "b88b4ae6e85f09aa13fcc6892bf9f132f33255c658ba18e927504b8c844bf4a1"
+    },
+    "legacy/nexus_v1/tests/test_pnn_critical.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_pnn_critical.py",
+      "sha256": "1b58162c49ee279b799bd60603d5dc66ef3c96d5ee2de1cf9c128f27ca6beac3"
+    },
+    "legacy/nexus_v1/tests/test_quantum_pathways.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_quantum_pathways.py",
+      "sha256": "56d84f157affd7cd6e702d91e0409e828a74226db50a1680ce0081e34fafd94f"
+    },
+    "legacy/nexus_v1/tests/test_quantum_thermal_pathways.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_quantum_thermal_pathways.py",
+      "sha256": "2a2f56859124135c95f4155055f5adc1822be1b80cdfb736941cc9ff7b772f29"
+    },
+    "legacy/nexus_v1/tests/test_rc_charging.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_rc_charging.py",
+      "sha256": "3a8cebf0000fa40df449a2ca1863d449ac8f7607975339dd52620a9d03b27ea1"
+    },
+    "legacy/nexus_v1/tests/test_regression.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_regression.py",
+      "sha256": "52adc42d7b7891cbfc23cb7365bf86278185d24c98f0d0cab685a14fed21ec4a"
+    },
+    "legacy/nexus_v1/tests/test_scalar_thermal.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_scalar_thermal.py",
+      "sha256": "6475d754cfce1d23ecc200476dec2793e4e609addd04769e24f65b04d6a58fe3"
+    },
+    "legacy/nexus_v1/tests/test_shadow_coupling.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_shadow_coupling.py",
+      "sha256": "85effe42c58374af75fc7692f382ae3cc3202b52e7da318a5b236b9be5d3e228"
+    },
+    "legacy/nexus_v1/tests/test_shadow_expansion.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_shadow_expansion.py",
+      "sha256": "fa97487b3faa2986aa57873fbcb0a4145f95a1ac614284fb1ac090e3841e788d"
+    },
+    "legacy/nexus_v1/tests/test_shadow_sandbox.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_shadow_sandbox.py",
+      "sha256": "9158ba88e45e6587f866a94ebbdddcea5a9366cb7436d68e93e2700f31d7f6e0"
+    },
+    "legacy/nexus_v1/tests/test_shadow_stress.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_shadow_stress.py",
+      "sha256": "2155794459c7dafbf24d4a3acbf39699dd6913c2a76106d517503f75465e69a1"
+    },
+    "legacy/nexus_v1/tests/test_shadow_trace.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_shadow_trace.py",
+      "sha256": "0fdbf68f31d6f6cfdfcc17d5e624862182da19c048228d7d07419cf3460ab1e3"
+    },
+    "legacy/nexus_v1/tests/test_skin_patches.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_skin_patches.py",
+      "sha256": "47c45dfdec7e64cdb52e62fe5d102d76369cb1f7b8d1d83b71c7ccaaa9aa73cb"
+    },
+    "legacy/nexus_v1/tests/test_skin_thermal_contact.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_skin_thermal_contact.py",
+      "sha256": "885cfdcede653d4db0e320deb2ec05606c2dd36d4223ab96a7c1406ee6b46607"
+    },
+    "legacy/nexus_v1/tests/test_skin_three_point.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_skin_three_point.py",
+      "sha256": "a92c4dfbddda422e5b3b6e17921aca2b3564ea92336704411744fdd635e2e8c5"
+    },
+    "legacy/nexus_v1/tests/test_smoke_soma.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_smoke_soma.py",
+      "sha256": "a4fa9faa9a8beaa0a9aefcdcba4ca8db060169bbcd259dcee9d182ae4779df7e"
+    },
+    "legacy/nexus_v1/tests/test_stdp_diagnosis.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_stdp_diagnosis.py",
+      "sha256": "952fc884fb1a41971a34b96ceda8eeb0082b356ef417b85955e2cd0a7b3f5bb9"
+    },
+    "legacy/nexus_v1/tests/test_stdp_evolution.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_stdp_evolution.py",
+      "sha256": "8a01ac95ca5f6fd41cdd607f8b27f5797ee088c0d7c5f4e62218be2e92e1ccc3"
+    },
+    "legacy/nexus_v1/tests/test_stdp_upstream.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_stdp_upstream.py",
+      "sha256": "95b3ff79c889b993284737f2502f4d76cf4217ae20ab54b8ecfc512a1845fdbd"
+    },
+    "legacy/nexus_v1/tests/test_stdp_vs_frozen.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_stdp_vs_frozen.py",
+      "sha256": "1df6d7d338776a0c63a8c7a60bb90b95037c8c8233ae2d4e95627fa0ff5d2422"
+    },
+    "legacy/nexus_v1/tests/test_structural_address.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_structural_address.py",
+      "sha256": "2db16deaca3224bd01c35a96136e49cfcacfd21e13293a5ef6bb6a2a371a9e83"
+    },
+    "legacy/nexus_v1/tests/test_t3_c1_bundle_readout.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_t3_c1_bundle_readout.py",
+      "sha256": "d45a671592d236913acbbd384cadc06f6c8ede5d6f61888e24d73f000f623806"
+    },
+    "legacy/nexus_v1/tests/test_t3_c1_dynamic_ratio.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_t3_c1_dynamic_ratio.py",
+      "sha256": "27593b326f44fe8158795fbb75702bcf75e49259783bf99d098977af37009100"
+    },
+    "legacy/nexus_v1/tests/test_t3_c1_magnitude.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_t3_c1_magnitude.py",
+      "sha256": "e75559704c3ecb2192c694bcc565642bae58f71d1eea46479c3c0e938b791f7e"
+    },
+    "legacy/nexus_v1/tests/test_thermal_coupling_generators.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_thermal_coupling_generators.py",
+      "sha256": "fbef71afb4321df093be5ef14e27f139c4946b331903682346a07f25dca72ce2"
+    },
+    "legacy/nexus_v1/tests/test_thermal_differentiation.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_thermal_differentiation.py",
+      "sha256": "a3a94a5cec55df6a0aeecfe9617412d67b9a431d2686c0a2e31d0aaee1fa3f84"
+    },
+    "legacy/nexus_v1/tests/test_thermal_smoke.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_thermal_smoke.py",
+      "sha256": "03f491ee0c8d5c40bb0d01d77fc1e30250f440ecf13da100aafb7609c15ce6bd"
+    },
+    "legacy/nexus_v1/tests/test_thermal_source_coupling.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_thermal_source_coupling.py",
+      "sha256": "f77e085e865ecad3d532324bb59d6e64e6b9a12e9939ceb9aff956949caecd6c"
+    },
+    "legacy/nexus_v1/tests/test_thermal_timing.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_thermal_timing.py",
+      "sha256": "80a4d0640f9a5b5a97baa3865b6b7a587c588e5470a5295c0a27ff5c338826df"
+    },
+    "legacy/nexus_v1/tests/test_thermal_transport_plan.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_thermal_transport_plan.py",
+      "sha256": "a2526f8990f8d45439ab81a6731aa7e052d1dfd60b8378cd644c6d49f6c55b6f"
+    },
+    "legacy/nexus_v1/tests/test_thermal_transport_plan_apply.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_thermal_transport_plan_apply.py",
+      "sha256": "614fa258c188ae62b5a1dd5d78a70092e767dc0ee5bf36dfe154a2eb4b1086c5"
+    },
+    "legacy/nexus_v1/tests/test_thermotaxis.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_thermotaxis.py",
+      "sha256": "6cddea44d1cf9e06180156338729a3121b42e1682633941f5dbcc8c2f523dba9"
+    },
+    "legacy/nexus_v1/tests/test_thermotaxis_v2.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_thermotaxis_v2.py",
+      "sha256": "802fdfe9824e0863b856d978ee5244c9ceb42f08e21651e793527dd0db4c3ce0"
+    },
+    "legacy/nexus_v1/tests/test_variant_components.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_variant_components.py",
+      "sha256": "679ace9eeae5f254adabf1d9af91b3ad2489621d01d018d8ebaf54cd489ae77a"
+    },
+    "legacy/nexus_v1/tests/test_vestibular_v2_phase1.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_vestibular_v2_phase1.py",
+      "sha256": "de3d68e016ff5309c87a68d3358497a5e1b6feb464e34be77e8e91f135acac06"
+    },
+    "legacy/nexus_v1/tests/test_wadapt_trace.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_wadapt_trace.py",
+      "sha256": "7c1a5f8378ab0757ab4b758f2637d2f815f81dca464db5a0afd5695d925ce9e0"
+    },
+    "legacy/nexus_v1/tests/test_world_contact_multipoint_skin_e2e.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_world_contact_multipoint_skin_e2e.py",
+      "sha256": "a79b3e3c87f1c0f27594db0f5a8a552bc0ea8d5b713938dc3d7d6a51d1008902"
+    },
+    "legacy/nexus_v1/tests/test_world_physical_qualification_review.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/tests/test_world_physical_qualification_review.py",
+      "sha256": "788e3e22d83f09698c4fcf8ac506706ce7116f7d98d9987332a1846da791d80b"
+    },
+    "legacy/nexus_v1/vestibular/__init__.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/vestibular/__init__.py",
+      "sha256": "c16aa0119601505871245d005f978bf745e4656670b6748829178c7652b025ed"
+    },
+    "legacy/nexus_v1/vestibular/chain.py": {
+      "archive": "cholla-palo-verde.zip",
+      "member": "nexus_v1/vestibular/chain.py",
+      "sha256": "3e7b1424935ada9465fa52e93b4d557c4fa65d73fd17599d08714120c8edd8c2"
+    },
+    "legacy/tests/quick_regression_vital.py": {
+      "archive": "cell-cc (21).zip",
+      "member": "tests/quick_regression_vital.py",
+      "sha256": "ea2db116d6fbf5bd1993c483ca1db505f5a286d2e109b3b6653261de8d2cc18a"
+    },
+    "legacy/tests/test_vital_oscillator.py": {
+      "archive": "cell-cc (21).zip",
+      "member": "tests/test_vital_oscillator.py",
+      "sha256": "0f4cac5023a8c126e3efa4d072b172b21103313c248b6044ee2597500783f587"
+    },
+    "legacy/tss/EXPERIMENT_MANIFEST.md": {
+      "archive": "tss.zip",
+      "member": "EXPERIMENT_MANIFEST.md",
+      "sha256": "24afceb3e676e31cc16ebcff42db1a88bfa24fc51953f792090137a68e0e8742",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/P2_TSS_RECONCILIATION_DRAFT.md": {
+      "archive": "tss.zip",
+      "member": "P2_TSS_RECONCILIATION_DRAFT.md",
+      "sha256": "6d85edd81df8463d54fbfded527731f55df4b714f03d3d47574709b9a929dfe8",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/QUALIFICATION_LEDGER.md": {
+      "archive": "tss.zip",
+      "member": "QUALIFICATION_LEDGER.md",
+      "sha256": "518e3a4acb67daf0e552290341a9223c9cbfff3fcc5f18adadda7c6b3e2d794f",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/README.md": {
+      "archive": "tss.zip",
+      "member": "README.md",
+      "sha256": "6e28f87b5c9b9e7028ded78be8891f062e9195b4c2c6892f461be1ce5b7d0040",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/TSS_FREEZE_2026-09-18.md": {
+      "archive": "tss.zip",
+      "member": "TSS_FREEZE_2026-09-18.md",
+      "sha256": "8de56078dfdc18df5309cbe99453d305acf77a95fa42e2d15fbaf0e29ca47bc6",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/VERSION_PAIRING.json": {
+      "archive": "tss.zip",
+      "member": "VERSION_PAIRING.json",
+      "sha256": "617b73dcc4a02bf61ab12100bf8bbb47cc4090b4d3df5fcbadbdc96defae2199",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/__init__.py": {
+      "archive": "tss.zip",
+      "member": "__init__.py",
+      "sha256": "9eacba49eea43dcb1c0f4b40fdfa1ce273641eeeddbe9767246f755bdd02e369",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/adapters/__init__.py": {
+      "archive": "tss.zip",
+      "member": "adapters/__init__.py",
+      "sha256": "e3bb17fd8c77381c894ab0e91cb9e279f773e6c6dd2e86d102afc4f7d3374651",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/adapters/occurrence_port_v2.py": {
+      "archive": "tss.zip",
+      "member": "adapters/occurrence_port_v2.py",
+      "sha256": "91522a1e0f76977ecdd6b95e2c9908ac2530bd233dc16cde3fe8c190df7f2dcd",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/adapters/relation_occurrence_port_v1.py": {
+      "archive": "tss.zip",
+      "member": "adapters/relation_occurrence_port_v1.py",
+      "sha256": "0eeb15360df9ac81b1f470f03a246a30b3f1327a84a435347cb9d3e49873a5b1",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/adapters/relation_replay_adapter.py": {
+      "archive": "tss.zip",
+      "member": "adapters/relation_replay_adapter.py",
+      "sha256": "67787810ad68093b1f06bc93c885bbbada6ac4e42d66cc85fc2d4e86d01901d5",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/adapters/typed_ports.py": {
+      "archive": "tss.zip",
+      "member": "adapters/typed_ports.py",
+      "sha256": "5bcce21f0033e84855a3b3286089d42e387e2708073d78985536db5383c78079",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/events/__init__.py": {
+      "archive": "tss.zip",
+      "member": "events/__init__.py",
+      "sha256": "f8c059be56456df4c146ad42562c1a146040461023124facd21876727aac3808",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/events/event_core_contract.py": {
+      "archive": "tss.zip",
+      "member": "events/event_core_contract.py",
+      "sha256": "db2c7225cb2257873fe951341b10cbafe1e0e33b2574c108507a19004edff6b0",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/events/event_support.py": {
+      "archive": "tss.zip",
+      "member": "events/event_support.py",
+      "sha256": "7ae23fb6149c3052c8ab1a7ef64c5adbd078cd7354ea4f5bee34963eb638664d",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/events/kernel_ledger.py": {
+      "archive": "tss.zip",
+      "member": "events/kernel_ledger.py",
+      "sha256": "a21560717267705e11d3e7a7f329ccf46cacdf1bd6a8691bed7494cb81b07b84",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/generators/__init__.py": {
+      "archive": "tss.zip",
+      "member": "generators/__init__.py",
+      "sha256": "ebcf2e4aa1652d5d27345d9c694781354372c08085f3f9376f35277f08fffbd6",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/generators/base_generator.py": {
+      "archive": "tss.zip",
+      "member": "generators/base_generator.py",
+      "sha256": "23db37f5ab25e30511b07cff9909d40c6cb1cade18792b99f05a61b90b05cb64",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/generators/input_envelope.py": {
+      "archive": "tss.zip",
+      "member": "generators/input_envelope.py",
+      "sha256": "486e765dc5bccdcc70f40ecd14704882412c0ca1d22fa2581201d9c7fdba7d44",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/generators/natural_unit.py": {
+      "archive": "tss.zip",
+      "member": "generators/natural_unit.py",
+      "sha256": "2dd4e23404ed9c365aaba45a2fdeda99f40bbd1de41effc5b90fa1934aeacec4",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/generators/occurrence.py": {
+      "archive": "tss.zip",
+      "member": "generators/occurrence.py",
+      "sha256": "36bc6597086c9baba6bbf6b5789426547db742b65bd0973838f6205314c85a2a",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/generators/occurrence_identity.py": {
+      "archive": "tss.zip",
+      "member": "generators/occurrence_identity.py",
+      "sha256": "97b5236992df6ddd46b0bb15ec59f09077a229c281fb96904d79f0d59ebdc307",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/generators/occurrence_tap.py": {
+      "archive": "tss.zip",
+      "member": "generators/occurrence_tap.py",
+      "sha256": "fc509526da14b0decc21e0b4072da4be6e4a8f10292a397d6022853af6e2597d",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/generators/skin_transduction.py": {
+      "archive": "tss.zip",
+      "member": "generators/skin_transduction.py",
+      "sha256": "6d082465aa6629c64de53d301389374f4535ff817898c2a072df37afe3b8c2cc",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/generators/trajectory.py": {
+      "archive": "tss.zip",
+      "member": "generators/trajectory.py",
+      "sha256": "e0e9b5cd32289eaf44d88d5ff55d33c27ce36cfec9754b2106ecd7bb3c7cdc5f",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/kernel_snapshots/c_ro_24_21.json": {
+      "archive": "tss.zip",
+      "member": "kernel_snapshots/c_ro_24_21.json",
+      "sha256": "90a4bf3004d4b3faddf89599a48cbb1ef7847ded786ef10043bd3658116aec9a",
+      "cell_cc": "EOL_ONLY"
+    },
+    "legacy/tss/relations/__init__.py": {
+      "archive": "tss.zip",
+      "member": "relations/__init__.py",
+      "sha256": "b7846042142d6833f106df744c24da6f68230ee88f9f6ae09dd26974a5beec41",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/activation_cloud.py": {
+      "archive": "tss.zip",
+      "member": "relations/activation_cloud.py",
+      "sha256": "ed6f2ead67c8f90376c26b509e7f29e76a876c71a255efe96e0877f52c2c0b55",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/boundary_process.py": {
+      "archive": "tss.zip",
+      "member": "relations/boundary_process.py",
+      "sha256": "646cf97f5981cee1ef5ac22d88c519516da983d392148ef047dadb1a989b54fd",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/census.py": {
+      "archive": "tss.zip",
+      "member": "relations/census.py",
+      "sha256": "d99aacb3a3be0ad979ab72dad38e255c8999580d6b0ce9adf7ed09eb7b3a3931",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/coupling_contract.py": {
+      "archive": "tss.zip",
+      "member": "relations/coupling_contract.py",
+      "sha256": "8d4885f269fa72b8d30c38bcba9faf0ca7b42bb6e745b8a3c44013cfee284ff6",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/entry_boundary.py": {
+      "archive": "tss.zip",
+      "member": "relations/entry_boundary.py",
+      "sha256": "332da11185009da96d40faff5ca4f2db1aa6742f327e3fdb48d5accc78a89abc",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/entry_gate.py": {
+      "archive": "tss.zip",
+      "member": "relations/entry_gate.py",
+      "sha256": "a6653b37187c55875ed04a4774a2b8c22ca69ab2177eca60997f56d341b11cdb",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/generator_contract.py": {
+      "archive": "tss.zip",
+      "member": "relations/generator_contract.py",
+      "sha256": "762ea33be29478e9cadc2dfe3429bb326eb3af3a225beefe9b0fa990082e0b8e",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/generator_lambda.py": {
+      "archive": "tss.zip",
+      "member": "relations/generator_lambda.py",
+      "sha256": "020cc1a187f63bb3c1411b2ceb78682ab4ee4a5eb16d959bf3e31c1340243b5a",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/generator_sigma.py": {
+      "archive": "tss.zip",
+      "member": "relations/generator_sigma.py",
+      "sha256": "15472dce5e865b8a0c615a8c9d77b77599552f8ad7fc7bb67eae4a09b6dea8a9",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/history_kernel.py": {
+      "archive": "tss.zip",
+      "member": "relations/history_kernel.py",
+      "sha256": "8d444d9c79ac2ecec22a262f22d417b1b994d6207a9711f6db8752a4aa895964",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/probes.py": {
+      "archive": "tss.zip",
+      "member": "relations/probes.py",
+      "sha256": "8dfbd60324fb8759371311164bf7944938c45b60d2b238341791e62c7f380ba3",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/r1_structure.py": {
+      "archive": "tss.zip",
+      "member": "relations/r1_structure.py",
+      "sha256": "ff4861576a706cee688488100b1871f74869a16333e41a2e239d6f8f95c8ecf7",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/r2_fork.py": {
+      "archive": "tss.zip",
+      "member": "relations/r2_fork.py",
+      "sha256": "fda7bb15d17b1d3d92795a3baa954836d1a33ccde1aae03dff4a3619316fa223",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/ratio_r_part.py": {
+      "archive": "tss.zip",
+      "member": "relations/ratio_r_part.py",
+      "sha256": "8afd510cd52d5cb8c0cca9317862a7b9eaa51d7c9d3e14f46c87d25137437806",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/ratio_r_part_ternary.py": {
+      "archive": "tss.zip",
+      "member": "relations/ratio_r_part_ternary.py",
+      "sha256": "dcac2c86a56d8b744d47dd495c6b75558a65b5fe47f3f9613e64b0ae770b8bde",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/relation_event_adapter.py": {
+      "archive": "tss.zip",
+      "member": "relations/relation_event_adapter.py",
+      "sha256": "ea4fb0f1e172170883a51b47d3dd8b06e5d95bedf9ca9f7cbfaa4a83a368f5f7",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/relation_occurrence.py": {
+      "archive": "tss.zip",
+      "member": "relations/relation_occurrence.py",
+      "sha256": "5ab8755345dfc9558c5ae19eac1d4cf8120b803f5726904d387fe0fd0d5d6f99",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/selection_contract.py": {
+      "archive": "tss.zip",
+      "member": "relations/selection_contract.py",
+      "sha256": "b87878f7916d3498e16d1c5fd9a5b1b273bab9cc77f2ae0374e4a5935e3646e3",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/selection_pool.py": {
+      "archive": "tss.zip",
+      "member": "relations/selection_pool.py",
+      "sha256": "86572373800fa6b62707fb48a5754d5e25de43c68873b9c5d7c4de5b0c76845e",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/site_selection.py": {
+      "archive": "tss.zip",
+      "member": "relations/site_selection.py",
+      "sha256": "6c2e93c0408eaff31423f1785deeac93bceb4b9e1250ce53a8ab064a6d99fea4",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/temporal_r_prec.py": {
+      "archive": "tss.zip",
+      "member": "relations/temporal_r_prec.py",
+      "sha256": "bb72c6965dde8b508056d4b599e4d33a7ca92596415f62b63464424ee388538a",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/temporal_r_prec_plastic.py": {
+      "archive": "tss.zip",
+      "member": "relations/temporal_r_prec_plastic.py",
+      "sha256": "b0220ba3f58eb9eac96d6e4cb4a974e246ec43ea81250c60646f502db2df0cbd",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/temporal_r_prec_t2.py": {
+      "archive": "tss.zip",
+      "member": "relations/temporal_r_prec_t2.py",
+      "sha256": "3d236bfc0af9bd5834b4d88bd036868e01c9805654c53c54bcf10d9c7c25f4aa",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/temporal_r_prec_t3.py": {
+      "archive": "tss.zip",
+      "member": "relations/temporal_r_prec_t3.py",
+      "sha256": "e3eff241b7d3a7e7100614e807f9489ac05609ddf07b5a17258a8e22e2a0c02d",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/relations/theta_comparator.py": {
+      "archive": "tss.zip",
+      "member": "relations/theta_comparator.py",
+      "sha256": "4e31e5a7473dcd54d05d28f949f4b844efb640c8e67f4ab2b47321cbadd5b17a",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/__init__.py": {
+      "archive": "tss.zip",
+      "member": "tests/__init__.py",
+      "sha256": "b73829a0ef07b1cbd8ee357b573d869e6235521d809fde683735678d0b39e34a",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/_diag_c1_cross_occurrence_history_reconstruction.py": {
+      "archive": "tss.zip",
+      "member": "tests/_diag_c1_cross_occurrence_history_reconstruction.py",
+      "sha256": "073b689869fcda16b8e4de3f0ab781ad3953e2979a9383ce411c73227dc71ae5",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/_diag_c1_parent_amplitude_information_loss.py": {
+      "archive": "tss.zip",
+      "member": "tests/_diag_c1_parent_amplitude_information_loss.py",
+      "sha256": "e4523a49d4716c802deb0107c154fed1c6b73f2333d4c7770c4cdb7cc4d452f5",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/_diag_c1_runtime_lineage_collision.py": {
+      "archive": "tss.zip",
+      "member": "tests/_diag_c1_runtime_lineage_collision.py",
+      "sha256": "6f0bd64c6a366ed9a8ad7436c89914b975a13b8b35f7f8e8587415d49809cdf1",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/_diag_deg018_dual_clock_equivalence.py": {
+      "archive": "tss.zip",
+      "member": "tests/_diag_deg018_dual_clock_equivalence.py",
+      "sha256": "15c455722b18d1da3dfeebf811e49d25430efc6fab3b380b2688298eda78e068",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/_diag_lim_population_readout_model.py": {
+      "archive": "tss.zip",
+      "member": "tests/_diag_lim_population_readout_model.py",
+      "sha256": "def6ed4bf96c460acec66beb0bc2d26e17c9f7b10a2ba8db6f44da919c6f87c6",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/_diag_rprec_effect_compression.py": {
+      "archive": "tss.zip",
+      "member": "tests/_diag_rprec_effect_compression.py",
+      "sha256": "1e434d17aefd9fe05856a2f14682a4ac464c7197aeb382813d03caec27f2aee7",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/_diag_t3_c0_multiseed.py": {
+      "archive": "tss.zip",
+      "member": "tests/_diag_t3_c0_multiseed.py",
+      "sha256": "c03d0e22127859e171a27b9fda11bf52cc64863ca12cb1badb4a737d9fad8486",
+      "cell_cc": "EOL_ONLY"
+    },
+    "legacy/tss/tests/_diag_t3_c0_ratio_audit.py": {
+      "archive": "tss.zip",
+      "member": "tests/_diag_t3_c0_ratio_audit.py",
+      "sha256": "8ee5b931484bcde00461d1793d7385be315172ece650c364e94b28c65938c36d",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/_diag_t3_c1r_readout_ab.py": {
+      "archive": "tss.zip",
+      "member": "tests/_diag_t3_c1r_readout_ab.py",
+      "sha256": "eb7e0c1feeb9bcb4e6f06e0837576e2315f2da720ba46568f4dde0473a3ff404",
+      "cell_cc": "EOL_ONLY"
+    },
+    "legacy/tss/tests/_probe_t3_c0_seed.py": {
+      "archive": "tss.zip",
+      "member": "tests/_probe_t3_c0_seed.py",
+      "sha256": "1c8b5ed0baea1650665f3a11bc8c77dfc72aa813cf67a97a3b73811717fcb30b",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/conftest.py": {
+      "archive": "tss.zip",
+      "member": "tests/conftest.py",
+      "sha256": "e3ebcca07c0a8b3a7f46637ae74d2723ae3bd792f4b3f8f8a5f7d5d6a027103b",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/exp_C1_adapter_calibration.py": {
+      "archive": "tss.zip",
+      "member": "tests/exp_C1_adapter_calibration.py",
+      "sha256": "6362c223411edf54149b51f1cf818c6464acbdbf29783e316c73d7ef1de5675e",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/exp_P2A1a_R_response_reclassification.py": {
+      "archive": "tss.zip",
+      "member": "tests/exp_P2A1a_R_response_reclassification.py",
+      "sha256": "ccde27cf8741e990a85fe4dbb0a5288571aa0e74e2aeae42cb4aa2d88d3e5b74",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/exp_P2A1a_input_envelope_scan.py": {
+      "archive": "tss.zip",
+      "member": "tests/exp_P2A1a_input_envelope_scan.py",
+      "sha256": "392f79dc945ac6a0099b719bac54623066001446ea6a9636a01b1fa8a2923e0c",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/exp_P2A1b_0_boundary_reverification.py": {
+      "archive": "tss.zip",
+      "member": "tests/exp_P2A1b_0_boundary_reverification.py",
+      "sha256": "e1376637a16846e9e1c414f15cdd3be73f2a249f26df1440d8f9cc540b8a8f87",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/exp_P2A1b_0_generator_level_discriminability.py": {
+      "archive": "tss.zip",
+      "member": "tests/exp_P2A1b_0_generator_level_discriminability.py",
+      "sha256": "6f3a42f54edaa3540967f53ddd002c663ed68584e7a6ddbc7aa706ea1ccac479",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/exp_P2A1b_3_closure_calibration.py": {
+      "archive": "tss.zip",
+      "member": "tests/exp_P2A1b_3_closure_calibration.py",
+      "sha256": "38b26be7e84452910a36b9a51a866a6e567df8e3c668cf473fb86e31ec0819d6",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/exp_P2A3_pairwise_timing.py": {
+      "archive": "tss.zip",
+      "member": "tests/exp_P2A3_pairwise_timing.py",
+      "sha256": "0cf611528ae12d6376657ad8c85bc7858696ad9d8fc752d57c1b4c193f529ad3",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/exp_P2A3_pairwise_timing_r2.py": {
+      "archive": "tss.zip",
+      "member": "tests/exp_P2A3_pairwise_timing_r2.py",
+      "sha256": "41d5ab03342394b24365b3831f01b6e2d9f60cc7a9603c9822299256dfae54e8",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/exp_P2A_highinput_root_cause.py": {
+      "archive": "tss.zip",
+      "member": "tests/exp_P2A_highinput_root_cause.py",
+      "sha256": "600400ed6fc7fbd38dd063d8c78e9190cea3a6a765954356e71a02abb5dee72c",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/exp_memristor_stable_hash_verification.py": {
+      "archive": "tss.zip",
+      "member": "tests/exp_memristor_stable_hash_verification.py",
+      "sha256": "c8fc1993327ab1f89888aebfab441260c371736e553c9887353235514fb77604",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_activation_cloud_runtime.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_activation_cloud_runtime.py",
+      "sha256": "ee03eac734f653a6b8daeb1b6340b2f8a6b09399708ae25f6f972cfc6fd18ec6",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_basegen_thermal_t0.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_basegen_thermal_t0.py",
+      "sha256": "415da336ce7467ac0993ba8df21eb5c662b11ae2c9963f46e1e86e19db446a0a",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_basegen_thermal_t1.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_basegen_thermal_t1.py",
+      "sha256": "bafe79840bcdcbb9c476260933d892341a6f3ac8cd73fa6d6cf152730bb57744",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_basegen_thermal_t1_real_occurrence.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_basegen_thermal_t1_real_occurrence.py",
+      "sha256": "2144712002bc5f2082e7654bb4f19cf1ff0a7373c246a57c233c9caa1e80144e",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_basegen_thermal_t3_ratio.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_basegen_thermal_t3_ratio.py",
+      "sha256": "7401e3354a958ba8525c29f589b168aaad3938126647f5cea8fb24a5875aad6b",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_boundary_process.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_boundary_process.py",
+      "sha256": "7dcd46fda781dd9efbb95e2d8aab30e978c602b9d5764aa875a0f6535c9de6f0",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_c0_relation_order_audit.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_c0_relation_order_audit.py",
+      "sha256": "3259ebecf1b5ab886d803d450ec3ba0aaa769f34e5ec955e6ae8a3e534b68063",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_c1_coupling.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_c1_coupling.py",
+      "sha256": "f20014da84734a5df192449c0f67f0fb0dc2ea47b2a9e1e513ab5d6f4eda7724",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_deg021_dual_drive_interlock.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_deg021_dual_drive_interlock.py",
+      "sha256": "fbb0add467878ec36bd4d6d5726339baf68fa4e9c6d31228dbe3e9d097b93cd7",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_e0_event_type_audit.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_e0_event_type_audit.py",
+      "sha256": "6ebfdb62f1156f03c33276628505924a8c812d4c68bc67d118101b0484f726b0",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_e0_kernel_ledger.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_e0_kernel_ledger.py",
+      "sha256": "edd7af6b70a7601e602643578c9f26c137b1da978cb2aed2da27148e16fa990e",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_entry_boundary.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_entry_boundary.py",
+      "sha256": "1299450087f233d175d51e549d8c835dfa0810bdcf33dc5917b8237a54ee236e",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_entry_gate.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_entry_gate.py",
+      "sha256": "05e15d5b645805cb9adc7b96d3f2c0239514e087835b709f3d028a51a6a35abf",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_event_support_binding.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_event_support_binding.py",
+      "sha256": "8e4308578f2d547ca72bb9b2045ac2017bdecce878c98170f2a8b78e22d809cd",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_generator_contract.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_generator_contract.py",
+      "sha256": "c884babee478fab2170bdbdda56fca518600f114f7b9bf11cfd3e955f84a525c",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_generator_lambda.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_generator_lambda.py",
+      "sha256": "8aad9037fe9d29ee9428e8ef32fa42587be300c5180b2ad8fe76084c8c8a8e34",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_generator_sigma.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_generator_sigma.py",
+      "sha256": "f1cd158e5b89f424fd54b1c0d4062a28f62960d3a500145b9d7cb0ea82bcc7ec",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_history_kernel.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_history_kernel.py",
+      "sha256": "0bdd7de2ff2a34cbc95625192ea08ce77892d95321183c407e72ab899a905009",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_natural_unit.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_natural_unit.py",
+      "sha256": "4fef8955ecd74fa0c58685d469d4bbaf9afa28c6a7dd22e372b4889ec27bad89",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_occurrence_identity.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_occurrence_identity.py",
+      "sha256": "8c2fd2740808e768b7d7a450d5b2254af1289dfb248b856904172a387d434169",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_occurrence_tap.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_occurrence_tap.py",
+      "sha256": "eea0c7549f2d0ec99f8f89b0595543d706d5bb29d21672c937762afcae5cd977",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_p2a1b3_skin_generator_integration.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_p2a1b3_skin_generator_integration.py",
+      "sha256": "d0c23767d1a96af88319bde564bec42cbe79f5c7ce694a846870dbd6ed289f8a",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_p2a_generator_core.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_p2a_generator_core.py",
+      "sha256": "61a6085c5e1ebf663120056fe0e34468321f2b108edc23c409e55149d271c576",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_r1_structure.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_r1_structure.py",
+      "sha256": "999130aed3069498ffd4d45baadac86ca87ff73c192a7aaa5fa662da1a5a8d83",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_r1_x2c.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_r1_x2c.py",
+      "sha256": "937570d1fff1239513817d925e67119b76084b35f1aa941a09655cc04b02dbde",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_r2_fork.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_r2_fork.py",
+      "sha256": "969088ae21ac7a2062ab400ad1acb97a76f14a63757e268772c6e590061d11ba",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_r2_x2c.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_r2_x2c.py",
+      "sha256": "28377eb38252668a0a6684ede443245d31f386c55fd459696b9a17ac5dab799d",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_r_prec_plastic_learning.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_r_prec_plastic_learning.py",
+      "sha256": "eb24c05fd73016cf50e5f586dc7e0ba577ef3e23d6b1f332d3c08b24d5c3a66f",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_r_prec_replay.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_r_prec_replay.py",
+      "sha256": "79fff354b8138f5b04835a84b92fd92340515e779da70dfa64373f8662484111",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_r_prec_replay_aprime.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_r_prec_replay_aprime.py",
+      "sha256": "6f45a13877f8dc44827a8a05838e18f07619c7c925212a5af57ef6d312ad57ee",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_r_prec_replay_simple.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_r_prec_replay_simple.py",
+      "sha256": "52d1e5f0d6b5080fb1cafa998cdf755296ecae35eb48fca6c5e2e136fb774597",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_r_prec_t2.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_r_prec_t2.py",
+      "sha256": "70534a23f0a1aa63d3661c3d63c6c8a42ca03d4af80cd1d21ed67b3799db30ec",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_r_prec_t3.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_r_prec_t3.py",
+      "sha256": "167806aea90d74d5db4165cd6eed0824e1b792dc68e541fddf478fc64f4a2361",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_relation_occurrence.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_relation_occurrence.py",
+      "sha256": "d70866017bdb960b2c9c4d06f5685fa8e3a7297eb8698add4e409dba2de68885",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_relation_occurrence_dedup.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_relation_occurrence_dedup.py",
+      "sha256": "5f0d398188a0fd2d923edb04d926394124a9ce739a0404786d86a5ac77b0f8f4",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_relation_occurrence_e2e.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_relation_occurrence_e2e.py",
+      "sha256": "5fae303928e59f8ec05746dfae80257052f2161d2530321bec6ad3f2c06f0bb3",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_selection_contract.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_selection_contract.py",
+      "sha256": "0a843a7858b94cab75157416e5de07442bf6e4265760a3d65b782264f2d8940c",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_selection_pool.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_selection_pool.py",
+      "sha256": "2290166ac48f4d68c55f7c5437bcc95605f4ac3154e1ee0b8d4c73852c2defeb",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_selection_pool_seed.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_selection_pool_seed.py",
+      "sha256": "c7a56ea91c8895c011ccae159628d66a9beda5ee6c5ea7d49e300f2a390f9906",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_skin_transduction.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_skin_transduction.py",
+      "sha256": "920ec1a937f973a963ef39d1b9ba72b6d05d55554e6d74b7781cfc5c5b65e096",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_t3_c1r_readout_ab.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_t3_c1r_readout_ab.py",
+      "sha256": "4241be309a3994de5ae563442226e53125bdbd8327a166b16be7af1f5a770144",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_t3_c2_ternary.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_t3_c2_ternary.py",
+      "sha256": "6e0afad028d51da27018a5eaad25eb2d29908600c512d7358656cdfec9d83df0",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_theta_unified.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_theta_unified.py",
+      "sha256": "b168a9e735742faae15c02ca7c4fa38b58d18596f33c013b3227befa515e985e",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_tss2a_scale_audit.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_tss2a_scale_audit.py",
+      "sha256": "74551ca04304bc4ac90963c65ab2b15100a56815e90be71b95cb05daf594bf84",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_tss3a_theta_distance_audit.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_tss3a_theta_distance_audit.py",
+      "sha256": "8a223833fbf8f79e7b76b9fd3ba8c0f0947db0fa7e4bb70c1dee0fbc9fe3580f",
+      "cell_cc": "EXACT"
+    },
+    "legacy/tss/tests/test_version_pairing.py": {
+      "archive": "tss.zip",
+      "member": "tests/test_version_pairing.py",
+      "sha256": "8875bd1e82e4fe2c1cd2371379ab1cc21f9e375e84eda052b453c20a30329f97",
+      "cell_cc": "EXACT"
+    },
+    "skills/exp-script/reference.md": {
+      "archive": "cell-cc (21).zip",
+      "member": ".claude/skills/exp-script/SKILL.md",
+      "sha256": "73f6b9e4055140fabdf4c4f766cdb37c9615a16475ead3a946b354fd5b206485"
+    },
+    "skills/new-component/reference.md": {
+      "archive": "cell-cc (21).zip",
+      "member": ".claude/skills/new-component/SKILL.md",
+      "sha256": "2d2b391320bfff6cc4f69181884c56e3e9cd6d25c5b0d8ff114008ab358606c4"
+    },
+    "skills/verify-regression/reference.md": {
+      "archive": "cell-cc (21).zip",
+      "member": ".claude/skills/verify-regression/SKILL.md",
+      "sha256": "0acbab570629a747a70d8956ff6854b91989feddd8a9c15f55ce69ed3668861b"
+    },
+    "skills/work-report/reference.md": {
+      "archive": "cell-cc (21).zip",
+      "member": ".claude/skills/work-report/SKILL.md",
+      "sha256": "7ebebae167df664eb995095c6f10fbb96c5c73f944e77b038d0f57d192a0ac56"
+    }
+  },
+  "project_dependencies": {
+    "THERMAL-G3_actual_host/FREEZE_Q1R.json": {
+      "sha256": "6d0bec4bd1b68ebf60ad5f2240d16227738c13263348880aa0eeab0551b21d48",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/FREEZE_Q1R.sha256": {
+      "sha256": "c361cf0ae1f277c8d8608c1a1bb3bcbb37962965e92f7828b5b94c9142999a4f",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/MANIFEST_host_delivery.json": {
+      "sha256": "ffeb6f0f45f299d57987ceed7e07c01b5c35e53281ccabe648733964428a3e64",
+      "reference": "LOCAL_SNAPSHOT"
+    },
+    "THERMAL-G3_actual_host/native/models/ekv26_linux.osdi": {
+      "sha256": "7c07ae3728941189b77bf0ecfca5ebe56473d01eedc6ea59c46cc32bfdb9a43f",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/README.md": {
+      "sha256": "2faa19117af12843423d6f309155efd56ff77252426a4a7381aba074fe755fb4",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/analysis/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/analysis/ekv26_static.py": {
+      "sha256": "e4fe9ac0703a9ea2944eddd7ef2744c976d61db2cddc29514387da7c09d5ab7e",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/analysis/input_bounds.json": {
+      "sha256": "50661373a3055e4a65c9ba72b5d0d6dfa9f1f05435cde74c6787e6220721cff8",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/analysis/input_bounds.py": {
+      "sha256": "ecea492d1c727be6161ef61a121f7538d8ddcbd86f511b22c8db48e54d4feac1",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/analysis/raw_bounds.py": {
+      "sha256": "871e078186b80c50501cb49622545612184040190bc7c41720064660d0dfc2f5",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/audit/make_errata_table.py": {
+      "sha256": "fa40cf7c21dd51ca76c3f54c71b27b140614d338d3a81b1b33a2e32c50ecca94",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/audit/reaudit_v1_dev.py": {
+      "sha256": "b38a2b0e1a1a534a2422d6d807bd78ad79242a3394f0af841888ec9f2a507b2c",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/audit/v1_dev_raw_audit.json": {
+      "sha256": "6bcaa0b2698db6abca9a4da11c2475615247b53dd458c224635daed3d198793c",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/audit/v1_dev_raw_audit_table.md": {
+      "sha256": "94e82f33aec1b642f594da12769107361654d3b316e0ac112a7f5279dc9af2ae",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/backend/ekv_src/constants.vams": {
+      "sha256": "979045f57d491c997ff33a9bb60ae529732ddd904aa2f0f22089167a82cbf819",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/backend/ekv_src/disciplines.vams": {
+      "sha256": "c57d71f2da4fe1dcd8212259cdfed8d5ec9846db93b9cc83ab3f5ca64cfda330",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/backend/ekv_src/ekv26.va": {
+      "sha256": "2785e0663d9bab9296f1bc33fdf11b52d16c0f183bf438f0bd5914ad0264bcb0",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/backend/ekv_src/generalMacrosAndDefines.va": {
+      "sha256": "39afbfbe6a30facb1c7b10470fddfcdfce32daecf3e1b370dc49926b0df23fbc",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/backend/provenance/ekv_LICENSE": {
+      "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/backend/provenance/ekv_README_root.md": {
+      "sha256": "56be4c2d531fac151cc76207250eadca18d46c84c9ce5f3d4629d939fcef83ad",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/backend/provenance/ekv_rebuild.sha256": {
+      "sha256": "89a559a6f7a9c9fd2d5431ea9b281c3d82809471c9b93eecd0fbdb0dbf0bdc0b",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/backend/provenance/model_provenance.md": {
+      "sha256": "f8a36fe3ee066c2c6b94959dd5c4ed2fdd13eba0e93c8317f423e69addadcedb",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/backend/provenance/tools.sha256": {
+      "sha256": "67b8803166db9407915da470a7b7631412fa830af40d8f5bf1b6245017a0bdbb",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/config.py": {
+      "sha256": "88e05268899668035ad934d36983e8f93b3829a0c553940dcca57a33190e88b0",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/models/c05_ekv26_typ.lib": {
+      "sha256": "f6acb2379baacfdb5f53cfc30015f3b7c5690bb1118a5e32a678b76c0b739634",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/netlists/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/netlists/bench_mother.py": {
+      "sha256": "7592338d0c61885c6658e61a62ea60d9befcf5b3480b279bee3299ab88e4d563",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/netlists/build.py": {
+      "sha256": "399a4a315db623fa13070206f599e57793fde95bc327bb69ce92ff369ed1b2fc",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/netlists/build_thermal_g3.py": {
+      "sha256": "eb38c797cf1dbc9446172d4c7fb8b17b48f0a66f8c876a263c6c472b8b42ade5",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/netlists/bundle_physical.py": {
+      "sha256": "f61a47ce2add2b38e6daf9e44507853a1ed1fb8a708df8a5a09f4e11cf1916f4",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/netlists/ledger_plan.py": {
+      "sha256": "81fac8428fb3a63ce54c5cbc7b22a8c911ec394277104b2b3d5b423b59b85729",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/netlists/neuron_mother.py": {
+      "sha256": "58dff803a651914c58158c13a143b517c642c16e857b0674a88946ff44f81634",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/netlists/neuron_nrc.py": {
+      "sha256": "dbedcaf0b2a9d8cace6eb29fef5795d341e6998281fbfd8e90d780795c2bea6c",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/netlists/occurrence_port.py": {
+      "sha256": "183cb02a7fda4b056712789b841f6d9f03ccf84d1c0b046b0f6ce57c235038f7",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/netlists/params.py": {
+      "sha256": "09a1a34c8990e5371b7518f112749ce692bbbc57e465d4aa48e5aa0aaed821b0",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/netlists/spatial_graph.py": {
+      "sha256": "15452f5003e76a70e965fc24cbd75b9e8f24e2051ac5715c601d06f9245313ed",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/observers/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/observers/criteria_q1r.py": {
+      "sha256": "176477e00475211dcc75ddfd24f6b5a71a37cd781b231dd21a49e0a64541f4f2",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/observers/halfstep_compare.py": {
+      "sha256": "2186a431b692eefcfdd56509562963305cd2869777702e5115cf2a3384ee25b6",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/observers/judges.py": {
+      "sha256": "bd91cf6a1c12ba8c38fc126719c43789c9f3ec0e0ec1bb96bdbd5906024d28f7",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/observers/ledger_q1r.py": {
+      "sha256": "3b0bf8cf8a3eeedfde6511ec846c53e5aeb2a752ea51d3cbe6bfd442de0d2d9c",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/observers/observers_q1r.py": {
+      "sha256": "4fc3d38ca66d62fcd2eda7761d81ea8da6963dad0c01bd78764eb53127af7a25",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/observers/support_q1r.py": {
+      "sha256": "f80934294d38fd4cebef6e95bc56d17cb08ddfc94924519f8d7a794ae4aead5d",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/prereg/backend_registration.json": {
+      "sha256": "1b99694fba68c5c9562042a5a5ce38766e7bd4910efb2a8150a6b8f8e0c10e87",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/prereg/cases_q1r.json": {
+      "sha256": "148a652db1c61c265222982712f123b9d6c5fcba4b9a2b870cf73c852d24f3a7",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/prereg/host_environment_check_2026-10-20.json": {
+      "sha256": "1b9eb392600dab3cd4657970ab995eb212d41dcd0683da242d53b56ad968b4b0",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/prereg/host_storage_check_2026-10-20.json": {
+      "sha256": "d0468aace5864e55c6364b556674d556822368fa3dbe5cd23eba63cb2b3bea33",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/prereg/inputs/thermal_g3_v1.1_task_table_2026-10-08.json": {
+      "sha256": "8c064b365d4039e29d93cd47daffa7b7dc1117ce2f8c7bce6998b7697d9baf70",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/prereg/make_cases.py": {
+      "sha256": "ba4ffe5fa0d96fa942d4679c9530edd6a9b8858f591860a7df1bb859be35aa61",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/prereg/make_protocol.py": {
+      "sha256": "c0d21e821fb610b0d56e61c4f6743c91eae5e4cdeed142142f033305e7ab6a21",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/prereg/protocol_q1r_joint.json": {
+      "sha256": "d0fc13f378949b7d6885bd7ca997abe7d31c6e0f2e691ac739b22d25132d5fb9",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/prereg/source_manifest.json": {
+      "sha256": "6466083a4cef1d9a719986a1ebe2bb05d45ce6f29891f8e460f4da1a0bae7c06",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/prereg/source_revision_2026-10-20.json": {
+      "sha256": "967bf2e03b8b2dddc076fee6d1c5799e47785c42456c862c0f7fc5fd36857cea",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/results/selfcheck.json": {
+      "sha256": "4c51f9babf60f3957fb41002e7b8d77ea99b955011498042bbedb46ef281fb00",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/results/static_check.json": {
+      "sha256": "fd35a9a3f487e5b2cc160a9c0f9a8a4f3818f783118f05504e594433bf28dba7",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/runtime/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/runtime/coordinator.py": {
+      "sha256": "f9461c2a7e0c09b04cd13cb8322d3d21e3a3f03352f2b7b35d83954168b999d4",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/runtime/decks.py": {
+      "sha256": "5c17b528bd3b4feb3c5a7973d56c2436e5edac7cad5e4df0a81590bcfc6f171f",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/runtime/supervisor.py": {
+      "sha256": "c8a07650c88bf072b852fff0805ab847ef986a102e2ebb9280b9f94a1e8c1f69",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/selfcheck_run.txt": {
+      "sha256": "7ebd51cc64547d7d8af682c98e5076a39c8c27f961cb6912f5be4fe9c8f2e415",
+      "reference": "CRLF_MATCH"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/solver_adapter/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/solver_adapter/read_raw.py": {
+      "sha256": "97c1f437d4cb8564a15747b641398ff95fe5005a4e7aab5fe7943210e8a0d38a",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/solver_adapter/read_raw_mmap.py": {
+      "sha256": "b1397bd07835a9115647b575baa89681bc8e39faaa4602ea8c93c581bbbc803e",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/tests/fake_ngspice.py": {
+      "sha256": "882fce28acad7d151513698c040583a292dc22c0fc7a9407e708cd6079f4f758",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/tests/synth_raw.py": {
+      "sha256": "73bce511d586cc59c37d6f19bba21e3b6a022627367edd809c5b2cb9fc2fabde",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/tools/check_cloud_package.py": {
+      "sha256": "08fd1b20bc0b901d54fb4f329145e9010fa7c1f5e5940e580c58c2e770b0b424",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/tools/make_cloud_package.py": {
+      "sha256": "f43c2a410818864c39eb762e5eb1ee29c0d6bd40f683bcd89ed4cb512b027751",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/tools/register_backend.py": {
+      "sha256": "5969a058b9840ee3ed8d5425b77145dc690b07ca0fca79b4c3d85eece3910ec0",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/tools/render_report.py": {
+      "sha256": "565c15a4d37217f002dbe0b2417c22b8ad2d09fb76d91af1200fe2ffb51c8c7f",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/tools/selfcheck_all.py": {
+      "sha256": "adc2b180207a0429fb9b7c42420f47a379b9fc77222e905e4a243d3a777f4937",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/tools/source_manifest.py": {
+      "sha256": "c020c40b2ddcc0d0fbb9ad1e5c6ff6b9f91e50541e7f1a4c4d1ed0389ef8e26e",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/tools/static_check.py": {
+      "sha256": "b203794843881b2c2a4b589d7017070c4db2df127f002533e4c25dd42027e705",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/execution/thermal_g3_q1/tools/write_freeze.py": {
+      "sha256": "5148c79c4a157d2ed55cec6dcd83aa30d97697d2a8453c2d963c2f1fd3e6b771",
+      "reference": "EXACT"
+    },
+    "THERMAL-G3_actual_host/vestibular_rebuild/brake_reversal.py": {
+      "sha256": "7deb1aa9c6d78d06278cecd8575305d06222bd928d3c18646350bfbb132e2929",
+      "reference": "LOCAL_SNAPSHOT"
+    },
+    "THERMAL-G3_actual_host/vestibular_rebuild/gyro_confirmation.py": {
+      "sha256": "bd85f1f3d4f697e663c37a495d72f3429a8762316a1d9936d25a8792f320c117",
+      "reference": "LOCAL_SNAPSHOT"
+    },
+    "THERMAL-G3_actual_host/vestibular_rebuild/inertial_frontend.py": {
+      "sha256": "f3cbd8a41be166b4316ef9c03523ea95fb7ebc16f508d20e12b5cf80a6f486f8",
+      "reference": "LOCAL_SNAPSHOT"
+    },
+    "THERMAL-G3_actual_host/vestibular_rebuild/mems_tuning_fork.c": {
+      "sha256": "5d568c98cdc79e64340e0f1365bb13be3127b1a0b5dd6ea17d23bc3035863c82",
+      "reference": "LOCAL_SNAPSHOT"
+    },
+    "THERMAL-G3_actual_host/vestibular_rebuild/mems_tuning_fork_3d.c": {
+      "sha256": "31e2151fb08eaf4e857b02e744861005c7d4dd9904c8fc647192152cebb6e401",
+      "reference": "LOCAL_SNAPSHOT"
+    },
+    "THERMAL-G3_actual_host/vestibular_rebuild/planar_relation.py": {
+      "sha256": "924ad195ce9e7baf88e5167bc5351a49d3df76943b54074a4edcaeccd32322c8",
+      "reference": "LOCAL_SNAPSHOT"
+    },
+    "THERMAL-G3_actual_host/vestibular_rebuild/spatial_frontend.py": {
+      "sha256": "e5d1fd6faf16163ad7b81e9e606346bdcb194896b94db10a40b86a7812c28f82",
+      "reference": "LOCAL_SNAPSHOT"
+    },
+    "THERMAL-G3_actual_host/vestibular_rebuild/yaw_theta_history.py": {
+      "sha256": "94b9f4125e39dbb637c37079820baf1acefdcb9bde85389d837c6fbf57cf7469",
+      "reference": "LOCAL_SNAPSHOT"
+    },
+    "THERMAL-G3_actual_host/vestibular_rebuild/yaw_zero_reference.py": {
+      "sha256": "db49c3a7ab9c149cb1c0cd669cfbbeacb0bd1214ab0bc8ead169f518092bfa56",
+      "reference": "LOCAL_SNAPSHOT"
+    }
+  },
+  "cell_cc_excluded": {
+    "historical_experiments": [
+      {
+        "path": "experiments/_debug_sources.py",
+        "sha256": "3a2f7b316405a42d96053d3aa4a5d39c52b5fae4d6048911de224671548d8e5c"
+      },
+      {
+        "path": "experiments/_experiment_symmetric.py",
+        "sha256": "4d34cbab407750c04f8757272746e17926c915d36a55d00c8824d0166a20fbbb"
+      },
+      {
+        "path": "experiments/_full_test.py",
+        "sha256": "15c368c4b954e24a531a7940b4ab4f0a2e6d3c87320c7186028bd136f18d2d11"
+      },
+      {
+        "path": "experiments/_generate_figures.py",
+        "sha256": "a2491a2c8ab7bec6e94e48f622d1bac7a470f65252b8ca5883d5d09ce774cdff"
+      },
+      {
+        "path": "experiments/_n50_expansion.py",
+        "sha256": "32d0e398d26a2bd31eb68d79e24c37f2415c3b85a7b0e343527cf277542be598"
+      },
+      {
+        "path": "experiments/_paper2_figures.py",
+        "sha256": "2c2ade51b1286e3dd77ca655f5224acd3fb576153c569c63146112e0beb4085b"
+      },
+      {
+        "path": "experiments/_paper2_figures_N50.py",
+        "sha256": "04ab9df4c59dd272afdbb387636d5df28e88a92320f582ab1603be16798b21b5"
+      },
+      {
+        "path": "experiments/_paper2_n_sweep.py",
+        "sha256": "8b5ac55f505e2b87945ba01e58f5ee38d26fb8b86fdf9888e6b3c0f4fccfe144"
+      },
+      {
+        "path": "experiments/_phase1_derc_latin.py",
+        "sha256": "1c9aa3aec5a159e57fb5d31d68686adf5cda46fb5ceec9b1c0ece911b83e89a0"
+      },
+      {
+        "path": "experiments/_phase1_diag.py",
+        "sha256": "5c43c67d8b7bb24e8e0f07c0f82b01d31a2f31662c25fc2df819f3f1588bdbb1"
+      },
+      {
+        "path": "experiments/_phase1_diag2.py",
+        "sha256": "6f99563a20ead2ff0a9ae950605a6d8ddf99b85baedbf1cbdfa34621b68cf8c1"
+      },
+      {
+        "path": "experiments/_phase1_figures.py",
+        "sha256": "c860301375c71830d24dad222d7d29591d07f154194f7750bb7ba815b6d7ab62"
+      },
+      {
+        "path": "experiments/_phase1_medium_test.py",
+        "sha256": "ae2df15325520ada386a1dd4b83d524b28e48be453cc37e706ed2c201f75a0fe"
+      },
+      {
+        "path": "experiments/_phase1_system_test.py",
+        "sha256": "16f112149cd34fe50c0b514b908b77d3519c34d5564141e169c24ddb85d9dd38"
+      },
+      {
+        "path": "experiments/_phase2_hh_test.py",
+        "sha256": "489cca1062fe379432fa473c37859df3ab1c57a9de6505e8cc5055b650697efd"
+      },
+      {
+        "path": "experiments/_phase3_vestibular_test.py",
+        "sha256": "b2ef9296daabadb1ff88aac7cb20f14b469fd5ca8490af708242430073a0967e"
+      },
+      {
+        "path": "experiments/_phase4_full_system.py",
+        "sha256": "e15fbecdadc8093cddd69601e4d93e35f0de4cd00ae3d2561bd77bc9f458caee"
+      },
+      {
+        "path": "experiments/_phase5_pipeline.py",
+        "sha256": "29e2eb3913f19e4f216b3159b94fdc5994a5aaaf8e3eb8542e2d3b58dea8fa95"
+      },
+      {
+        "path": "experiments/_phase5b_stdp_learning.py",
+        "sha256": "c18d980a5bad67af85b474e4798f330dfba717747f6da7799eae3929977f6b04"
+      },
+      {
+        "path": "experiments/_phase5c_training_diagnostic.py",
+        "sha256": "4b42546415fa2eba70dc5e148743faaab823636920aeade910ba7c6cf5131151"
+      },
+      {
+        "path": "experiments/_sensitivity_analysis.py",
+        "sha256": "7e9ed0637596d28c349a771197dca1855fbc346e3bf143072ef3abeeac067c05"
+      },
+      {
+        "path": "experiments/_test_origin.py",
+        "sha256": "67640c5d1d286df4b4e5f17f87de848716402c46295156d9d0b140bc1db6bdff"
+      },
+      {
+        "path": "experiments/_test_retardation.py",
+        "sha256": "5113f84c30d4bd97b0b8db0892bbe0f644167bb53a6b4b4dfbab912bd5a518b7"
+      },
+      {
+        "path": "experiments/ablation_study.py",
+        "sha256": "67eb0069089c5a4b845b10df378e7cee925594bb19abb9d43ab9ef37df909d50"
+      }
+    ],
+    "reason": "Research archive only. Legacy absolute paths, engines.practice_engine and/or other unbound dependencies. No execution.",
+    "unused_pyc": 168,
+    "excluded_metadata": [
+      ".claude/settings.json",
+      ".claude/settings.local.json",
+      "CLAUDE.md"
+    ]
+  },
+  "bindings": {
+    "paired": [
+      "G0 positive",
+      "isolated bias",
+      "sigma_single",
+      "theta",
+      "gyro_demod PWL",
+      "whole / gyro_cut / stone_cut"
+    ],
+    "b1": [
+      "G0 positive + negative extension",
+      "isolated bias with irefp",
+      "port/zero exchange",
+      "cm_adapter",
+      "sigma_double",
+      "two load_driver",
+      "signed taps to common load"
+    ]
+  }
+}
