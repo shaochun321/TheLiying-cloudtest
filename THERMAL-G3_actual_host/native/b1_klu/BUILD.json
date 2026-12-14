@@ -1,0 +1,26 @@
+{
+  "source": "https://deb.debian.org/debian/pool/main/n/ngspice/ngspice_47+ds.orig.tar.gz",
+  "source_sha256": "004b2f7af4c862ed56a89a353e87889b58c21a5a56d13f45a9138d681c3f5dad",
+  "patch_order": [
+    189,
+    191,
+    192,
+    194,
+    209,
+    "COMMIT_SWITCH"
+  ],
+  "configure": "--without-x --without-readline --enable-openmp --enable-osdi --enable-xspice --enable-klu",
+  "compiler": "gcc (Debian 14.2.0-19) 14.2.0",
+  "flags": "CFLAGS = -O2 -s -Wall -Wextra -Wmissing-prototypes -Wstrict-prototypes -Wnested-externs -Wold-style-definition -Wredundant-decls -Wconversion -Wno-unused-but-set-variable -std=gnu11 -fopenmp",
+  "sha256": "d98c63cd0ca906f34c7d886e59e4d90025ce50149867c51cffbd79b112aa85eb",
+  "patches": {
+    "thermal_g3_gyro_reset_run194_20261204.diff": "8481ab4e4e1e3b733c4b71d7023dee9193422b14bd173f6c6423b7ef04229bb8",
+    "thermal_g3_gyro_supply_run191_20261203.diff": "84eadb1679aa553304f80566797d6b5e521cb418b00550efe597404c4005c721",
+    "OBSERVATION_ONLY_209.diff": "fd65568d63ae4d042d2ced6325e4589cf2a6a980776afb8d727164c444617b89",
+    "thermal_g3_gyro_limits_run189_20261203.diff": "a9d265149e913df887eb427cc10065cbbbcc6c359e49b1b22b5d5af183867e0b",
+    "thermal_g3_gyro_refine_run192_20261203.diff": "760f2bcb32ea2da51cb53904f807efb203d61592fe59457510e792f3bfc15680",
+    "COMMIT_SWITCH.diff": "43f75c3e7056999a0ddabecae698ec2c6142d2fcb2eb17e05cc4a1e99137054e"
+  },
+  "driver": "b0740ebee41ca700caa4904ba0606d80402ee21370ae12434712daf0a4c7ea4a",
+  "shadow": "Calculate both, withhold improved trial only in run283. Unchanged includes withheld trials."
+}

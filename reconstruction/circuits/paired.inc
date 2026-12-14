@@ -1,0 +1,12 @@
+Xg_@axis@_gyro @axis@_gyro_port @axis@_gyro_p @axis@_gyro_vsrc @axis@_gyro_rail @axis@_gyro_rest @axis@_gyro_thr @axis@_gyro_por @axis@_gyro_aqb @axis@_gyro_mid @axis@_gyro_zero g0_sensor
+b@axis@_gyro @axis@_gyro_port_drive @axis@_gyro_zero V={0.16666666666666666*v(@axis@_gyro_vsrc)*v(@axis@_gyro_demod)}
+r@axis@_gyro_output @axis@_gyro_port_drive @axis@_gyro_port 200
+r@axis@_gyro_load @axis@_gyro_port @axis@_gyro_zero 2000000
+Xbias_edge_@axis@ vsrc_edge_@axis@ rail_edge_@axis@ rest_edge_@axis@ vthr_edge_@axis@ mid_edge_@axis@ por_edge_@axis@ reverse_iref_n_edge_@axis@ isolated_bias
+Xs_@axis@ rail_edge_@axis@ vsrc_edge_@axis@ rest_edge_@axis@ vthr_edge_@axis@ mid_edge_@axis@ por_edge_@axis@ reverse_iref_n_edge_@axis@ @axis@_xplus_aqb @axis@_xminus_aqb space_plus_edge_@axis@ space_minus_edge_@axis@ space_div_edge_@axis@ sigma_q_edge_@axis@ sigma_p_edge_@axis@ sigma_vm_edge_@axis@ sigma_pair
+Xbias_@axis@_whole vsrc_@axis@_whole rail_@axis@_whole rest_@axis@_whole vthr_@axis@_whole mid_@axis@_whole por_@axis@_whole reverse_iref_n_@axis@_whole isolated_bias
+Xfr_@axis@_whole @axis@_gyro_aqb sigma_p_edge_@axis@ rail_@axis@_whole h1_@axis@_whole h2_@axis@_whole tm_@axis@_whole trip_@axis@_whole tq_@axis@_whole load_@axis@_whole mid_@axis@_whole rest_@axis@_whole vsrc_@axis@_whole vthr_@axis@_whole por_@axis@_whole reverse_iref_n_@axis@_whole theta_core
+Xbias_@axis@_gyro_cut vsrc_@axis@_gyro_cut rail_@axis@_gyro_cut rest_@axis@_gyro_cut vthr_@axis@_gyro_cut mid_@axis@_gyro_cut por_@axis@_gyro_cut reverse_iref_n_@axis@_gyro_cut isolated_bias
+Xfr_@axis@_gyro_cut rail_@axis@_gyro_cut sigma_p_edge_@axis@ rail_@axis@_gyro_cut h1_@axis@_gyro_cut h2_@axis@_gyro_cut tm_@axis@_gyro_cut trip_@axis@_gyro_cut tq_@axis@_gyro_cut load_@axis@_gyro_cut mid_@axis@_gyro_cut rest_@axis@_gyro_cut vsrc_@axis@_gyro_cut vthr_@axis@_gyro_cut por_@axis@_gyro_cut reverse_iref_n_@axis@_gyro_cut theta_core
+Xbias_@axis@_stone_cut vsrc_@axis@_stone_cut rail_@axis@_stone_cut rest_@axis@_stone_cut vthr_@axis@_stone_cut mid_@axis@_stone_cut por_@axis@_stone_cut reverse_iref_n_@axis@_stone_cut isolated_bias
+Xfr_@axis@_stone_cut @axis@_gyro_aqb 0 rail_@axis@_stone_cut h1_@axis@_stone_cut h2_@axis@_stone_cut tm_@axis@_stone_cut trip_@axis@_stone_cut tq_@axis@_stone_cut load_@axis@_stone_cut mid_@axis@_stone_cut rest_@axis@_stone_cut vsrc_@axis@_stone_cut vthr_@axis@_stone_cut por_@axis@_stone_cut reverse_iref_n_@axis@_stone_cut theta_core

@@ -1,0 +1,138 @@
+{
+  "paired-yaw": {
+    "source": "run232",
+    "deck_sha256": "feec9ff33f26306e9a0ff5326b5b5973b5c01a92bc6ffe7f47b105186cf996c3",
+    "input_source": "run-229",
+    "previous_scope": "paired_control",
+    "relocated_lines": [
+      2,
+      1076,
+      1132
+    ]
+  },
+  "paired-plane": {
+    "source": "run233",
+    "deck_sha256": "2f212d639795229b41004da5180c476e10c2eb2b1d1d3dc9cb18c97ddb5ea628",
+    "input_source": "run-230",
+    "previous_scope": "paired_control",
+    "relocated_lines": [
+      2,
+      1076,
+      1132
+    ]
+  },
+  "b1-common": {
+    "source": "b1_recovery/prepared/common",
+    "deck_sha256": "fa0850c358fd0bde677e55a200eb6b214e42d70c8922e9cd665523857891f558",
+    "input_source": "run237",
+    "previous_scope": "unmeasured",
+    "relocated_lines": [],
+    "preflight_sha256": "02d825d330a3955dbf461f46a18498a2fb366e797d11aa96b9a4815344b35a9a",
+    "phase_windows_s": {
+      "rest": [
+        0.02,
+        0.15
+      ],
+      "common": [
+        0.2,
+        0.55
+      ],
+      "recovery": [
+        0.55,
+        1.15
+      ]
+    }
+  },
+  "b1-positive": {
+    "source": "b1_recovery/prepared/positive",
+    "deck_sha256": "fa0850c358fd0bde677e55a200eb6b214e42d70c8922e9cd665523857891f558",
+    "input_source": "run238",
+    "previous_scope": "unmeasured",
+    "relocated_lines": [],
+    "preflight_sha256": "29fdf2bb04e733ef42942a0e88a21249e5f68c424c4c5c06e306678e5ec3b639",
+    "phase_windows_s": {
+      "rest": [
+        0.02,
+        0.15
+      ],
+      "positive": [
+        0.2,
+        0.55
+      ],
+      "recovery": [
+        0.55,
+        1.15
+      ]
+    }
+  },
+  "b1-negative": {
+    "source": "b1_recovery/prepared/negative",
+    "deck_sha256": "fa0850c358fd0bde677e55a200eb6b214e42d70c8922e9cd665523857891f558",
+    "input_source": "run239",
+    "previous_scope": "unmeasured",
+    "relocated_lines": [],
+    "preflight_sha256": "16ffa030df7571489c4e2eb4a64b344d13577fe999876440222d3f0fdde6b53d",
+    "phase_windows_s": {
+      "rest": [
+        0.02,
+        0.15
+      ],
+      "negative": [
+        0.2,
+        0.55
+      ],
+      "recovery": [
+        0.55,
+        1.15
+      ]
+    }
+  },
+  "b1-mixed": {
+    "source": "b1_recovery/prepared/mixed",
+    "deck_sha256": "d4c442775c1c751000a1f928c60639764247c90a97005926ac58c5d95d56648f",
+    "input_source": "run240",
+    "previous_scope": "unmeasured",
+    "relocated_lines": [],
+    "preflight_sha256": "53a94eac121e572a4b8be341b84c88840df9c65f90ce18616dbad90c22a0715a",
+    "phase_windows_s": {
+      "rest": [
+        0.02,
+        0.15
+      ],
+      "common_before_difference": [
+        0.28,
+        0.34
+      ],
+      "mixed": [
+        0.35,
+        0.7
+      ],
+      "mixed_late": [
+        0.47,
+        0.62
+      ],
+      "recovery": [
+        0.75,
+        1.35
+      ]
+    }
+  },
+  "quiet-246": {
+    "source": "run246",
+    "deck_sha256": "941d09a4679b369f7bdddb29e428309623f4a298cb60a49738c10fcc6931617c",
+    "input_source": "run237",
+    "previous_scope": "quiet_only",
+    "relocated_lines": [],
+    "preflight_sha256": "eea9d0f4576fe3daca6ca378b8ec7d6fc1428ddaf5ea9894bab9928f29788880",
+    "phase_windows_s": {}
+  },
+  "quiet-247": {
+    "source": "run247",
+    "deck_sha256": "33eddcf482ce10af36adfe891545d8a357dcb2524f56f3bbd8fe6c943f1b2177",
+    "input_source": "run237",
+    "previous_scope": "quiet_only",
+    "relocated_lines": [],
+    "preflight_sha256": "65998fdb9b74f305b625e3fc9fc88a57247849bfc6fb6fc98011aa101e973167",
+    "phase_windows_s": {}
+  }
+}

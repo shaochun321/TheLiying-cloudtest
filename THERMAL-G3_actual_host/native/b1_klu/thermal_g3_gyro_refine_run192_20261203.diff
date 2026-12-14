@@ -1,0 +1,186 @@
+--- run191/src/maths/KLU/klusmp.c
++++ run192/src/maths/KLU/klusmp.c
+@@ -956,6 +956,8 @@
+ 
+ extern void tg3191_matrix_stage(const KLUmatrix *matrix);
+ 
++#include "tg3192_refinement.inc"
++
+ void
+ SMPsolve (SMPmatrix *Matrix, double RHS[], double Spare[])
+ {
+@@ -978,8 +980,7 @@
+         }
+ 
+         tg3191_matrix_stage(Matrix->SMPkluMatrix);
+-        ret = klu_solve (Matrix->SMPkluMatrix->KLUmatrixSymbolic, Matrix->SMPkluMatrix->KLUmatrixNumeric, (int)Matrix->SMPkluMatrix->KLUmatrixN, 1,
+-                         Matrix->SMPkluMatrix->KLUmatrixIntermediate, Matrix->SMPkluMatrix->KLUmatrixCommon) ;
++        ret = tg3192_solve(Matrix->SMPkluMatrix);
+ 
+         if (ret == 0)
+         {
+--- /dev/null
++++ run192/src/maths/KLU/tg3192_refinement.inc
+@@ -0,0 +1,162 @@
++/* One residual correction per real KLU solve, using the existing factors.
++ * The experimental driver runs one circuit on one ngspice solver thread.
++ */
++#include <float.h>
++#include <math.h>
++
++struct tg3192_row {
++    long double residual;
++    long double magnitude;
++};
++
++struct tg3192_workspace {
++    size_t capacity;
++    double *vectors;
++    struct tg3192_row *rows;
++};
++
++enum tg3192_outcome { TG3192_ROUNDOFF, TG3192_IMPROVED, TG3192_UNCHANGED, TG3192_ERROR };
++
++static bool
++tg3192_reserve(struct tg3192_workspace *workspace, size_t count)
++{
++    if (count <= workspace->capacity)
++        return true;
++    double *vectors = malloc(3 * count * sizeof(*vectors));
++    struct tg3192_row *rows = malloc(count * sizeof(*rows));
++    if (!vectors || !rows) {
++        free(vectors);
++        free(rows);
++        return false;
++    }
++    free(workspace->vectors);
++    free(workspace->rows);
++    workspace->vectors = vectors;
++    workspace->rows = rows;
++    workspace->capacity = count;
++    return true;
++}
++
++static long double
++tg3192_measure(const KLUmatrix *matrix, const double *rhs, const double *solution,
++               struct tg3192_row *rows)
++{
++    unsigned int n = matrix->KLUmatrixN;
++    for (unsigned int i = 0; i < n; i++) {
++        rows[i].residual = rhs[i];
++        rows[i].magnitude = fabsl(rhs[i]);
++    }
++
++    for (unsigned int col = 0; col < n; col++) {
++        long double value = solution[col];
++        if (!isfinite(value))
++            return INFINITY;
++        for (int p = matrix->KLUmatrixAp[col]; p < matrix->KLUmatrixAp[col+1]; p++) {
++            long double product = (long double)matrix->KLUmatrixAx[p] * value;
++            struct tg3192_row *row = &rows[matrix->KLUmatrixAi[p]];
++            row->residual -= product;
++            row->magnitude += fabsl(product);
++        }
++    }
++
++    long double worst = 0;
++    for (unsigned int i = 0; i < n; i++) {
++        if (!isfinite(rows[i].residual) || !isfinite(rows[i].magnitude))
++            return INFINITY;
++        if (rows[i].magnitude > 0) {
++            long double relative = fabsl(rows[i].residual) / rows[i].magnitude;
++            if (relative > worst)
++                worst = relative;
++        }
++    }
++    return worst;
++}
++
++static enum tg3192_outcome
++tg3192_refine(KLUmatrix *matrix, struct tg3192_workspace *workspace, double *solution,
++              long double *before, long double *returned)
++{
++    unsigned int n = matrix->KLUmatrixN;
++    const double *rhs = workspace->vectors;
++    double *correction = workspace->vectors + n;
++    double *trial = workspace->vectors + 2 * (size_t)n;
++    *before = *returned = tg3192_measure(matrix, rhs, solution, workspace->rows);
++    if (!isfinite(*before))
++        return TG3192_ERROR;
++    if (*before <= DBL_EPSILON)
++        return TG3192_ROUNDOFF;
++
++    for (unsigned int i = 0; i < n; i++)
++        correction[i] = (double)workspace->rows[i].residual;
++    int status = matrix->KLUmatrixCommon->status;
++    int solved = klu_solve(matrix->KLUmatrixSymbolic, matrix->KLUmatrixNumeric,
++                          (int)n, 1, correction, matrix->KLUmatrixCommon);
++    matrix->KLUmatrixCommon->status = status;
++    if (!solved)
++        return TG3192_ERROR;
++
++    for (unsigned int i = 0; i < n; i++)
++        trial[i] = solution[i] + correction[i];
++    long double candidate = tg3192_measure(matrix, rhs, trial, workspace->rows);
++    if (!isfinite(candidate))
++        return TG3192_ERROR;
++    if (candidate >= *before)
++        return TG3192_UNCHANGED;
++
++    memcpy(solution, trial, n * sizeof(*solution));
++    *returned = candidate;
++    return TG3192_IMPROVED;
++}
++
++static struct tg3192_workspace tg3192_workspace;
++static unsigned long long tg3192_solves, tg3192_outcomes[4];
++static long double tg3192_max_before, tg3192_max_returned;
++static FILE *tg3192_stats;
++
++static void
++tg3192_write_stats(void)
++{
++    if (!tg3192_stats)
++        return;
++    fprintf(tg3192_stats, "%llu\t%llu\t%llu\t%llu\t%llu\t%.17Lg\t%.17Lg\n",
++            tg3192_solves, tg3192_outcomes[TG3192_ROUNDOFF], tg3192_outcomes[TG3192_IMPROVED],
++            tg3192_outcomes[TG3192_UNCHANGED], tg3192_outcomes[TG3192_ERROR],
++            tg3192_max_before, tg3192_max_returned);
++    fflush(tg3192_stats);
++}
++
++static int
++tg3192_solve(KLUmatrix *matrix)
++{
++    unsigned int n = matrix->KLUmatrixN;
++    double *solution = matrix->KLUmatrixIntermediate;
++    bool ready = n && tg3192_reserve(&tg3192_workspace, n);
++    if (ready)
++        memcpy(tg3192_workspace.vectors, solution, n * sizeof(*solution));
++    int solved = klu_solve(matrix->KLUmatrixSymbolic, matrix->KLUmatrixNumeric,
++                          (int)n, 1, solution, matrix->KLUmatrixCommon);
++
++    long double before = 0, returned = 0;
++    enum tg3192_outcome outcome = solved && ready
++        ? tg3192_refine(matrix, &tg3192_workspace, solution, &before, &returned)
++        : TG3192_ERROR;
++    tg3192_outcomes[outcome]++;
++    if (isfinite(before) && before > tg3192_max_before)
++        tg3192_max_before = before;
++    if (isfinite(returned) && returned > tg3192_max_returned)
++        tg3192_max_returned = returned;
++
++    tg3192_solves++;
++    if (tg3192_solves == 1) {
++        tg3192_stats = fopen("refinement.tsv", "w");
++        if (tg3192_stats) {
++            fputs("linear_solves\tat_roundoff\timproved\tunchanged\terrors\tmax_before\tmax_returned\n",
++                  tg3192_stats);
++            atexit(tg3192_write_stats);
++        }
++        tg3192_write_stats();
++    } else if (tg3192_solves % 128 == 0) {
++        tg3192_write_stats();
++    }
++    return solved;
++}

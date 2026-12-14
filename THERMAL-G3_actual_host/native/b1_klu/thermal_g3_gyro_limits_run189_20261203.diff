@@ -1,0 +1,490 @@
+--- a/src/spicelib/analysis/dctran.c
++++ b/src/spicelib/analysis/dctran.c
+@@ -40,6 +40,8 @@
+ extern int sharedsync(double*, double*, double, double, double, int, int*, int);
+ extern int ng_ident;      /* for debugging */
+ #endif
++
++#include "tg3_startup_trace.inc"
+ 
+ #define INIT_STATS() \
+ do { \
+@@ -190,6 +192,7 @@
+         if (ckt->CKTsoaCheck)
+             error = CKTsoaInit();
+ 
++        tg3_trace_init();
+         ckt->CKTtime = 0;
+         ckt->CKTdelta = 0;
+         ckt->CKTbreak = 1;
+@@ -477,6 +480,7 @@
+         SetAnalyse( "tran", (int)((ckt->CKTtime * 1000.) / ckt->CKTfinalTime + 0.5));
+ #endif
+ 
++    if (tg3_attempts) tg3_trace_proposal(ckt->CKTdelta, ckt->CKTmaxStep);
+     ckt->CKTdelta = MIN(ckt->CKTdelta,ckt->CKTmaxStep);
+ 
+ #ifdef XSPICE
+@@ -504,6 +508,7 @@
+         }
+ #endif
+ 
++        tg3_clip = "after_breakpoint";
+         ckt->CKTdelta = MIN(ckt->CKTdelta, .1 * MIN(ckt->CKTsaveDelta,
+             ckt->CKTbreaks[1] - ckt->CKTbreaks[0]));
+ 
+@@ -529,6 +534,7 @@
+     /* Force the breakpoint if appropriate */
+     else if(ckt->CKTtime + ckt->CKTdelta >= ckt->CKTbreaks[0]) {
+         ckt->CKTsaveDelta = ckt->CKTdelta;
++        tg3_clip = "hit_breakpoint";
+         ckt->CKTdelta = ckt->CKTbreaks[0] - ckt->CKTtime;
+ #ifdef STEPDEBUG
+         (void)printf("delta cut to %g to hit breakpoint\n",ckt->CKTdelta);
+@@ -540,6 +546,7 @@
+        if the second step would be smaller than CKTdelta otherwise.*/
+     else if (ckt->CKTtime + 1.9 * ckt->CKTdelta > ckt->CKTbreaks[0]) {
+         ckt->CKTsaveDelta = ckt->CKTdelta;
++        tg3_clip = "near_breakpoint";
+         ckt->CKTdelta = (ckt->CKTbreaks[0] - ckt->CKTtime) / 2.;
+ #ifdef STEPDEBUG
+         fprintf(stdout, "Delta equalising step at time %e with delta %e\n", ckt->CKTtime, ckt->CKTdelta);
+@@ -554,6 +561,7 @@
+         /* If next time > temporary breakpoint, force it to the breakpoint,
+            and mark that timestep was set by temporary breakpoint */
+         ckt->CKTsaveDelta = ckt->CKTdelta;
++        tg3_clip = "xspice_next_breakpoint";
+         ckt->CKTdelta = g_mif_info.breakpoint.current - ckt->CKTtime;
+         g_mif_info.breakpoint.last = ckt->CKTtime + ckt->CKTdelta;
+     } else {
+@@ -583,6 +591,7 @@
+     if(ckt->CKTtime + ckt->CKTdelta > ckt->CKTbreaks[0]) {
+         ckt->CKTbreak = 1;
+         ckt->CKTsaveDelta = ckt->CKTdelta;
++        tg3_clip = "hit_breakpoint";
+         ckt->CKTdelta = ckt->CKTbreaks[0] - ckt->CKTtime;
+     }
+     /* Try to equalise the last two time steps before the breakpoint,
+@@ -590,6 +599,7 @@
+     else if (!AlmostEqualUlps(ckt->CKTtime + ckt->CKTdelta, ckt->CKTfinalTime, 100)
+              && ckt->CKTtime + 1.9 * ckt->CKTdelta > ckt->CKTbreaks[0]) {
+         ckt->CKTsaveDelta = ckt->CKTdelta;
++        tg3_clip = "near_breakpoint";
+         ckt->CKTdelta = (ckt->CKTbreaks[0] - ckt->CKTtime) / 2.0;
+ #ifdef STEPDEBUG
+         fprintf(stdout, "Delta equalising step at time %e with new delta %e,\n remaining time %e and breakpoint at %e\n",
+@@ -706,6 +716,7 @@
+         }
+ #endif
+         /* Central solver step */
++        tg3_trace_begin(ckt);
+         converged = NIiter(ckt,ckt->CKTtranMaxIter);
+ 
+         ckt->CKTstat->STATtimePts ++;
+@@ -718,11 +729,13 @@
+         }
+         /* txl, cpl addition */
+         if (converged == 1111) {
++            tg3_trace_end(ckt, "ni_return", NAN, converged, ckt->CKTorder);
+                 return(converged);
+         }
+ 
+         /* If no convergence in Central solver step */
+         if(converged != 0) {
++            tg3_trace_end(ckt, "newton_reject", ckt->CKTdelta / 8, converged, 1);
+ 
+ #ifndef SHARED_MODULE
+             ckt->CKTtime = ckt->CKTtime -ckt->CKTdelta;
+@@ -749,6 +762,9 @@
+                - new delta by difference between by retracted time and breakpoint */
+ 
+         past_breakpoint:
++            tg3_trace_end(ckt, "xspice_reject",
++                          g_mif_info.breakpoint.current - (ckt->CKTtime - ckt->CKTdelta),
++                          0, 1);
+             ckt->CKTsaveDelta = ckt->CKTdelta;
+             ckt->CKTtime -= ckt->CKTdelta;
+             ckt->CKTdelta = g_mif_info.breakpoint.current - ckt->CKTtime;
+@@ -781,6 +797,7 @@
+                     ckt->CKTorder = save2;
+                 }
+ #endif
++                tg3_trace_end(ckt, "first_accept", ckt->CKTdelta, 0, ckt->CKTorder);
+                 firsttime = 0;
+ #if !defined SHARED_MODULE
+                 /* no check on first time point */
+@@ -793,7 +810,10 @@
+             newdelta = ckt->CKTdelta;
+             /* Scan through all devices, estimate the truncation error,
+                and reduce the time step, if necessary.*/
++            if (tg3_trace_active) tg3_trace_trunc_begin();
+             error = CKTtrunc(ckt,&newdelta);
++            tg3_trace_trunc_end(ckt, 1, newdelta);
++            if (error) tg3_trace_end(ckt, "trunc_error", newdelta, error, ckt->CKTorder);
+             if(error) {
+                 UPDATE_STATS(DOING_TRAN);
+                 return(error);
+@@ -822,7 +842,10 @@
+                 if ((ckt->CKTorder == 1) && (ckt->CKTmaxOrder > 1)) {
+                     newdelta = ckt->CKTdelta;
+                     ckt->CKTorder = 2;
++                    if (tg3_trace_active) tg3_trace_trunc_begin();
+                     error = CKTtrunc(ckt, &newdelta);
++                    tg3_trace_trunc_end(ckt, 2, newdelta);
++                    if (error) tg3_trace_end(ckt, "trunc_error", newdelta, error, ckt->CKTorder);
+                     if (error) {
+                         UPDATE_STATS(DOING_TRAN);
+                         return(error);
+@@ -831,6 +854,7 @@
+                         ckt->CKTorder = 1;
+                     }
+                 }
++                tg3_trace_end(ckt, "accept", newdelta, 0, ckt->CKTorder);
+                 /* time point OK  - 630 */
+                 ckt->CKTdelta = newdelta;
+ 
+@@ -877,6 +901,7 @@
+                 goto chkStep;  /* line 987 */
+ #endif
+             } else {
++                tg3_trace_end(ckt, "lte_reject", newdelta, 0, ckt->CKTorder);
+                 /* not (newdelta > .9 * ckt->CKTdelta): reject the step
+                 - redo the time
+                 - apply the new (reduced) delta */
+--- a/src/spicelib/analysis/ckttrunc.c
++++ b/src/spicelib/analysis/ckttrunc.c
+@@ -11,6 +11,7 @@
+ 
+ #include "ngspice/ngspice.h"
+ #include "ngspice/cktdefs.h"
++#include "ngspice/tg3_startup_trace.h"
+ #include "ngspice/smpdefs.h"
+ #include "ngspice/devdefs.h"
+ #include "ngspice/sperror.h"
+@@ -36,7 +37,10 @@
+ #ifdef STEPDEBUG
+                 debugtemp = timetemp;
+ #endif /* STEPDEBUG */
++                const double tg3_before = timetemp;
+                 error = DEVices[i]->DEVtrunc(ckt->CKThead[i], ckt, &timetemp);
++                if (tg3_trace_active && timetemp < tg3_before)
++                    tg3_trace_device(DEVices[i]->DEVpublic.name, timetemp);
+                 if (error) {
+                     ckt->CKTstat->STATtranTruncTime += SPfrontEnd->IFseconds()
+                         - startTime;
+--- a/src/spicelib/analysis/cktterr.c
++++ b/src/spicelib/analysis/cktterr.c
+@@ -5,6 +5,7 @@
+ 
+ #include "ngspice/ngspice.h"
+ #include "ngspice/cktdefs.h"
++#include "ngspice/tg3_startup_trace.h"
+ 
+ #define ccap (qcap+1)
+ 
+@@ -74,6 +75,10 @@
+     } else if (ckt->CKTorder > 3) {
+         del = exp(log(del)/ckt->CKTorder);
+     }
++    if (tg3_trace_active && del < *timeStep)
++        tg3_trace_terr(qcap, del, ckt->CKTstate0[qcap], ckt->CKTstate1[qcap],
++                       ckt->CKTstate0[ccap], ckt->CKTstate1[ccap], volttol,
++                       chargetol, factor * fabs(diff[0]));
+     *timeStep = MIN(*timeStep,del);
+     return;
+ }
+--- a/src/spicelib/devices/cap/captrunc.c
++++ b/src/spicelib/devices/cap/captrunc.c
+@@ -8,6 +8,7 @@
+ 
+ #include "ngspice/ngspice.h"
+ #include "ngspice/cktdefs.h"
++#include "ngspice/tg3_startup_trace.h"
+ #include "capdefs.h"
+ #include "ngspice/sperror.h"
+ #include "ngspice/suffix.h"
+@@ -23,7 +24,9 @@
+         for(here = CAPinstances(model); here != NULL ;
+                 here = CAPnextInstance(here)) {
+ 
++            const double tg3_before = *timeStep;
+             CKTterr(here->CAPqcap,ckt,timeStep);
++            if (tg3_trace_active && *timeStep < tg3_before) tg3_trace_owner(here->CAPname, "-");
+         }
+     }
+     return(OK);
+--- a/src/osdi/osditrunc.c
++++ b/src/osdi/osditrunc.c
+@@ -10,6 +10,7 @@
+  */
+ 
+ #include "ngspice/cktdefs.h"
++#include "ngspice/tg3_startup_trace.h"
+ #include "osdidefs.h"
+ 
+ int OSDItrunc(GENmodel *in_model, CKTcircuit *ckt, double *timestep) {
+@@ -26,6 +27,7 @@
+       if (has_boundstep) {
+         double *del = (double *)(((char *)inst) + offset);
+         if (*del < *timestep) {
++          if (tg3_trace_active) tg3_trace_bound(*del, inst->GENname);
+           *timestep = *del;
+         }
+       }
+@@ -33,7 +35,10 @@
+       int state = inst->GENstate + (int)descr->num_states;
+       for (uint32_t i = 0; i < descr->num_nodes; i++) {
+         if (descr->nodes[i].react_residual_off != UINT32_MAX) {
++          const double tg3_before = *timestep;
+           CKTterr(state, ckt, timestep);
++          if (tg3_trace_active && *timestep < tg3_before)
++            tg3_trace_owner(inst->GENname, descr->nodes[i].name);
+           state += 2;
+         }
+       }
+--- a/src/osdi/osdiload.c
++++ b/src/osdi/osdiload.c
+@@ -12,6 +12,7 @@
+ #include "ngspice/iferrmsg.h"
+ #include "ngspice/memory.h"
+ #include "ngspice/ngspice.h"
++#include "ngspice/tg3_startup_trace.h"
+ #include "ngspice/typedefs.h"
+ 
+ #include "osdi.h"
+@@ -255,6 +256,7 @@
+   }
+ 
+   if (eval_flags & EVAL_RET_FLAG_LIM) {
++    if (tg3_trace_active) tg3_trace_osdi_limit();
+     ckt->CKTnoncon++;
+     ckt->CKTtroubleElt = gen_inst;
+   }
+--- a/src/maths/ni/niconv.c
++++ b/src/maths/ni/niconv.c
+@@ -12,6 +12,7 @@
+ 
+ #include "ngspice/ngspice.h"
+ #include "ngspice/cktdefs.h"
++#include "ngspice/tg3_startup_trace.h"
+ #include "ngspice/smpdefs.h"
+ 
+ extern bool ft_ngdebug;
+@@ -50,6 +51,7 @@
+                 fprintf(stderr, "    non-convergence warnings (nan) limited to 10 node %s\n", CKTnodName(ckt, i));
+                 nancount++;
+             }
++            if (tg3_trace_active) tg3_trace_node(node->name, "nonfinite", NAN, NAN);
+             return 1;
+         }
+         if(node->type == SP_VOLTAGE) {
+@@ -60,6 +62,7 @@
+                 printf(" non-convergence at node (type=3) %s (fabs(new-old)>tol --> fabs(%g-%g)>%g)\n",CKTnodName(ckt,i),new,old,tol);
+                 printf("    reltol: %g    voltTol: %g   (tol=reltol*(MAX(fabs(old),fabs(new))) + voltTol)\n",ckt->CKTreltol,ckt->CKTvoltTol);
+ #endif /* STEPDEBUG */
++                if (tg3_trace_active) tg3_trace_node(node->name, "voltage", fabs(new-old), tol);
+                 ckt->CKTtroubleNode = i;
+                 ckt->CKTtroubleElt = NULL;
+                 return(1);
+@@ -72,6 +75,7 @@
+                 printf(" non-convergence at node (type=%d) %s (fabs(new-old)>tol --> fabs(%g-%g)>%g)\n",node->type,CKTnodName(ckt,i),new,old,tol);
+                 printf("    reltol: %g    abstol: %g   (tol=reltol*(MAX(fabs(old),fabs(new))) + abstol)\n",ckt->CKTreltol,ckt->CKTabstol);
+ #endif /* STEPDEBUG */
++                if (tg3_trace_active) tg3_trace_node(node->name, "current", fabs(new-old), tol);
+                 ckt->CKTtroubleNode = i;
+                 ckt->CKTtroubleElt = NULL;
+                 return(1);
+--- /dev/null
++++ b/src/include/ngspice/tg3_startup_trace.h
+@@ -0,0 +1,16 @@
++/* Read-only observations for one single-threaded ngspice transient. */
++#ifndef TG3_STARTUP_TRACE_H
++#define TG3_STARTUP_TRACE_H
++
++extern bool tg3_trace_active;
++
++void tg3_trace_terr(int state, double limit, double charge_now, double charge_old,
++                    double current_now, double current_old, double current_tol,
++                    double charge_tol, double derivative);
++void tg3_trace_owner(const char *instance, const char *terminal);
++void tg3_trace_bound(double limit, const char *instance);
++void tg3_trace_device(const char *device, double limit);
++void tg3_trace_node(const char *node, const char *kind, double update, double threshold);
++void tg3_trace_osdi_limit(void);
++
++#endif
+--- /dev/null
++++ b/src/spicelib/analysis/tg3_startup_trace.inc
+@@ -0,0 +1,172 @@
++/* Included by dctran.c. This state belongs to the recorder alone. */
++#include "ngspice/tg3_startup_trace.h"
++
++bool tg3_trace_active;
++static FILE *tg3_attempts, *tg3_truncations;
++static unsigned long tg3_attempt_id;
++static bool tg3_pending_proposal;
++static double tg3_proposal;
++static const char *tg3_clip;
++static int tg3_order_used, tg3_iters_before, tg3_node_failures, tg3_osdi_limits;
++static const char *tg3_last_node, *tg3_node_kind;
++static double tg3_update, tg3_update_tol;
++
++struct tg3_minimum {
++    const char *device, *kind, *instance, *terminal;
++    int state;
++    double limit, q0, q1, i0, i1, current_tol, charge_tol, derivative;
++};
++static struct tg3_minimum tg3_min;
++
++static void
++tg3_trace_init(void)
++{
++    if (!getenv("TG3_RUN189_TRACE"))
++        return;
++    tg3_attempts = fopen("attempts.tsv", "w");
++    tg3_truncations = fopen("truncations.tsv", "w");
++    if (!tg3_attempts || !tg3_truncations) {
++        fprintf(stderr, "run189 observation files could not be opened\n");
++        return;
++    }
++    setvbuf(tg3_attempts, NULL, _IOLBF, 0);
++    setvbuf(tg3_truncations, NULL, _IOLBF, 0);
++    fputs("id\ttime_s\tstep_s\tproposal_s\tclip\tbreak_s\tdecision\tnext_step_s"
++          "\tni_error\titer_limit\titers\torder_used\torder_next\tnewtrunc"
++          "\tosdi_limits\tnode_failures\tlast_node\tupdate_kind\tupdate\tupdate_tol\n",
++          tg3_attempts);
++    fputs("id\tpass\torder\tproposal_s\tdevice_limit_s\tdevice_type\tmechanism"
++          "\tinstance\tterminal\tstate\tq_now_C\tq_previous_C\ti_now_A\ti_previous_A"
++          "\tcurrent_tol_A\tcharge_tol_A\tweighted_derivative\n", tg3_truncations);
++}
++
++static void
++tg3_trace_proposal(double delta, double max_step)
++{
++    tg3_pending_proposal = true;
++    tg3_proposal = delta;
++    tg3_clip = delta > max_step ? "max_step" : "none";
++}
++
++static void
++tg3_trace_begin(const CKTcircuit *ckt)
++{
++    tg3_trace_active = tg3_attempts && tg3_truncations && ckt->CKTtime <= 0.0201;
++    if (!tg3_trace_active)
++        return;
++    if (!tg3_pending_proposal) {
++        tg3_proposal = ckt->CKTdelta;
++        tg3_clip = "retry";
++    } else if (ckt->CKTdelta == tg3_proposal) {
++        tg3_clip = "none";
++    }
++    tg3_pending_proposal = false;
++    ++tg3_attempt_id;
++    tg3_order_used = ckt->CKTorder;
++    tg3_iters_before = ckt->CKTstat->STATnumIter;
++    tg3_node_failures = tg3_osdi_limits = 0;
++    tg3_last_node = tg3_node_kind = "-";
++    tg3_update = tg3_update_tol = NAN;
++}
++
++static void
++tg3_trace_end(const CKTcircuit *ckt, const char *decision, double next_step,
++              int ni_error, int next_order)
++{
++    if (!tg3_trace_active)
++        return;
++    fprintf(tg3_attempts,
++            "%lu\t%.17g\t%.17g\t%.17g\t%s\t%.17g\t%s\t%.17g"
++            "\t%d\t%d\t%d\t%d\t%d\t%d\t%d\t%d\t%s\t%s\t%.17g\t%.17g\n",
++            tg3_attempt_id, ckt->CKTtime, ckt->CKTdelta, tg3_proposal, tg3_clip,
++            ckt->CKTbreaks[0], decision, next_step, ni_error, ckt->CKTtranMaxIter,
++            ckt->CKTstat->STATnumIter - tg3_iters_before, tg3_order_used,
++            next_order, ckt->CKTnewtrunc, tg3_osdi_limits, tg3_node_failures,
++            tg3_last_node, tg3_node_kind, tg3_update, tg3_update_tol);
++    tg3_trace_active = false;
++}
++
++static void
++tg3_trace_trunc_begin(void)
++{
++    tg3_min = (struct tg3_minimum) {
++        .device = "-", .kind = "-", .instance = "-", .terminal = "-", .state = -1,
++        .limit = NAN, .q0 = NAN, .q1 = NAN, .i0 = NAN, .i1 = NAN,
++        .current_tol = NAN, .charge_tol = NAN, .derivative = NAN
++    };
++}
++
++void
++tg3_trace_terr(int state, double limit, double charge_now, double charge_old,
++              double current_now, double current_old, double current_tol,
++              double charge_tol, double derivative)
++{
++    tg3_min.kind = "charge_lte";
++    tg3_min.instance = tg3_min.terminal = "-";
++    tg3_min.state = state;
++    tg3_min.limit = limit;
++    tg3_min.q0 = charge_now;
++    tg3_min.q1 = charge_old;
++    tg3_min.i0 = current_now;
++    tg3_min.i1 = current_old;
++    tg3_min.current_tol = current_tol;
++    tg3_min.charge_tol = charge_tol;
++    tg3_min.derivative = derivative;
++}
++
++void
++tg3_trace_owner(const char *instance, const char *terminal)
++{
++    tg3_min.instance = instance;
++    tg3_min.terminal = terminal;
++}
++
++void
++tg3_trace_bound(double limit, const char *instance)
++{
++    tg3_trace_trunc_begin();
++    tg3_min.kind = "osdi_bound";
++    tg3_min.instance = instance;
++    tg3_min.limit = limit;
++}
++
++void
++tg3_trace_device(const char *device, double limit)
++{
++    if (tg3_min.limit != limit) {
++        tg3_trace_trunc_begin();
++        tg3_min.kind = "unmapped";
++    }
++    tg3_min.limit = limit;
++    tg3_min.device = device;
++}
++
++void
++tg3_trace_node(const char *node, const char *kind, double update, double threshold)
++{
++    ++tg3_node_failures;
++    tg3_last_node = node;
++    tg3_node_kind = kind;
++    tg3_update = update;
++    tg3_update_tol = threshold;
++}
++
++void
++tg3_trace_osdi_limit(void)
++{
++    ++tg3_osdi_limits;
++}
++
++static void
++tg3_trace_trunc_end(const CKTcircuit *ckt, int pass, double proposed)
++{
++    if (!tg3_trace_active)
++        return;
++    fprintf(tg3_truncations,
++            "%lu\t%d\t%d\t%.17g\t%.17g\t%s\t%s\t%s\t%s\t%d"
++            "\t%.17g\t%.17g\t%.17g\t%.17g\t%.17g\t%.17g\t%.17g\n",
++            tg3_attempt_id, pass, ckt->CKTorder, proposed, tg3_min.limit,
++            tg3_min.device, tg3_min.kind, tg3_min.instance, tg3_min.terminal,
++            tg3_min.state, tg3_min.q0, tg3_min.q1, tg3_min.i0, tg3_min.i1,
++            tg3_min.current_tol, tg3_min.charge_tol, tg3_min.derivative);
++}

@@ -1,0 +1,50 @@
+{
+  "paired-yaw": {
+    "circuit": "paired",
+    "axis": "yaw",
+    "input": "paired-yaw",
+    "stop_s": 3.75
+  },
+  "paired-plane": {
+    "circuit": "paired",
+    "axis": "xy",
+    "input": "paired-plane",
+    "stop_s": 3.75
+  },
+  "b1-common": {
+    "circuit": "b1",
+    "axis": "xy",
+    "input": "common",
+    "stop_s": 1.15
+  },
+  "b1-positive": {
+    "circuit": "b1",
+    "axis": "xy",
+    "input": "positive",
+    "stop_s": 1.15
+  },
+  "b1-negative": {
+    "circuit": "b1",
+    "axis": "xy",
+    "input": "negative",
+    "stop_s": 1.15
+  },
+  "b1-mixed": {
+    "circuit": "b1",
+    "axis": "xy",
+    "input": "mixed",
+    "stop_s": 1.35
+  },
+  "quiet-246": {
+    "circuit": "b1",
+    "axis": "xy",
+    "input": "common",
+    "stop_s": 0.0005
+  },
+  "quiet-247": {
+    "circuit": "b1",
+    "axis": "xy",
+    "input": "common",
+    "stop_s": 0.01
+  }
+}

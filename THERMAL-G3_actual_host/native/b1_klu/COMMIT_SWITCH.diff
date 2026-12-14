@@ -1,0 +1,12 @@
+--- ../clean/src/maths/KLU/tg3192_refinement.inc	2026-12-13 07:02:43.708267928 +0000
++++ src/maths/KLU/tg3192_refinement.inc	2026-12-13 07:02:56.723363276 +0000
+@@ -110,6 +110,9 @@
+     if (candidate >= *before)
+         return TG3192_UNCHANGED;
+ 
++    /* Both arms compute the trial. Only commit differs. */
++    if (getenv("B1_SHADOW_ONLY"))
++        return TG3192_UNCHANGED;
+     memcpy(solution, trial, n * sizeof(*solution));
+     *returned = candidate;
+     tg3193_returned = tg3193_witness(matrix, workspace, candidate);

@@ -1,0 +1,434 @@
+{
+  "backend_manifest_sha256": "581ce77f688e4138c17c5c7c33c40fcdfe00400d1f61746bb7cd3a9946ca3a3f",
+  "env": {
+    "TG3_RUN189_TRACE": "1",
+    "TG3_KCL209_FROM": "0",
+    "TG3_KCL209_UNTIL": "1e-7",
+    "TG3_KCL209_HN": "bridge_center",
+    "TG3_KCL209_HP": "xy_xminus_tap"
+  },
+  "cases": {
+    "full-quiet": {
+      "reference_run": 284,
+      "inputs": {
+        "BENCH.cir": "ffc7f3ca758e4b734b3910183068ebbec211cef245fb2a177b472f1970a63a95",
+        "WORLD_3D_STATES.npz": "48c14a5e5f3e2f1ba8d1eb013077e47b7b05feccafee8f8d7120bf5734989108",
+        "ACTUATION.inc": "6a9ed7e1ee6397d4c3252cbaf6d5249237fd23fc3eee19cc48892e94c7c53f13",
+        "c05_ekv26_typ.lib": "f6acb2379baacfdb5f53cfc30015f3b7c5690bb1118a5e32a678b76c0b739634",
+        "ekv26_linux.osdi": "7c07ae3728941189b77bf0ecfca5ebe56473d01eedc6ea59c46cc32bfdb9a43f"
+      },
+      "stop_s": 0.01,
+      "evidence": {
+        "SCORE.json": "27a1b74b76e86aa7c9e3fcd782aacb56399f3e781b58caa6624174a58fa57f45",
+        "READY_OP.raw": "95817eed787f794f4df73bb4c49473805d91dfe9012c0705e6ae9d3bfad36892",
+        "accepted_order.bin": "9a2511185dbf5f314777d593694274a50481aa0406ebc844af36ce27fd8432cd",
+        "ngspice.log": "ec207e1610a30cac04c21973ea46b250466246709995f4bc36b1f3513d6de9cb",
+        "RAW_IDENTITY.json": "739228244b1657bb09da4f67ca440bd9e9935a97f303f358749427b21f9a58f8",
+        "STRUCTURAL_PREFLIGHT.json": "976dd3fc255f2798552392ae912c441f59e47e58a90a423c12c0bf58054741a0",
+        "RUNTIME.json": "7ebcf9d2f4fecb4b1991df73718f3fb9b20705e0d71a39c594ce500b35a2438e",
+        "START.json": "f564dc38dddee32ec619bc9480e7aa0ae58ff27a2d8bd14563b1d4427b73b258",
+        "EXECUTION.json": "9e251408be145904e41219b44fb07e943d62ed2855b52e1b5856b0113b051fb1",
+        "BUILD.json": "c2420c7de9955c2d7e663815c7ddcce5fbf4b38b4095a2fd4b8711e816d926c5"
+      },
+      "window": {
+        "rest": [
+          0,
+          0.01
+        ]
+      },
+      "geometry": {
+        "xplus": {
+          "position_m": [
+            0.1,
+            0.0,
+            0.0
+          ],
+          "sensitive_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "node": "xy_xplus_input",
+          "knots": 461,
+          "end_s": 1.15
+        },
+        "xminus": {
+          "position_m": [
+            -0.1,
+            -0.0,
+            -0.0
+          ],
+          "sensitive_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "node": "xy_xminus_input",
+          "knots": 461,
+          "end_s": 1.15
+        }
+      }
+    },
+    "full-common": {
+      "reference_run": 285,
+      "inputs": {
+        "BENCH.cir": "df4b1e98cabb550e885484aabfdb7a1f68ee54f6712bd6d4241a4dd1ee8f702b",
+        "WORLD_3D_STATES.npz": "48c14a5e5f3e2f1ba8d1eb013077e47b7b05feccafee8f8d7120bf5734989108",
+        "ACTUATION.inc": "6a9ed7e1ee6397d4c3252cbaf6d5249237fd23fc3eee19cc48892e94c7c53f13",
+        "c05_ekv26_typ.lib": "f6acb2379baacfdb5f53cfc30015f3b7c5690bb1118a5e32a678b76c0b739634",
+        "ekv26_linux.osdi": "7c07ae3728941189b77bf0ecfca5ebe56473d01eedc6ea59c46cc32bfdb9a43f"
+      },
+      "stop_s": 1.15,
+      "evidence": {
+        "SCORE.json": "c03325f3a2d7bac8f1a4b261cacfc670a8b6f156c32c7972905dc0079b58c198",
+        "READY_OP.raw": "ed2017cadcf624c6f928f2f9c52398d43891eb5b63618406c0f926d469966a33",
+        "accepted_order.bin": "6890fd418435effe0634282804f066adccade31ae81e6bb93e04c709a89c1da0",
+        "ngspice.log": "3c3b8029adfd24aa58564fba9252412f9ee38ee7295bbb62560948e993f98c14",
+        "RAW_IDENTITY.json": "402ccca4a301bc6dc9d4236d554b0ef2cb5647b6ae8798e63540c4dbe122815d",
+        "STRUCTURAL_PREFLIGHT.json": "976dd3fc255f2798552392ae912c441f59e47e58a90a423c12c0bf58054741a0",
+        "RUNTIME.json": "5b059526bb502cd4aabcfd19a3ea9cec0ae92acbf14ebbaea8e6b408e2bde77d",
+        "START.json": "8c8edf1a851fb62c1b09eb1d4c830e311ba40555678ec53198c77f198de4e07c",
+        "EXECUTION.json": "7f4c1873fb21a3b8f79f65386defbb4ee119ef863414d050a0357c1ab7c680dc",
+        "BUILD.json": "0cc12e89b5f18e66efd611b19820662bf3f9a21416c7650e97c7265aa9b133f1"
+      },
+      "window": {
+        "rest": [
+          0.02,
+          0.15
+        ],
+        "common": [
+          0.2,
+          0.55
+        ],
+        "recovery": [
+          0.55,
+          1.15
+        ]
+      },
+      "geometry": {
+        "xplus": {
+          "position_m": [
+            0.1,
+            0.0,
+            0.0
+          ],
+          "sensitive_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "node": "xy_xplus_input",
+          "knots": 461,
+          "end_s": 1.15
+        },
+        "xminus": {
+          "position_m": [
+            -0.1,
+            -0.0,
+            -0.0
+          ],
+          "sensitive_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "node": "xy_xminus_input",
+          "knots": 461,
+          "end_s": 1.15
+        }
+      }
+    },
+    "full-positive": {
+      "reference_run": 286,
+      "inputs": {
+        "BENCH.cir": "df4b1e98cabb550e885484aabfdb7a1f68ee54f6712bd6d4241a4dd1ee8f702b",
+        "WORLD_3D_STATES.npz": "9d793136e5b7a9b6374d14c798831d0382d0efd3b3d6e8222f41a0a6c350be67",
+        "ACTUATION.inc": "5042f337ab0328a286480a107212a74f9a36f53335eaaf2c0c19eb56fa4b0ee1",
+        "c05_ekv26_typ.lib": "f6acb2379baacfdb5f53cfc30015f3b7c5690bb1118a5e32a678b76c0b739634",
+        "ekv26_linux.osdi": "7c07ae3728941189b77bf0ecfca5ebe56473d01eedc6ea59c46cc32bfdb9a43f"
+      },
+      "stop_s": 1.15,
+      "evidence": {
+        "SCORE.json": "76eeda814ce6805efcfbadbc5c61ab6c5f1274f0d79e18ac44d3faa65b7ee7ce",
+        "READY_OP.raw": "af67f6094688f50ae14869c336e371f242d58dfc687090b91caa458666e70041",
+        "accepted_order.bin": "763b3681cb968388e02f84fb813afaf614e6ba77012810d7a477699920ac2b03",
+        "ngspice.log": "1975253fc7be092ee77290629c2c0fc980d44e7bf3643f2b31096e0c00426c80",
+        "RAW_IDENTITY.json": "58289029657690d9a1bf1fd588fc9cd87667106737cb1b370696c5860da73b8e",
+        "STRUCTURAL_PREFLIGHT.json": "976dd3fc255f2798552392ae912c441f59e47e58a90a423c12c0bf58054741a0",
+        "RUNTIME.json": "ce30c4078715c06050df1fbe6ba451897dc85424092dadce09b270c8d9a9c0da",
+        "START.json": "f11e31f0f435ec315377eb285675aa29c176dd1dce38a8b5d0383f843c7082e3",
+        "EXECUTION.json": "b3a1084478ef5c008b51620d3edb2d09720ae22f7ba12ee9cb8ffe28e7b7afed",
+        "BUILD.json": "cd1354eef9ee6427923c8aab2ce368e7483775593eaa32881690189c68eb9746"
+      },
+      "window": {
+        "rest": [
+          0.02,
+          0.15
+        ],
+        "positive": [
+          0.2,
+          0.55
+        ],
+        "recovery": [
+          0.55,
+          1.15
+        ]
+      },
+      "geometry": {
+        "xplus": {
+          "position_m": [
+            0.1,
+            0.0,
+            0.0
+          ],
+          "sensitive_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "node": "xy_xplus_input",
+          "knots": 461,
+          "end_s": 1.15
+        },
+        "xminus": {
+          "position_m": [
+            -0.1,
+            -0.0,
+            -0.0
+          ],
+          "sensitive_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "node": "xy_xminus_input",
+          "knots": 461,
+          "end_s": 1.15
+        }
+      }
+    },
+    "full-negative": {
+      "reference_run": 287,
+      "inputs": {
+        "BENCH.cir": "df4b1e98cabb550e885484aabfdb7a1f68ee54f6712bd6d4241a4dd1ee8f702b",
+        "WORLD_3D_STATES.npz": "82da921258c8a09109f1fa8d1b719e85f10ddded7d33e73a606edb63e3816268",
+        "ACTUATION.inc": "9b22df219ec6091a8a3b483f083b8f09e082e10a5de3a0ec0c7d023c35e0cd4e",
+        "c05_ekv26_typ.lib": "f6acb2379baacfdb5f53cfc30015f3b7c5690bb1118a5e32a678b76c0b739634",
+        "ekv26_linux.osdi": "7c07ae3728941189b77bf0ecfca5ebe56473d01eedc6ea59c46cc32bfdb9a43f"
+      },
+      "stop_s": 1.15,
+      "evidence": {
+        "SCORE.json": "cfc4363fd981e35e169cb05c9b88e464e96c00074455635ea05cf1a9757ecbdf",
+        "READY_OP.raw": "87ee2644ee4904513011f998aaac398e1737e7f2d0a9456ee1b1ee8c1ce6b763",
+        "accepted_order.bin": "aae191f309ba852219413d50dd2f717f353fc691ef7f8c7514cd0f72a939e6e6",
+        "ngspice.log": "2ee617518255df553320231af6aa46900f8d57a382827e280f8e859b1a7b9ee5",
+        "RAW_IDENTITY.json": "5ef05e9e63ff5a63f7444b714309356f555775be7f95391e2fd9ee20f7ecf5d2",
+        "STRUCTURAL_PREFLIGHT.json": "976dd3fc255f2798552392ae912c441f59e47e58a90a423c12c0bf58054741a0",
+        "RUNTIME.json": "b9264ef6e36680479cd3ac0a28c3ed3be1b7825af05dd30482b269210f48f78c",
+        "START.json": "c7ba6de0c4f536b9c7652e33dd58450e55dc36ab168295d7d2ddecb1381946ac",
+        "EXECUTION.json": "964c4e8fbdc6f8fdc6a5e3f83a634ee2a0948e122f88d7fcc7e898f4ce311fe0",
+        "BUILD.json": "ceb7d25eb63380580d3f9b54c05c1d31c5333dacc8e27d61e3ae5e0a485614d1"
+      },
+      "window": {
+        "rest": [
+          0.02,
+          0.15
+        ],
+        "negative": [
+          0.2,
+          0.55
+        ],
+        "recovery": [
+          0.55,
+          1.15
+        ]
+      },
+      "geometry": {
+        "xplus": {
+          "position_m": [
+            0.1,
+            0.0,
+            0.0
+          ],
+          "sensitive_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "node": "xy_xplus_input",
+          "knots": 461,
+          "end_s": 1.15
+        },
+        "xminus": {
+          "position_m": [
+            -0.1,
+            -0.0,
+            -0.0
+          ],
+          "sensitive_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "node": "xy_xminus_input",
+          "knots": 461,
+          "end_s": 1.15
+        }
+      }
+    },
+    "full-reversal": {
+      "reference_run": 288,
+      "inputs": {
+        "BENCH.cir": "a6ecfa35088e9d7d1bd8d3d779cba93a7562455c47e776e20b51e542c3b9a76f",
+        "WORLD_3D_STATES.npz": "1ef57e642a029839fa76e3498899fd3e1ca2222d462c094cfc2759887e06801c",
+        "ACTUATION.inc": "c00690430810591b1d18a58face740c85989a6113387b3d18d95c3097f05bcea",
+        "c05_ekv26_typ.lib": "f6acb2379baacfdb5f53cfc30015f3b7c5690bb1118a5e32a678b76c0b739634",
+        "ekv26_linux.osdi": "7c07ae3728941189b77bf0ecfca5ebe56473d01eedc6ea59c46cc32bfdb9a43f"
+      },
+      "stop_s": 1.6,
+      "evidence": {
+        "SCORE.json": "13f595c16b46ae62dd220604173fc4468b67fcb69072c1927fa8d892be04416e",
+        "READY_OP.raw": "14c491968199eaecc0e482d806a04f900dd9138d49db07650bb44636b201518c",
+        "accepted_order.bin": "2e56cde346ad19c85313854bcbb1604d66d086017000dde477abc9a368d26d9f",
+        "ngspice.log": "586aa4de1c762fa672adcd1ca76f9ed0360d8d358dbe521261b87ade79b34579",
+        "RAW_IDENTITY.json": "c85f42b6d5fc6a8ddd0def060778536a2575fe4aece5918f90a0ce434cb42ea9",
+        "STRUCTURAL_PREFLIGHT.json": "976dd3fc255f2798552392ae912c441f59e47e58a90a423c12c0bf58054741a0",
+        "RUNTIME.json": "03c43ff6ac0a07fb6a6147ef48bd6597c9403f550006141b5650266865d08bb9",
+        "START.json": "459fe28061806c227c0ccd4543f11b996c958449589a7634353bfc3136a475fc",
+        "EXECUTION.json": "d7ad5ffef11bb45b5e548a5f17a109f7c932a372cd0b46ebc9037f3861900fb8",
+        "BUILD.json": "02af9afc37cfd7ecd708160cdcff014978b142b786319e3c82343ab427c6cdbf"
+      },
+      "window": {
+        "rest": [
+          0.02,
+          0.15
+        ],
+        "before": [
+          0.2,
+          0.5
+        ],
+        "transition": [
+          0.5,
+          0.6
+        ],
+        "after": [
+          0.6,
+          0.95
+        ],
+        "recovery": [
+          1.0,
+          1.6
+        ]
+      },
+      "geometry": {
+        "xplus": {
+          "position_m": [
+            0.1,
+            0.0,
+            0.0
+          ],
+          "sensitive_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "node": "xy_xplus_input",
+          "knots": 641,
+          "end_s": 1.6
+        },
+        "xminus": {
+          "position_m": [
+            -0.1,
+            -0.0,
+            -0.0
+          ],
+          "sensitive_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "node": "xy_xminus_input",
+          "knots": 641,
+          "end_s": 1.6
+        }
+      }
+    },
+    "full-mixed": {
+      "reference_run": 289,
+      "inputs": {
+        "BENCH.cir": "ac964e33769fbd71a1c73da75e9aea13b822fc9ea13a5d0e69cfb5b24e24fa88",
+        "WORLD_3D_STATES.npz": "73d57e8005756e51a935a903f0d58d3c4e17a75cb7d3ba5c0c3656392c354654",
+        "ACTUATION.inc": "c5d4eb2fb422919fad27149ce984ef771c8c6a4cd1e0faf5a713d254cf367c0a",
+        "c05_ekv26_typ.lib": "f6acb2379baacfdb5f53cfc30015f3b7c5690bb1118a5e32a678b76c0b739634",
+        "ekv26_linux.osdi": "7c07ae3728941189b77bf0ecfca5ebe56473d01eedc6ea59c46cc32bfdb9a43f"
+      },
+      "stop_s": 1.35,
+      "evidence": {
+        "SCORE.json": "6431993effc58d32f9d6623bd4911d69bb632055cc845f2a7b76b946b374eec1",
+        "READY_OP.raw": "18b94be5f2262d66b220540015046316eb2969c9494892a64591ea6bbaf9c337",
+        "accepted_order.bin": "e8847c9daf05d4d5959a028a4d3e58426d689140bb7b83c5929f09e36961bc60",
+        "ngspice.log": "616e3d809694cd2a751b62d0b89934add4771e401099aae869232edaa193f708",
+        "RAW_IDENTITY.json": "216674a01ea346e9f1623546c2ad17d30eb735eca457d8674d6214bb486945e6",
+        "STRUCTURAL_PREFLIGHT.json": "976dd3fc255f2798552392ae912c441f59e47e58a90a423c12c0bf58054741a0",
+        "RUNTIME.json": "1ebff86cc33116cc14176af71cb141884701e1bb402b304012fc05ef22c2029a",
+        "START.json": "27dcb8ae9fb95f8c353b412b00aec91b8817a055e34dbf5f85a2b929d2acb9ba",
+        "EXECUTION.json": "ebee3d3ebb66a21fc3581abf0f219e36a70381cb8e2499e11334c201dd33b1df",
+        "BUILD.json": "ef6c0af07ca9c8029a24ea0367262bdcb19dfca20ae5892d5d72d7851360338b"
+      },
+      "window": {
+        "rest": [
+          0.02,
+          0.15
+        ],
+        "common_before_difference": [
+          0.28,
+          0.34
+        ],
+        "mixed": [
+          0.35,
+          0.7
+        ],
+        "mixed_late": [
+          0.47,
+          0.62
+        ],
+        "recovery": [
+          0.75,
+          1.35
+        ]
+      },
+      "geometry": {
+        "xplus": {
+          "position_m": [
+            0.1,
+            0.0,
+            0.0
+          ],
+          "sensitive_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "node": "xy_xplus_input",
+          "knots": 541,
+          "end_s": 1.35
+        },
+        "xminus": {
+          "position_m": [
+            -0.1,
+            -0.0,
+            -0.0
+          ],
+          "sensitive_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "node": "xy_xminus_input",
+          "knots": 541,
+          "end_s": 1.35
+        }
+      }
+    }
+  }
+}

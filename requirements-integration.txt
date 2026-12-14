@@ -1,0 +1,5 @@
+# Verified in Linux CPython 3.12.14. Legacy tests use pytest.
+numpy==2.3.5
+scipy==1.17.0
+pytest==8.4.2
+zstandard==0.25.0

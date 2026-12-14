@@ -1,0 +1,130 @@
+--- run189/src/spicelib/analysis/tg3_startup_trace.inc
++++ run191/src/spicelib/analysis/tg3_startup_trace.inc
+@@ -17,6 +17,8 @@
+     double limit, q0, q1, i0, i1, current_tol, charge_tol, derivative;
+ };
+ static struct tg3_minimum tg3_min;
++
++#include "tg3191_matrix.inc"
+ 
+ static void
+ tg3_trace_init(void)
+@@ -51,7 +53,8 @@
+ static void
+ tg3_trace_begin(const CKTcircuit *ckt)
+ {
+-    tg3_trace_active = tg3_attempts && tg3_truncations && ckt->CKTtime <= 0.0201;
++    tg3_trace_active = tg3_attempts && tg3_truncations && ckt->CKTtime <= 0.0601;
++    tg3191_begin(ckt);
+     if (!tg3_trace_active)
+         return;
+     if (!tg3_pending_proposal) {
+--- run189/src/spicelib/analysis/dctran.c
++++ run191/src/spicelib/analysis/dctran.c
+@@ -901,6 +901,7 @@
+                 goto chkStep;  /* line 987 */
+ #endif
+             } else {
++                tg3191_capture(ckt);
+                 tg3_trace_end(ckt, "lte_reject", newdelta, 0, ckt->CKTorder);
+                 /* not (newdelta > .9 * ckt->CKTdelta): reject the step
+                 - redo the time
+--- run189/src/maths/KLU/klusmp.c
++++ run191/src/maths/KLU/klusmp.c
+@@ -954,6 +954,8 @@
+  * SMPsolve()
+  */
+ 
++extern void tg3191_matrix_stage(const KLUmatrix *matrix);
++
+ void
+ SMPsolve (SMPmatrix *Matrix, double RHS[], double Spare[])
+ {
+@@ -975,6 +977,7 @@
+             }
+         }
+ 
++        tg3191_matrix_stage(Matrix->SMPkluMatrix);
+         ret = klu_solve (Matrix->SMPkluMatrix->KLUmatrixSymbolic, Matrix->SMPkluMatrix->KLUmatrixNumeric, (int)Matrix->SMPkluMatrix->KLUmatrixN, 1,
+                          Matrix->SMPkluMatrix->KLUmatrixIntermediate, Matrix->SMPkluMatrix->KLUmatrixCommon) ;
+ 
+--- run189/src/spicelib/analysis/tg3191_matrix.inc
++++ run191/src/spicelib/analysis/tg3191_matrix.inc
+@@ -0,0 +1,77 @@
++/* Observes the assembled KLU input at the last iteration of an LTE rejection. */
++#include "ngspice/smpdefs.h"
++
++static const CKTcircuit *tg3191_trial;
++static const KLUmatrix *tg3191_matrix;
++static double *tg3191_ax, *tg3191_b, *tg3191_loaded;
++static unsigned int tg3191_n, tg3191_nz;
++static bool tg3191_done[2];
++
++void tg3191_matrix_stage(const KLUmatrix *matrix);
++void tg3191_matrix_stage(const KLUmatrix *matrix)
++{
++    if (!tg3191_trial || tg3191_done[tg3191_trial->CKTtime >= 0.020])
++        return;
++    unsigned int n = matrix->KLUmatrixN, nz = matrix->KLUmatrixNZ;
++    if (!n || !nz || n > 20000 || nz > 250000)
++        return;
++    if (!tg3191_ax) {
++        tg3191_ax = malloc(nz * sizeof(double));
++        tg3191_b = malloc(n * sizeof(double));
++        tg3191_loaded = malloc(n * sizeof(double));
++        tg3191_n = n;
++        tg3191_nz = nz;
++    }
++    if (!tg3191_ax || !tg3191_b || !tg3191_loaded ||
++        n != tg3191_n || nz != tg3191_nz)
++        return;
++    memcpy(tg3191_ax, matrix->KLUmatrixAx, nz * sizeof(double));
++    memcpy(tg3191_b, matrix->KLUmatrixIntermediate, n * sizeof(double));
++    for (unsigned int i = 0; i < n; i++) {
++        unsigned int node = matrix->KLUmatrixNodeCollapsingNewToOld[i+1];
++        tg3191_loaded[i] = tg3191_trial->CKTrhsOld[node];
++    }
++    tg3191_matrix = matrix;
++}
++
++static void tg3191_begin(const CKTcircuit *ckt)
++{
++    tg3191_trial = tg3_trace_active && ckt->CKTkluMODE && ckt->CKTtime >= 0.004
++                 ? ckt : NULL;
++    tg3191_matrix = NULL;
++}
++
++static void tg3191_capture(const CKTcircuit *ckt)
++{
++    int phase = ckt->CKTtime >= 0.020;
++    const KLUmatrix *m = tg3191_matrix;
++    if (!m || tg3191_done[phase] || tg3_min.state < 0 ||
++        !tg3_min.instance || !strstr(tg3_min.instance, "_hn_c1"))
++        return;
++
++    const char *path = phase ? "matrix_after_ramp.bin" : "matrix_before_ramp.bin";
++    FILE *f = fopen(path, "wb");
++    if (!f)
++        return;
++    fprintf(f, "TG3-KLU-191 %u %u %lu %.17g %s %d\n", tg3191_n, tg3191_nz,
++            tg3_attempt_id, ckt->CKTtime, tg3_min.instance, ckt->CKTorder);
++    const double history[] = {
++        ckt->CKTag[0], ckt->CKTdeltaOld[0], ckt->CKTdeltaOld[1], ckt->CKTdeltaOld[2],
++        tg3_min.q0, tg3_min.q1, ckt->CKTstate2[tg3_min.state], ckt->CKTstate3[tg3_min.state],
++        tg3_min.i0, tg3_min.current_tol, tg3_min.charge_tol, tg3_min.derivative, tg3_min.limit
++    };
++    fwrite(history, sizeof(double), sizeof(history)/sizeof(history[0]), f);
++    fwrite(m->KLUmatrixAp, sizeof(int), tg3191_n + 1U, f);
++    fwrite(m->KLUmatrixAi, sizeof(int), tg3191_nz, f);
++    fwrite(m->KLUmatrixNodeCollapsingNewToOld + 1, sizeof(unsigned int), tg3191_n, f);
++    fwrite(tg3191_ax, sizeof(double), tg3191_nz, f);
++    fwrite(tg3191_b, sizeof(double), tg3191_n, f);
++    fwrite(tg3191_loaded, sizeof(double), tg3191_n, f);
++    fwrite(m->KLUmatrixIntermediate, sizeof(double), tg3191_n, f);
++    for (const CKTnode *node = ckt->CKTnodes; node; node = node->next) {
++        if (node->name)
++            fprintf(f, "%d\t%s\n", node->number, node->name);
++    }
++    if (fclose(f) == 0)
++        tg3191_done[phase] = true;
++}

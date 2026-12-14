@@ -1,0 +1,12 @@
+{
+  "proof_mass_frequency_Hz": 1000.0,
+  "proof_mass_gap_m": 4e-06,
+  "loaded_output_R_ohm": 200.0,
+  "load_ohm": 2000000.0,
+  "g0_baseline_tau_s": 0.48,
+  "g0_small_signal_gain_V_per_m_s2": 0.85,
+  "g0_difference_limit_V": 0.9,
+  "sensor_radius_m": 0.1,
+  "state_capacitance_F": 1e-09,
+  "run213_preflight_sha256": "8c29d2c3c104cf3aca6d3fdb1a54ff7c205c07503f944ebc5f8e644808f18bfb"
+}

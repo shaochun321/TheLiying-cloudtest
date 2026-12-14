@@ -1,0 +1,197 @@
+--- run192/src/maths/KLU/tg3192_refinement.inc
++++ run193/src/maths/KLU/tg3192_refinement.inc
+@@ -14,6 +14,8 @@
+     double *vectors;
+     struct tg3192_row *rows;
+ };
++
++#include "tg3193_rows.inc"
+ 
+ enum tg3192_outcome { TG3192_ROUNDOFF, TG3192_IMPROVED, TG3192_UNCHANGED, TG3192_ERROR };
+ 
+@@ -59,14 +61,17 @@
+         }
+     }
+ 
++    tg3193_row = 0;
+     long double worst = 0;
+     for (unsigned int i = 0; i < n; i++) {
+         if (!isfinite(rows[i].residual) || !isfinite(rows[i].magnitude))
+             return INFINITY;
+         if (rows[i].magnitude > 0) {
+             long double relative = fabsl(rows[i].residual) / rows[i].magnitude;
+-            if (relative > worst)
++            if (relative > worst) {
+                 worst = relative;
++                tg3193_row = i;
++            }
+         }
+     }
+     return worst;
+@@ -81,6 +86,7 @@
+     double *correction = workspace->vectors + n;
+     double *trial = workspace->vectors + 2 * (size_t)n;
+     *before = *returned = tg3192_measure(matrix, rhs, solution, workspace->rows);
++    tg3193_before = tg3193_returned = tg3193_witness(matrix, workspace, *before);
+     if (!isfinite(*before))
+         return TG3192_ERROR;
+     if (*before <= DBL_EPSILON)
+@@ -105,6 +111,7 @@
+ 
+     memcpy(solution, trial, n * sizeof(*solution));
+     *returned = candidate;
++    tg3193_returned = tg3193_witness(matrix, workspace, candidate);
+     return TG3192_IMPROVED;
+ }
+ 
+@@ -123,6 +130,7 @@
+             tg3192_outcomes[TG3192_UNCHANGED], tg3192_outcomes[TG3192_ERROR],
+             tg3192_max_before, tg3192_max_returned);
+     fflush(tg3192_stats);
++    tg3193_print_rows(tg3192_solves);
+ }
+ 
+ static int
+@@ -136,11 +144,18 @@
+     int solved = klu_solve(matrix->KLUmatrixSymbolic, matrix->KLUmatrixNumeric,
+                           (int)n, 1, solution, matrix->KLUmatrixCommon);
+ 
++    tg3193_before.valid = tg3193_returned.valid = 0;
+     long double before = 0, returned = 0;
+     enum tg3192_outcome outcome = solved && ready
+         ? tg3192_refine(matrix, &tg3192_workspace, solution, &before, &returned)
+         : TG3192_ERROR;
+     tg3192_outcomes[outcome]++;
++    if (tg3193_before.valid && (!tg3193_peak_before.valid ||
++        tg3193_before.ratio > tg3193_peak_before.ratio))
++        tg3193_peak_before = tg3193_before;
++    if (tg3193_returned.valid && (!tg3193_peak_returned.valid ||
++        tg3193_returned.ratio > tg3193_peak_returned.ratio))
++        tg3193_peak_returned = tg3193_returned;
+     if (isfinite(before) && before > tg3192_max_before)
+         tg3192_max_before = before;
+     if (isfinite(returned) && returned > tg3192_max_returned)
+--- run192/src/spicelib/analysis/tg3_startup_trace.inc
++++ run193/src/spicelib/analysis/tg3_startup_trace.inc
+@@ -19,6 +19,7 @@
+ static struct tg3_minimum tg3_min;
+ 
+ #include "tg3191_matrix.inc"
++#include "tg3193_order.inc"
+ 
+ static void
+ tg3_trace_init(void)
+@@ -53,8 +54,9 @@
+ static void
+ tg3_trace_begin(const CKTcircuit *ckt)
+ {
+-    tg3_trace_active = tg3_attempts && tg3_truncations && ckt->CKTtime <= 0.0601;
++    tg3_trace_active = tg3_attempts && tg3_truncations && (ckt->CKTtime <= 0.0601 || (ckt->CKTtime >= 2.70 && ckt->CKTtime <= 2.80));
+     tg3191_begin(ckt);
++    tg3193_begin(ckt);
+     if (!tg3_trace_active)
+         return;
+     if (!tg3_pending_proposal) {
+@@ -76,6 +78,7 @@
+ tg3_trace_end(const CKTcircuit *ckt, const char *decision, double next_step,
+               int ni_error, int next_order)
+ {
++    tg3193_accept(ckt, decision);
+     if (!tg3_trace_active)
+         return;
+     fprintf(tg3_attempts,
+--- /dev/null
++++ run193/src/maths/KLU/tg3193_rows.inc
+@@ -0,0 +1,52 @@
++/* Read-only witnesses for the two measured run192 residual vectors. */
++struct tg3193_witness {
++    double time;
++    unsigned int node, valid;
++    long double ratio, residual, scale;
++};
++
++static double tg3193_time = -1;
++static unsigned int tg3193_row;
++static struct tg3193_witness tg3193_before, tg3193_returned;
++static struct tg3193_witness tg3193_peak_before, tg3193_peak_returned;
++
++void tg3193_trace_time(double time);
++void
++tg3193_trace_time(double time)
++{
++    tg3193_time = time;
++}
++
++static struct tg3193_witness
++tg3193_witness(const KLUmatrix *m, const struct tg3192_workspace *w, long double ratio)
++{
++    const struct tg3192_row *row = &w->rows[tg3193_row];
++    if (!isfinite(ratio) || ratio <= 0)
++        return (struct tg3193_witness){0};
++    return (struct tg3193_witness){
++        .time = tg3193_time, .node = m->KLUmatrixNodeCollapsingNewToOld[tg3193_row+1],
++        .valid = 1, .ratio = ratio, .residual = row->residual, .scale = row->magnitude,
++    };
++}
++
++static void
++tg3193_print_rows(unsigned long long solves)
++{
++    static FILE *file;
++    if (!file) {
++        file = fopen("refinement_rows.tsv", "w");
++        if (!file)
++            return;
++        fputs("linear_solves\tvector\ttime_s\told_node\trelative\tabsolute_residual\trow_scale\n", file);
++    }
++    struct tg3193_witness values[] = {tg3193_peak_before, tg3193_peak_returned};
++    const char *vectors[] = {"before", "returned"};
++    for (unsigned int i = 0; i < 2; i++) {
++        struct tg3193_witness w = values[i];
++        if (w.valid)
++            fprintf(file, "%llu\t%s\t%.17g\t%u\t%.17Lg\t%.17Lg\t%.17Lg\n",
++                    solves, vectors[i], w.time, w.node, w.ratio, fabsl(w.residual), w.scale);
++    }
++    fflush(file);
++    tg3193_peak_before.valid = tg3193_peak_returned.valid = 0;
++}
+--- /dev/null
++++ run193/src/spicelib/analysis/tg3193_order.inc
+@@ -0,0 +1,37 @@
++/* Observe accepted-step order without changing any transient state. */
++extern void tg3193_trace_time(double time);
++static FILE *tg3193_steps;
++static unsigned char tg3193_order;
++static double tg3193_step;
++
++static void
++tg3193_begin(const CKTcircuit *ckt)
++{
++    static bool initialized;
++    if (!initialized && tg3_attempts && tg3_truncations) {
++        initialized = true;
++        FILE *map = fopen("node_map.tsv", "w");
++        if (map) {
++            fputs("old_node\ttype\tname\n", map);
++            for (const CKTnode *node = ckt->CKTnodes; node; node = node->next) {
++                if (node->name)
++                    fprintf(map, "%d\t%d\t%s\n", node->number, node->type, node->name);
++            }
++            fclose(map);
++        }
++        tg3193_steps = fopen("accepted_order.bin", "wb");
++    }
++    tg3193_order = (unsigned char)ckt->CKTorder;
++    tg3193_step = ckt->CKTdelta;
++    tg3193_trace_time(ckt->CKTtime);
++}
++
++static void
++tg3193_accept(const CKTcircuit *ckt, const char *decision)
++{
++    if (tg3193_steps && (!strcmp(decision,"accept") || !strcmp(decision,"first_accept"))) {
++        fwrite(&ckt->CKTtime, sizeof(double), 1, tg3193_steps);
++        fwrite(&tg3193_step, sizeof(double), 1, tg3193_steps);
++        fwrite(&tg3193_order, sizeof(unsigned char), 1, tg3193_steps);
++    }
++}

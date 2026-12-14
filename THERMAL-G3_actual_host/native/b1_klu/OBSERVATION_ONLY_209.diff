@@ -1,0 +1,303 @@
+--- a/src/spicelib/analysis/tg3_startup_trace.inc
++++ b/src/spicelib/analysis/tg3_startup_trace.inc
+@@ -20,6 +20,7 @@
+ 
+ #include "tg3191_matrix.inc"
+ #include "tg3193_order.inc"
++#include "tg3209.inc"
+ 
+ static void
+ tg3_trace_init(void)
+@@ -54,7 +55,8 @@
+ static void
+ tg3_trace_begin(const CKTcircuit *ckt)
+ {
+-    tg3_trace_active = tg3_attempts && tg3_truncations && (ckt->CKTtime <= 0.0601 || (ckt->CKTtime >= 2.70 && ckt->CKTtime <= 2.80));
++    bool target_window = tg3209_window(ckt);
++    tg3_trace_active = tg3_attempts && tg3_truncations && (ckt->CKTtime <= 0.0601 || (ckt->CKTtime >= 2.70 && ckt->CKTtime <= 2.80) || target_window);
+     tg3191_begin(ckt);
+     tg3193_begin(ckt);
+     if (!tg3_trace_active)
+@@ -67,6 +69,7 @@
+     }
+     tg3_pending_proposal = false;
+     ++tg3_attempt_id;
++    tg3209_begin(ckt, target_window, tg3_attempt_id);
+     tg3_order_used = ckt->CKTorder;
+     tg3_iters_before = ckt->CKTstat->STATnumIter;
+     tg3_node_failures = tg3_osdi_limits = 0;
+@@ -79,6 +82,7 @@
+               int ni_error, int next_order)
+ {
+     tg3193_accept(ckt, decision);
++    tg3209_end(ckt, decision);
+     if (!tg3_trace_active)
+         return;
+     fprintf(tg3_attempts,
+--- a/src/maths/ni/niiter.c
++++ b/src/maths/ni/niiter.c
+@@ -14,6 +14,7 @@
+  */
+ 
+ #include "ngspice/ngspice.h"
++#include "ngspice/tg3209.h"
+ #include "ngspice/trandefs.h"
+ #include "ngspice/cktdefs.h"
+ #include "ngspice/smpdefs.h"
+@@ -75,6 +76,7 @@
+ #endif
+         {
+ 
++            tg3209_before_load(ckt, iterno+1);
+             error = CKTload(ckt);
+             /* printf("loaded, noncon is %d\n", ckt->CKTnoncon); */
+             /* fflush(stdout); */
+@@ -267,6 +269,7 @@
+             ckt->CKTrhs[0] = 0;
+             ckt->CKTrhsSpare[0] = 0;
+             ckt->CKTrhsOld[0] = 0;
++            tg3209_solved(ckt);
+ 
+             if (iterno > maxIter) {
+                 ckt->CKTstat->STATnumIter += iterno;
+--- a/src/spicelib/devices/cap/capload.c
++++ b/src/spicelib/devices/cap/capload.c
+@@ -5,6 +5,7 @@
+ **********/
+ 
+ #include "ngspice/ngspice.h"
++#include "ngspice/tg3209.h"
+ #include "ngspice/cktdefs.h"
+ #include "capdefs.h"
+ #include "ngspice/trandefs.h"
+@@ -71,6 +72,8 @@
+                         *(ckt->CKTstate1+here->CAPccap) =
+                             *(ckt->CKTstate0+here->CAPccap);
+                     }
++                    tg3209_cap(ckt, here->CAPname, here->CAPposNode, here->CAPnegNode,
++                               here->CAPqcap, vcap, here->CAPcapac, m, geq, ceq);
+                     *(here->CAPposPosPtr) += m * geq;
+                     *(here->CAPnegNegPtr) += m * geq;
+                     *(here->CAPposNegPtr) -= m * geq;
+--- a/src/spicelib/analysis/cktdump.c
++++ b/src/spicelib/analysis/cktdump.c
+@@ -18,6 +18,7 @@
+      */
+ 
+ #include "ngspice/ngspice.h"
++#include "ngspice/tg3209.h"
+ #include "ngspice/smpdefs.h"
+ #include "ngspice/cktdefs.h"
+ 
+@@ -41,6 +42,7 @@
+     refData.rValue = ref;
+     valData.v.numValue = ckt->CKTmaxEqNum-1;
+     valData.v.vec.rVec = ckt->CKTrhsOld+1;
++    tg3209_dump(ckt, ref);
+     SPfrontEnd->OUTpData (plot, &refData, &valData);
+ 
+ #ifdef CIDER
+--- a/src/maths/KLU/tg3192_refinement.inc
++++ b/src/maths/KLU/tg3192_refinement.inc
+@@ -16,6 +16,7 @@
+ };
+ 
+ #include "tg3193_rows.inc"
++#include "ngspice/tg3209.h"
+ 
+ enum tg3192_outcome { TG3192_ROUNDOFF, TG3192_IMPROVED, TG3192_UNCHANGED, TG3192_ERROR };
+ 
+@@ -149,6 +150,8 @@
+     enum tg3192_outcome outcome = solved && ready
+         ? tg3192_refine(matrix, &tg3192_workspace, solution, &before, &returned)
+         : TG3192_ERROR;
++    if (solved && ready)
++        tg3209_matrix(matrix, tg3192_workspace.vectors, solution);
+     tg3192_outcomes[outcome]++;
+     if (tg3193_before.valid && (!tg3193_peak_before.valid ||
+         tg3193_before.ratio > tg3193_peak_before.ratio))
+--- /dev/null
++++ b/src/include/ngspice/tg3209.h
+@@ -0,0 +1,17 @@
++#ifndef NGSPICE_TG3209_H
++#define NGSPICE_TG3209_H
++
++#include "ngspice/cktdefs.h"
++#include "ngspice/smpdefs.h"
++
++void tg3209_before_load(const CKTcircuit *ckt, int iteration);
++void tg3209_solved(const CKTcircuit *ckt);
++void tg3209_cap(const CKTcircuit *ckt, const char *name, int pos, int neg,
++                int state, double volts, double capacitance, double multiplicity,
++                double geq, double ceq);
++void tg3209_dump(const CKTcircuit *ckt, double time);
++#ifdef KLU
++void tg3209_matrix(const KLUmatrix *matrix, const double *rhs, const double *solution);
++#endif
++
++#endif
+--- /dev/null
++++ b/src/spicelib/analysis/tg3209.inc
+@@ -0,0 +1,162 @@
++/* Included in the transient recorder. All solver and device data are read-only. */
++#include <stdarg.h>
++#include "ngspice/tg3209.h"
++
++static FILE *tg3209_file;
++static bool tg3209_configured;
++static bool tg3209_enabled;
++static bool tg3209_active;
++static int tg3209_nodes[2] = {-1, -1};
++static double tg3209_from, tg3209_until;
++static unsigned long tg3209_id, tg3209_accepted_id;
++static int tg3209_iteration;
++static double tg3209_time, tg3209_accepted_time;
++static size_t tg3209_written;
++
++static void tg3209_print(const char *format, ...) __attribute__((format(printf, 1, 2)));
++static void
++tg3209_print(const char *format, ...)
++{
++    if (!tg3209_file || tg3209_written >= 64u * 1024u * 1024u)
++        return;
++    va_list args;
++    va_start(args, format);
++    int size = vfprintf(tg3209_file, format, args);
++    va_end(args);
++    if (size >= 0)
++        tg3209_written += (size_t)size;
++    else
++        tg3209_enabled = tg3209_active = false;
++}
++
++static bool
++tg3209_window(const CKTcircuit *ckt)
++{
++    if (!tg3209_configured) {
++        tg3209_configured = true;
++        const char *from = getenv("TG3_KCL209_FROM");
++        const char *until = getenv("TG3_KCL209_UNTIL");
++        const char *targets[2] = {getenv("TG3_KCL209_HN"), getenv("TG3_KCL209_HP")};
++        char *end1, *end2;
++        if (!from || !until || !targets[0] || !targets[1])
++            return false;
++        tg3209_from = strtod(from, &end1);
++        tg3209_until = strtod(until, &end2);
++        if (end1 == from || end2 == until || *end1 || *end2 || !isfinite(tg3209_from)
++            || !isfinite(tg3209_until) || tg3209_from < 0 || tg3209_from >= tg3209_until)
++            return false;
++        for (const CKTnode *node = ckt->CKTnodes; node; node = node->next) {
++            for (int target = 0; target < 2; ++target)
++                if (node->name && strcmp(node->name, targets[target]) == 0)
++                    tg3209_nodes[target] = node->number;
++        }
++        if (tg3209_nodes[0] < 1 || tg3209_nodes[1] < 1 || tg3209_nodes[0] == tg3209_nodes[1])
++            return false;
++        tg3209_file = fopen("target_rows.tsv", "w");
++        tg3209_enabled = tg3209_file != NULL;
++        tg3209_print("meta\tTG3_KCL209_V1\t%a\t%a\t%d\t%s\t%d\t%s\n",
++                     tg3209_from, tg3209_until, tg3209_nodes[0], targets[0], tg3209_nodes[1], targets[1]);
++    }
++    return tg3209_enabled && ckt->CKTtime >= tg3209_from && ckt->CKTtime <= tg3209_until;
++}
++
++static void
++tg3209_begin(const CKTcircuit *ckt, bool in_window, unsigned long attempt)
++{
++    tg3209_active = in_window;
++    tg3209_id = attempt;
++    tg3209_iteration = 0;
++    tg3209_time = ckt->CKTtime;
++    if (tg3209_active)
++        tg3209_print("attempt\t%lu\t%a\t%a\t%d\n", tg3209_id, tg3209_time, ckt->CKTdelta, ckt->CKTorder);
++}
++
++void
++tg3209_before_load(const CKTcircuit *ckt, int iteration)
++{
++    if (!tg3209_active)
++        return;
++    tg3209_iteration = iteration;
++    for (int i = 0; i < 2; ++i) {
++        int node = tg3209_nodes[i];
++        tg3209_print("load\t%lu\t%d\t%d\t%a\n", tg3209_id, iteration, node, ckt->CKTrhsOld[node]);
++    }
++}
++
++void
++tg3209_cap(const CKTcircuit *ckt, const char *name, int pos, int neg, int state,
++           double volts, double capacitance, double multiplicity, double geq, double ceq)
++{
++    if (!tg3209_active || neg != 0 || (pos != tg3209_nodes[0] && pos != tg3209_nodes[1])
++        || !ckt->CKTstate0 || !ckt->CKTstate1 || !ckt->CKTstate2)
++        return;
++    tg3209_print("cap\t%lu\t%d\t%d\t%s\t%d\t%d\t%a\t%a\t%a\t%a\t%a\t%a\t%a\t%a\t%a\t%a\t%a\t%a\n",
++                 tg3209_id, tg3209_iteration, pos, name, state, ckt->CKTorder,
++                 volts, capacitance, multiplicity, ckt->CKTstate0[state],
++                 ckt->CKTstate1[state], ckt->CKTstate2[state], ckt->CKTstate0[state+1],
++                 ckt->CKTag[0], ckt->CKTag[1], ckt->CKTag[2], geq, ceq);
++}
++
++#ifdef KLU
++void
++tg3209_matrix(const KLUmatrix *matrix, const double *rhs, const double *solution)
++{
++    if (!tg3209_active)
++        return;
++    int targets[2] = {-1, -1};
++    unsigned int n = matrix->KLUmatrixN;
++    for (unsigned int row = 0; row < n; ++row) {
++        unsigned int node = matrix->KLUmatrixNodeCollapsingNewToOld[row+1];
++        for (int i = 0; i < 2; ++i)
++            if (node == (unsigned int)tg3209_nodes[i]) {
++                targets[i] = (int)row;
++                tg3209_print("rhs\t%lu\t%d\t%u\t%u\t%a\n",
++                             tg3209_id, tg3209_iteration, node, row, rhs[row]);
++            }
++    }
++    for (unsigned int col = 0; col < n; ++col)
++        for (int entry = matrix->KLUmatrixAp[col]; entry < matrix->KLUmatrixAp[col+1]; ++entry)
++            for (int i = 0; i < 2; ++i)
++                if (matrix->KLUmatrixAi[entry] == targets[i])
++                    tg3209_print("term\t%lu\t%d\t%d\t%u\t%a\t%a\n",
++                        tg3209_id, tg3209_iteration, tg3209_nodes[i],
++                        matrix->KLUmatrixNodeCollapsingNewToOld[col+1], matrix->KLUmatrixAx[entry], solution[col]);
++}
++#endif
++
++void
++tg3209_solved(const CKTcircuit *ckt)
++{
++    if (!tg3209_active)
++        return;
++    for (int i = 0; i < 2; ++i) {
++        int node = tg3209_nodes[i];
++        tg3209_print("solved\t%lu\t%d\t%d\t%a\n",
++                      tg3209_id, tg3209_iteration, node, ckt->CKTrhs[node]);
++    }
++}
++
++static void
++tg3209_end(const CKTcircuit *ckt, const char *decision)
++{
++    if (!tg3209_active)
++        return;
++    tg3209_print("decision\t%lu\t%d\t%a\t%s\n",tg3209_id,tg3209_iteration,ckt->CKTtime,decision);
++    if (!strcmp(decision,"accept") || !strcmp(decision,"first_accept")) {
++        tg3209_accepted_id = tg3209_id;
++        tg3209_accepted_time = ckt->CKTtime;
++    }
++    tg3209_active = false;
++}
++
++void
++tg3209_dump(const CKTcircuit *ckt, double time)
++{
++    if (!tg3209_accepted_id || time != tg3209_accepted_time)
++        return;
++    for (int i = 0; i < 2; ++i) {
++        int node = tg3209_nodes[i];
++        tg3209_print("raw\t%lu\t%d\t%a\t%a\n",tg3209_accepted_id,node,time,ckt->CKTrhsOld[node]);
++    }
++    tg3209_accepted_id = 0;
++}

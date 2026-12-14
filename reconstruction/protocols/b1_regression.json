@@ -1,0 +1,241 @@
+{
+  "files": {
+    "b1_recovery_20261212/kit/ref/prior/run242_selected_native.npz": "8dd5c1b587abbdcb269f8fba83de790ba16e8f13a75ce52644f799b93be219ac",
+    "b1_recovery_20261212/kit/ref/prior/run242_selection.json": "1e63dcf126f2ab821ddb56d8aead893f2beef7cfc48516049266e02b01e146d1",
+    "b1_recovery_20261212/kit/ref/quiet/archive/RAW_IDENTITY.json": "2151d7c4183654a09dd845720770b2be71c4a408890bb489217cbb6c63d27c6e",
+    "b1_recovery_20261212/run-246/accepted.raw": "2524301bc666d751300d9c1973267a281bbb16c3333d8e4a41b21cccf7d15ce3",
+    "b1_recovery_20261212/run-246/READY_OP.raw": "5c58cbc834ab7717e2f33055a79c12fe9b48f4f94704abe44f8b09b528d380fd",
+    "b1_recovery_20261212/run-246/OPERATING_POINT.json": "0a361bd36ee3ee223f545edda10373f732e6b40200d8950e92fa8289fe24ec42",
+    "b1_recovery_20261212/run-246/RAW_IDENTITY.json": "32300838c612f7532d490879b250758d47a620ca48d3f8680553687c891f71cb",
+    "b1_recovery_20261212/run-246/CHARGE_AND_ENERGY_AUDIT.json": "3e51b64d476eaf81f38f17a28b76fe230defed8857a0097118b4f2b21696bd5b",
+    "b1_recovery_20261212/run-246/RESULT.json": "dfc9b2e070ba2f06b92073ed7f161931dca2ff81f6dd66817083299c08171422",
+    "b1_recovery_20261212/run-246/ngspice.log": "5dd7332a231d7de0d17e5b9e9a35a453059985779907c84e6d2e6d6aadddd4da",
+    "b1_recovery_20261212/run-247/accepted.raw": "70f8af2ea7053121812c860e17445dddc2865f3caed3f58210acb56563c22193",
+    "b1_recovery_20261212/run-247/READY_OP.raw": "8f391da06ca9a14512875831db4d92e15ef2a06dc8a7d7113d40d4116a552beb",
+    "b1_recovery_20261212/run-247/OPERATING_POINT.json": "66aefdea49830a2f7f88e4b6aa31bb801aa94902372e348605fac4e25342629d",
+    "b1_recovery_20261212/run-247/RAW_IDENTITY.json": "8ca216d30d1da5c3a04571b5bb926e0b4835479ceec8889f83d64c2e802d913d",
+    "b1_recovery_20261212/run-247/CHARGE_AND_ENERGY_AUDIT.json": "b4b8c6ee1bdaf7021a44ddbd8e30f4fb91bd6e5d6651ad6fb8a1cf9416b0ca8d",
+    "b1_recovery_20261212/run-247/RESULT.json": "1753c4adfc945fad30db4483e0b0d855a23129359c6a85db112158ba4a557729",
+    "b1_recovery_20261212/run-247/ngspice.log": "0983f8a26be07907d61dd768ad7e494305d23be754ffeab8a1ae4a294d51ce68",
+    "thermal-g3-adapter-batch235-240-20261211/run-237/RECOVERED_RESULT.json": "7ef108ff1488326c20cbb5bcd124543a4f0e3999777e80fe7cba0dc464e0fff4",
+    "thermal-g3-adapter-batch235-240-20261211/run-237/archive/RAW_IDENTITY.json": "bdc43307cedf6c3f12b3a77acfe991268a7c9ae2c769c4cabe8047dd940990b3",
+    "thermal-g3-adapter-batch235-240-20261211/run-237/BENCH.cir": "099d4939145d1bb762cd799314ce4b9762638efd10aeed6da3edc43b852d0a0f",
+    "thermal-g3-adapter-batch235-240-20261211/run-237/WORLD_3D_STATES.npz": "48c14a5e5f3e2f1ba8d1eb013077e47b7b05feccafee8f8d7120bf5734989108",
+    "thermal-g3-adapter-batch235-240-20261211/run-237/ACTUATION.inc": "6a9ed7e1ee6397d4c3252cbaf6d5249237fd23fc3eee19cc48892e94c7c53f13",
+    "thermal-g3-adapter-batch235-240-20261211/run-237/RAW_LOCATION.json": "c6dc6efe476566199bd1a02b02860ab2099761758ec5f21f53341022672b2b80",
+    "thermal-g3-adapter-batch235-240-20261211/run-238/RECOVERED_RESULT.json": "4b0b224725711d717a2454009ad380d550da11620b92ff1be1ff95c0dedcaf8c",
+    "thermal-g3-adapter-batch235-240-20261211/run-238/archive/RAW_IDENTITY.json": "7f0c560286dc477bafcc736a673bfb671aac54f1efd06fd2286ccd36dade484d",
+    "thermal-g3-adapter-batch235-240-20261211/run-238/BENCH.cir": "b13bdfbe336d93d65ac8db8efdc1d1eb9b95cc69297714ad9d017278d0aede1d",
+    "thermal-g3-adapter-batch235-240-20261211/run-238/WORLD_3D_STATES.npz": "9d793136e5b7a9b6374d14c798831d0382d0efd3b3d6e8222f41a0a6c350be67",
+    "thermal-g3-adapter-batch235-240-20261211/run-238/ACTUATION.inc": "5042f337ab0328a286480a107212a74f9a36f53335eaaf2c0c19eb56fa4b0ee1",
+    "thermal-g3-adapter-batch235-240-20261211/run-238/RAW_LOCATION.json": "2954c5cc2eb090112a21f755a0bb4442fe36a24750acc001122e216c454bab83",
+    "thermal-g3-adapter-batch235-240-20261211/run-239/RECOVERED_RESULT.json": "ed5f221a19039b8b3bb2aef64a9e0a4aa9f6f926a98048b83880cc20ed6d7746",
+    "thermal-g3-adapter-batch235-240-20261211/run-239/archive/RAW_IDENTITY.json": "f4c6f812615b9f1f9f8560b11bb7d4429f9eaec54077b71035457ea9e46af732",
+    "thermal-g3-adapter-batch235-240-20261211/run-239/BENCH.cir": "6cb892c378e6a1ae32c14dcad45fd0bbf65112797d713547c239ff1970b95a4d",
+    "thermal-g3-adapter-batch235-240-20261211/run-239/WORLD_3D_STATES.npz": "82da921258c8a09109f1fa8d1b719e85f10ddded7d33e73a606edb63e3816268",
+    "thermal-g3-adapter-batch235-240-20261211/run-239/ACTUATION.inc": "9b22df219ec6091a8a3b483f083b8f09e082e10a5de3a0ec0c7d023c35e0cd4e",
+    "thermal-g3-adapter-batch235-240-20261211/run-239/RAW_LOCATION.json": "1f2d1b88471d30942a958fbff05ede56ec24a575d512c9b6101b42c9b393da63",
+    "thermal-g3-adapter-batch235-240-20261211/run-240/RECOVERED_RESULT.json": "331b4d0b71468272edd6b42a0b74f715587635bad1d3ced48b6d2eed451bea48",
+    "thermal-g3-adapter-batch235-240-20261211/run-240/archive/RAW_IDENTITY.json": "849f1995a0a67ef2c610b7ed0c83837f0e3cc1729c5468f4812af33cb0f7513b",
+    "thermal-g3-adapter-batch235-240-20261211/run-240/BENCH.cir": "57809f14c2614f01d2065c21fa27ec4cc495ac64fbdaa07127ba9a81bd4516c6",
+    "thermal-g3-adapter-batch235-240-20261211/run-240/WORLD_3D_STATES.npz": "73d57e8005756e51a935a903f0d58d3c4e17a75cb7d3ba5c0c3656392c354654",
+    "thermal-g3-adapter-batch235-240-20261211/run-240/ACTUATION.inc": "c5d4eb2fb422919fad27149ce984ef771c8c6a4cd1e0faf5a713d254cf367c0a"
+  },
+  "limits": {
+    "minimum_load_response_V": 0.01,
+    "matched_source_timing_tolerance_s": 0.0001,
+    "source_gate_peak_V": 2.9,
+    "membrane_capacitor_audit_C": 5e-12,
+    "mechanical_boundary": 1e-08,
+    "sensor_match_V": 0.001
+  },
+  "queue": [
+    {
+      "case": "common",
+      "history": 237,
+      "previous_science": "PASS",
+      "previous_failed": [],
+      "window": {
+        "rest": [
+          0.02,
+          0.15
+        ],
+        "common": [
+          0.2,
+          0.55
+        ],
+        "recovery": [
+          0.55,
+          1.15
+        ]
+      },
+      "stop_s": 1.15,
+      "historical_wall_s": 3036.608081159997,
+      "historical_columns": 141,
+      "conditional_estimate_raw_bytes": 536585779,
+      "conditional_estimate_pack_bytes": 290764277,
+      "proposed_wall_s": 5400,
+      "proposed_raw_cap_MB": 850,
+      "full_deck_sha256": "fa0850c358fd0bde677e55a200eb6b214e42d70c8922e9cd665523857891f558"
+    },
+    {
+      "case": "positive",
+      "history": 238,
+      "previous_science": "FAIL",
+      "previous_failed": [
+        "positive.f.charge"
+      ],
+      "window": {
+        "rest": [
+          0.02,
+          0.15
+        ],
+        "positive": [
+          0.2,
+          0.55
+        ],
+        "recovery": [
+          0.55,
+          1.15
+        ]
+      },
+      "stop_s": 1.15,
+      "historical_wall_s": 3713.307967595989,
+      "historical_columns": 141,
+      "conditional_estimate_raw_bytes": 444641395,
+      "conditional_estimate_pack_bytes": 227391424,
+      "proposed_wall_s": 6600,
+      "proposed_raw_cap_MB": 750,
+      "full_deck_sha256": "fa0850c358fd0bde677e55a200eb6b214e42d70c8922e9cd665523857891f558"
+    },
+    {
+      "case": "negative",
+      "history": 239,
+      "previous_science": "FAIL",
+      "previous_failed": [
+        "negative.r.charge"
+      ],
+      "window": {
+        "rest": [
+          0.02,
+          0.15
+        ],
+        "negative": [
+          0.2,
+          0.55
+        ],
+        "recovery": [
+          0.55,
+          1.15
+        ]
+      },
+      "stop_s": 1.15,
+      "historical_wall_s": 3456.2832181470003,
+      "historical_columns": 141,
+      "conditional_estimate_raw_bytes": 440945395,
+      "conditional_estimate_pack_bytes": 226018975,
+      "proposed_wall_s": 6600,
+      "proposed_raw_cap_MB": 750,
+      "full_deck_sha256": "fa0850c358fd0bde677e55a200eb6b214e42d70c8922e9cd665523857891f558"
+    },
+    {
+      "case": "mixed",
+      "history": 240,
+      "previous_science": "FAIL",
+      "previous_failed": [
+        "mixed.directionally_loaded",
+        "mixed_late.coexist"
+      ],
+      "window": {
+        "rest": [
+          0.02,
+          0.15
+        ],
+        "common_before_difference": [
+          0.28,
+          0.34
+        ],
+        "mixed": [
+          0.35,
+          0.7
+        ],
+        "mixed_late": [
+          0.47,
+          0.62
+        ],
+        "recovery": [
+          0.75,
+          1.35
+        ]
+      },
+      "stop_s": 1.35,
+      "historical_wall_s": 5619.419900622015,
+      "historical_columns": 141,
+      "conditional_estimate_raw_bytes": 1086209203,
+      "conditional_estimate_pack_bytes": 563254863,
+      "proposed_wall_s": 9900,
+      "proposed_raw_cap_MB": 1600,
+      "full_deck_sha256": "d4c442775c1c751000a1f928c60639764247c90a97005926ac58c5d95d56648f"
+    }
+  ],
+  "original_observer_sha256": "33bcba20f06cfdd7236ec6a09e00544a4b30a0b7a1278afd5033f7a8d0670139",
+  "codec_sha256": "713aa07204c9ce8699b1d3a81864c2acbc645aecc8eae58a83b782ea3127b7f4",
+  "backend_sha256": "37d80c673bc4c03904ed4434bb3aa9aecd099ecfaeb66b86730a905e8c76ed89",
+  "op_voltages": [
+    "v(common_load)",
+    "v(relation_iref)",
+    "v(relation_mid)",
+    "v(relation_por)",
+    "v(relation_rail)",
+    "v(sigma_f_load)",
+    "v(sigma_f_q)",
+    "v(sigma_r_load)",
+    "v(sigma_r_q)",
+    "v(xbias_relation.reverse_por_ok)",
+    "v(xg_xy_xminus.reverse_front_n_col_q)",
+    "v(xg_xy_xminus.reverse_front_p_col_q)",
+    "v(xg_xy_xminus.reverse_front_x_m)",
+    "v(xg_xy_xminus.reverse_por_ok)",
+    "v(xg_xy_xplus.reverse_front_n_col_q)",
+    "v(xg_xy_xplus.reverse_front_p_col_q)",
+    "v(xg_xy_xplus.reverse_front_x_m)",
+    "v(xg_xy_xplus.reverse_por_ok)",
+    "v(xy_xminus_por)",
+    "v(xy_xminus_port)",
+    "v(xy_xminus_rail)",
+    "v(xy_xminus_zero)",
+    "v(xy_xplus_por)",
+    "v(xy_xplus_port)",
+    "v(xy_xplus_rail)",
+    "v(xy_xplus_zero)"
+  ],
+  "op_gates": {
+    "ready_000": "xplus.p.collector_rest",
+    "ready_001": "xplus.n.collector_rest",
+    "ready_002": "xplus.por_released",
+    "ready_003": "xplus.input_rest",
+    "ready_004": "xplus.average_rest",
+    "ready_005": "xminus.p.collector_rest",
+    "ready_006": "xminus.n.collector_rest",
+    "ready_007": "xminus.por_released",
+    "ready_008": "xminus.input_rest",
+    "ready_009": "xminus.average_rest",
+    "ready_010": "relation.bias",
+    "ready_011": "relation.por_released",
+    "ready_012": "relation.common_rest",
+    "ready_013": "sigma_f.receiver_rest",
+    "ready_014": "sigma_r.receiver_rest"
+  },
+  "smoke": [
+    {
+      "case": "quiet-246",
+      "stop_s": 0.0005,
+      "deck_sha256": "941d09a4679b369f7bdddb29e428309623f4a298cb60a49738c10fcc6931617c"
+    },
+    {
+      "case": "quiet-247",
+      "stop_s": 0.01,
+      "deck_sha256": "33eddcf482ce10af36adfe891545d8a357dcb2524f56f3bbd8fe6c943f1b2177"
+    }
+  ]
+}

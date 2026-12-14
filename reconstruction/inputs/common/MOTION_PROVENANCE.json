@@ -1,0 +1,6 @@
+{
+  "World_ODE_integrations": 2,
+  "scalar_residual_m_s2": 0.0,
+  "original_amplitudes": true,
+  "baseline_tau_s": 0.48
+}

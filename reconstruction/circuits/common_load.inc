@@ -1,0 +1,5 @@
+Xbias_relation relation_vsrc relation_rail relation_rest relation_vthr relation_mid relation_por relation_iref relation_irefp isolated_bias
+rxplus_common xplus_drive common_load 200000
+rxminus_common xminus_drive common_load 200000
+rcommon_load common_load relation_mid 100000
+ccommon_load common_load relation_mid 1e-07

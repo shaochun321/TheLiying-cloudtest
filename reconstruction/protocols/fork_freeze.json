@@ -1,0 +1,60 @@
+{
+  "native_total": 290,
+  "jobs": [
+    {
+      "run": 296,
+      "case": "S",
+      "end": 2.4,
+      "sha": {
+        "ekv26_linux.osdi": "7c07ae3728941189b77bf0ecfca5ebe56473d01eedc6ea59c46cc32bfdb9a43f",
+        "c05_ekv26_typ.lib": "f6acb2379baacfdb5f53cfc30015f3b7c5690bb1118a5e32a678b76c0b739634",
+        "FORK_PAIR.inc": "9b361cca50e426fb674d45474384055eaf748f298ba9886c45de0a29930c727d",
+        "BENCH.cir": "10578bb091553bc27e0f3a0ffe62b5865395fb9c154f2a66390b208d73d2b870"
+      },
+      "columns": 97
+    },
+    {
+      "run": 297,
+      "case": "Rp",
+      "end": 2.4,
+      "sha": {
+        "ekv26_linux.osdi": "7c07ae3728941189b77bf0ecfca5ebe56473d01eedc6ea59c46cc32bfdb9a43f",
+        "c05_ekv26_typ.lib": "f6acb2379baacfdb5f53cfc30015f3b7c5690bb1118a5e32a678b76c0b739634",
+        "FORK_PAIR.inc": "9b361cca50e426fb674d45474384055eaf748f298ba9886c45de0a29930c727d",
+        "BENCH.cir": "682f4bc1731f2ccdcc0af1312b0382948b0e2d3bd8dca2864072b9ef89d5ea93"
+      },
+      "columns": 97
+    },
+    {
+      "run": 298,
+      "case": "Rm",
+      "end": 2.4,
+      "sha": {
+        "ekv26_linux.osdi": "7c07ae3728941189b77bf0ecfca5ebe56473d01eedc6ea59c46cc32bfdb9a43f",
+        "c05_ekv26_typ.lib": "f6acb2379baacfdb5f53cfc30015f3b7c5690bb1118a5e32a678b76c0b739634",
+        "FORK_PAIR.inc": "9b361cca50e426fb674d45474384055eaf748f298ba9886c45de0a29930c727d",
+        "BENCH.cir": "54abcc08b8a6587640ae08997a57f6bf171fbf31e21eecdb9eabd5e4147b1506"
+      },
+      "columns": 97
+    },
+    {
+      "run": 299,
+      "case": "mixed",
+      "end": 3.5,
+      "sha": {
+        "ekv26_linux.osdi": "7c07ae3728941189b77bf0ecfca5ebe56473d01eedc6ea59c46cc32bfdb9a43f",
+        "c05_ekv26_typ.lib": "f6acb2379baacfdb5f53cfc30015f3b7c5690bb1118a5e32a678b76c0b739634",
+        "TRIAD.inc": "1405e365f511725a91a1c4b4176999bcbaf41ddac7c01e2d000751cf8352fc16",
+        "BENCH.cir": "317a2ce77e71a48764d3f459a7d8dc1b9b66c24d3f35c2c6781752efcd6a7edc"
+      },
+      "columns": 90
+    }
+  ],
+  "driver_sha256": "fb236a61e4f7d6bebd93abf4d35c7d5055e995ada101f9eeb6c8ea86d611c604",
+  "fork_local": "PASS S/Rp/Rm",
+  "mixed_spiking_stop": "PASS",
+  "mixed_hold_release": "PASS",
+  "mixed_internal": "PENDING",
+  "common_recovery": "PENDING",
+  "joint": "UNTESTED"
+}
