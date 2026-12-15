@@ -145,11 +145,42 @@ if __name__=='__main__':
     save(OUT/'MODEL.json',inspect_model())
     print('OP gates',decks())
 
+FINAL=ROOT/'joint_final'
+
+def identity():
+    files=[OUT/name for name in ('FREEZE.json','MODEL.json','SUPPLY.json','COLUMNS.json',
+           'CURRENTS.json','OBSERVE_805.inc','osdi.h')]
+    files.extend([J/'JOINT.inc',J/'BINDINGS.json',J/'OBSERVE.inc',J/LIB,HOST/'native/models'/OSDI,BACKEND/'ngspice'])
+    for tag in TAGS:
+        files.extend([OUT/(tag+'.cir'),FINAL/(tag+'.cir'),J/(tag+'.inc')])
+    files.extend(HERE.glob('*.py'))
+    files.extend((HERE/'protocols').glob('*inc'))
+    files.extend((HERE.parent/'tools').glob('joint_*.*'))
+    files.append(HERE.parent/'tools/archive193.py')
+    return {str(p.relative_to(ROOT.parent)):sha(p) for p in files if p.is_file()}
+
+def seal():
+    FINAL.mkdir(exist_ok=False)
+    for tag in TAGS:
+        deck=(OUT/(tag+'.cir')).read_text()
+        assert deck.count('let ready_')==117 and deck.count('write READY_OP.raw all')==1
+        switch='\n'.join(['write READY_OP.raw all','let op_verified = 0',
+                'shell python3 joint_op.py','source approved.cmd','status','delete all'])
+        deck=deck.replace('write READY_OP.raw all\ndelete all',switch)
+        deck=deck.replace('if warm_ready\n','if warm_ready * op_verified\n  echo TG3_OP_VERIFIED\n  status\n')
+        assert deck.count('TG3_OP_VERIFIED')==1
+        (FINAL/(tag+'.cir')).write_text(deck)
+    save(FINAL/'FINAL_FREEZE.json',identity())
+
+def verify_seal():
+    require(identity()==json.loads((FINAL/'FINAL_FREEZE.json').read_text()),'final freeze mismatch')
+
 def stage(parent,completed):
     """Prepare just the next full-disk job. No spawn, no historical deletion."""
     from tools.joint_io import measure,QUEUE
     from tools.joint_archive import blocks
     from tools.archive193 import ArchiveVectors
+    verify_seal()
     require(len(completed)<4 and measure(parent)['full_disk_and_pack_planning_space'],'capacity or queue')
     for (number,tag),pack in zip(QUEUE,completed):
         require(pack.parent.name==f'run-{number}','sequence')
@@ -161,10 +192,11 @@ def stage(parent,completed):
     number,tag=QUEUE[len(completed)]
     job=parent/f'run-{number}'
     job.mkdir(exist_ok=False)
-    for p in (J/'JOINT.inc',J/(tag+'.inc'),J/LIB,HOST/'native/models'/OSDI,OUT/(tag+'.cir')):
+    for p in (J/'JOINT.inc',J/(tag+'.inc'),J/LIB,HOST/'native/models'/OSDI,FINAL/(tag+'.cir'),OUT/'CURRENTS.json',HERE.parent/'tools/joint_op.py',FINAL/'FINAL_FREEZE.json'):
         dest=job/('BENCH.cir' if p.suffix=='.cir' else p.name)
         shutil.copyfile(p,dest)
         require(sha(dest)==sha(p),p.name)
+    verify_seal()
     env={k:v for k,v in os.environ.items() if not k.startswith('TG3_') and k!='B1_SHADOW_ONLY'}
     env.update(json.loads((OUT/'MODEL.json').read_text())['backend']['env'])
     return job,[str(BACKEND/'ngspice'),'-b','BENCH.cir'],env
