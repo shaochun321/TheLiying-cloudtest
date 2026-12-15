@@ -1,5 +1,7 @@
 # 丽映 · 方向链路与 B1 的统一构建
 
+先读：[丽映重构项目简介：温感与方向链路](docs/PROJECT_OVERVIEW.md) · [两条链的独立装配说明](docs/INDEPENDENT_CHAIN_RUNS.md)
+
 这里保留历史母本、现行物理模块和同一个装配入口。独立复核可以从下方三个命令开始。它们只读源文件，不调用 ngspice。
 
 ```sh
