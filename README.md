@@ -36,6 +36,12 @@ python -B -m reconstruction build full-positive --out artifacts/positive-01
 - `legacy` 是从三个原包核对恢复的旧 Python 源码。运行集中在临时副本。它的治理、学习、熵指标没有接入新电路。`skills/*/SKILL.md` 是四份适配后的工程指南，同目录保存历史参考，未安装到全局代理。
 - `docs/INTEGRATION.md` 解释证据范围和冲突。`docs/ASSET_INDEX.json` 提供原包及文件级散列。归档包可独立复现静态构建和所列 Python 验证。双站目标使用 native/b1_klu 中固定的 Linux x86-64 后端。原始轨迹与旧实验环境独立保存。
 
+## JOINT_ZX 设计文档索引
+
+- [母本分化与元件构建原则（融合版）](docs/MOTHER_PRINCIPLES.md) · 分化层级、连接预算和复用次序
+- [母本分化与补偿元件的设计、实现、缺陷、演化](docs/MOTHER_EVOLUTION.md) · 局部补偿和实例隔离的历史案例
+- [JOINT_ZX 母本分化登记、连接级预算与设计差异裁决书](docs/JOINT_ZX_DECISION.md) · [关键接口与能力继承矩阵](docs/JOINT_ZX_INTERFACES.md)
+
 ## 双站离线回归
 
 在项目根目录运行以下命令。将 EVIDENCE 替换为含 run-284 至 run-289 子目录的证据根目录，每项需含完整 archive。程序依次恢复六份原始数据，复算历史评分和实际 Gear 阶次。命令成功表示复现原裁决，具体的功能与电荷结论分别见 REPLAY.json。
