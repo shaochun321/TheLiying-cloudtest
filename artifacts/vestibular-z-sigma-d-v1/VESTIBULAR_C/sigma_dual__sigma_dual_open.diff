@@ -1,0 +1,15 @@
+--- sigma_dual
++++ sigma_dual_open
+@@ -1,4 +1,4 @@
+-.subckt sigma_dual rail vsrc rest vthr mid por reverse_iref_n xplus_aqb xminus_aqb space_plus space_minus space_div sigma_q sigma_p sigma_vm sigma_r_q sigma_r_p sigma_r_vm
++.subckt sigma_dual_open rail vsrc rest vthr mid por reverse_iref_n xplus_aqb xminus_aqb space_plus space_minus space_div sigma_q sigma_p sigma_vm sigma_r_q sigma_r_p sigma_r_vm
+ creverse_full_spwc1 space_plus 0 5e-9
+ rreverse_full_spwl1 space_plus mid 1e+06
+ nreverse_full_spwi1_refn reverse_full_spwi1_local_p reverse_iref_n 0 0 nch W=4e-06 L=4e-06
+@@ -182,5 +182,4 @@
+ cpar_reverse_full_sgw12r_vm sigma_r_vm 0 5e-14
+ cpar_reverse_full_sgw12r_vmd reverse_full_sgw12r_vmd 0 5e-14
+ cpar_reverse_full_sgw12r_vms reverse_full_sgw12r_vms 0 5e-14
+-rreverse_full_spwrt12 space_div space_minus 800000
+-.ends sigma_dual
++.ends sigma_dual_open

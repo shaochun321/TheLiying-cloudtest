@@ -1,0 +1,37 @@
+﻿bench,input,key,node,knots,end_s,reference,max_error,unit,PWL_sha256
+Z_SIGMA,xy,r_stone_z_0,r_stone_z_0_input,1501,3.75,original,0.0,m/s²,9c35037211da6c429b0cb5d9bc6a8685a86a8d637d8ed4b74c70924666fd1b3b
+Z_SIGMA,xy,r_stone_z_1,r_stone_z_1_input,1501,3.75,original,0.0,m/s²,9c35037211da6c429b0cb5d9bc6a8685a86a8d637d8ed4b74c70924666fd1b3b
+Z_SIGMA,xy,r_stone_z_2,r_stone_z_2_input,1501,3.75,original,0.0,m/s²,9c35037211da6c429b0cb5d9bc6a8685a86a8d637d8ed4b74c70924666fd1b3b
+Z_SIGMA,xy,l_stone_z_0,l_stone_z_0_input,1501,3.75,original,0.0,m/s²,9c35037211da6c429b0cb5d9bc6a8685a86a8d637d8ed4b74c70924666fd1b3b
+Z_SIGMA,xy,l_stone_z_1,l_stone_z_1_input,1501,3.75,original,0.0,m/s²,9c35037211da6c429b0cb5d9bc6a8685a86a8d637d8ed4b74c70924666fd1b3b
+Z_SIGMA,xy,l_stone_z_2,l_stone_z_2_input,1501,3.75,original,0.0,m/s²,9c35037211da6c429b0cb5d9bc6a8685a86a8d637d8ed4b74c70924666fd1b3b
+Z_SIGMA,minus_xy,r_stone_z_0,r_stone_z_0_input,1501,3.75,reflected,0.0,m/s²,a41ef23582e173a69e111bfd12746fedde93074f7da52e4e8902368b062b7c40
+Z_SIGMA,minus_xy,r_stone_z_1,r_stone_z_1_input,1501,3.75,reflected,0.0,m/s²,a41ef23582e173a69e111bfd12746fedde93074f7da52e4e8902368b062b7c40
+Z_SIGMA,minus_xy,r_stone_z_2,r_stone_z_2_input,1501,3.75,reflected,0.0,m/s²,a41ef23582e173a69e111bfd12746fedde93074f7da52e4e8902368b062b7c40
+Z_SIGMA,minus_xy,l_stone_z_0,l_stone_z_0_input,1501,3.75,reflected,0.0,m/s²,a41ef23582e173a69e111bfd12746fedde93074f7da52e4e8902368b062b7c40
+Z_SIGMA,minus_xy,l_stone_z_1,l_stone_z_1_input,1501,3.75,reflected,0.0,m/s²,a41ef23582e173a69e111bfd12746fedde93074f7da52e4e8902368b062b7c40
+Z_SIGMA,minus_xy,l_stone_z_2,l_stone_z_2_input,1501,3.75,reflected,0.0,m/s²,a41ef23582e173a69e111bfd12746fedde93074f7da52e4e8902368b062b7c40
+Z_SIGMA,TplusZ,r_stone_z_0,r_stone_z_0_input,24001,2.4,AB-1 TP,,m/s²,c2c834b1bfa6a4daabdc10c7b8c07dd89defcbc5740533b4dc907cd486af2d86
+Z_SIGMA,TplusZ,r_stone_z_1,r_stone_z_1_input,24001,2.4,AB-1 TP,,m/s²,c2c834b1bfa6a4daabdc10c7b8c07dd89defcbc5740533b4dc907cd486af2d86
+Z_SIGMA,TplusZ,r_stone_z_2,r_stone_z_2_input,24001,2.4,AB-1 TP,,m/s²,c2c834b1bfa6a4daabdc10c7b8c07dd89defcbc5740533b4dc907cd486af2d86
+Z_SIGMA,TplusZ,l_stone_z_0,l_stone_z_0_input,24001,2.4,AB-1 TP,,m/s²,c2c834b1bfa6a4daabdc10c7b8c07dd89defcbc5740533b4dc907cd486af2d86
+Z_SIGMA,TplusZ,l_stone_z_1,l_stone_z_1_input,24001,2.4,AB-1 TP,,m/s²,c2c834b1bfa6a4daabdc10c7b8c07dd89defcbc5740533b4dc907cd486af2d86
+Z_SIGMA,TplusZ,l_stone_z_2,l_stone_z_2_input,24001,2.4,AB-1 TP,,m/s²,c2c834b1bfa6a4daabdc10c7b8c07dd89defcbc5740533b4dc907cd486af2d86
+X_SIGMA,Rp,r_fork_x_0,r_fork_x_0_gyro_demod,285,2.4,Rp_r_fork_x_0_128.npz,9.952492623009363,uV at nominal 3V,0e0b137a4365423cbd1131d3b14ec6950fece458cb3338835c2343fbcfadb2f4
+X_SIGMA,Rp,r_fork_x_1,r_fork_x_1_gyro_demod,285,2.4,Rp_r_fork_x_1_128.npz,9.952492620170489,uV at nominal 3V,0e0b137a4365423cbd1131d3b14ec6950fece458cb3338835c2343fbcfadb2f4
+X_SIGMA,Rp,r_fork_x_2,r_fork_x_2_gyro_demod,285,2.4,Rp_r_fork_x_2_128.npz,9.952492619089321,uV at nominal 3V,0e0b137a4365423cbd1131d3b14ec6950fece458cb3338835c2343fbcfadb2f4
+X_SIGMA,Rp,l_fork_x_0,l_fork_x_0_gyro_demod,285,2.4,Rp_l_fork_x_0_128.npz,9.952492623009363,uV at nominal 3V,0e0b137a4365423cbd1131d3b14ec6950fece458cb3338835c2343fbcfadb2f4
+X_SIGMA,Rp,l_fork_x_1,l_fork_x_1_gyro_demod,285,2.4,Rp_l_fork_x_1_128.npz,9.952492620170489,uV at nominal 3V,0e0b137a4365423cbd1131d3b14ec6950fece458cb3338835c2343fbcfadb2f4
+X_SIGMA,Rp,l_fork_x_2,l_fork_x_2_gyro_demod,285,2.4,Rp_l_fork_x_2_128.npz,9.952492619089321,uV at nominal 3V,0e0b137a4365423cbd1131d3b14ec6950fece458cb3338835c2343fbcfadb2f4
+X_SIGMA,Rm,r_fork_x_0,r_fork_x_0_gyro_demod,285,2.4,Rm_r_fork_x_0_128.npz,9.9524926191045,uV at nominal 3V,890ef4eaad76f0e32584b168d44c71e5b5b1120d9f8238bf1d0d250cc39f4c2b
+X_SIGMA,Rm,r_fork_x_1,r_fork_x_1_gyro_demod,285,2.4,Rm_r_fork_x_1_128.npz,9.95249262212422,uV at nominal 3V,890ef4eaad76f0e32584b168d44c71e5b5b1120d9f8238bf1d0d250cc39f4c2b
+X_SIGMA,Rm,r_fork_x_2,r_fork_x_2_gyro_demod,285,2.4,Rm_r_fork_x_2_128.npz,9.952492621123719,uV at nominal 3V,890ef4eaad76f0e32584b168d44c71e5b5b1120d9f8238bf1d0d250cc39f4c2b
+X_SIGMA,Rm,l_fork_x_0,l_fork_x_0_gyro_demod,285,2.4,Rm_l_fork_x_0_128.npz,9.9524926191045,uV at nominal 3V,890ef4eaad76f0e32584b168d44c71e5b5b1120d9f8238bf1d0d250cc39f4c2b
+X_SIGMA,Rm,l_fork_x_1,l_fork_x_1_gyro_demod,285,2.4,Rm_l_fork_x_1_128.npz,9.95249262212422,uV at nominal 3V,890ef4eaad76f0e32584b168d44c71e5b5b1120d9f8238bf1d0d250cc39f4c2b
+X_SIGMA,Rm,l_fork_x_2,l_fork_x_2_gyro_demod,285,2.4,Rm_l_fork_x_2_128.npz,9.952492621123719,uV at nominal 3V,890ef4eaad76f0e32584b168d44c71e5b5b1120d9f8238bf1d0d250cc39f4c2b
+X_SIGMA,S,r_fork_x_0,r_fork_x_0_gyro_demod,2,2.4,S_r_fork_x_0_128.npz,0.0,uV at nominal 3V,37038b22b33a4fcee451ecad3f3a76a859769c2522fc5c6ab51783dd5f5fbc28
+X_SIGMA,S,r_fork_x_1,r_fork_x_1_gyro_demod,2,2.4,S_r_fork_x_1_128.npz,0.0,uV at nominal 3V,37038b22b33a4fcee451ecad3f3a76a859769c2522fc5c6ab51783dd5f5fbc28
+X_SIGMA,S,r_fork_x_2,r_fork_x_2_gyro_demod,2,2.4,S_r_fork_x_2_128.npz,0.0,uV at nominal 3V,37038b22b33a4fcee451ecad3f3a76a859769c2522fc5c6ab51783dd5f5fbc28
+X_SIGMA,S,l_fork_x_0,l_fork_x_0_gyro_demod,2,2.4,S_l_fork_x_0_128.npz,0.0,uV at nominal 3V,37038b22b33a4fcee451ecad3f3a76a859769c2522fc5c6ab51783dd5f5fbc28
+X_SIGMA,S,l_fork_x_1,l_fork_x_1_gyro_demod,2,2.4,S_l_fork_x_1_128.npz,0.0,uV at nominal 3V,37038b22b33a4fcee451ecad3f3a76a859769c2522fc5c6ab51783dd5f5fbc28
+X_SIGMA,S,l_fork_x_2,l_fork_x_2_gyro_demod,2,2.4,S_l_fork_x_2_128.npz,0.0,uV at nominal 3V,37038b22b33a4fcee451ecad3f3a76a859769c2522fc5c6ab51783dd5f5fbc28

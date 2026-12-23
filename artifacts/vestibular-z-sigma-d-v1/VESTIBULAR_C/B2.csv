@@ -1,0 +1,21 @@
+﻿ID,对象,类别,AB规范行摘要,C实现或保留
+M01,Z g0_sensor 与三元站,原母本复用,5cd37903e1fe7f9e7f1078958afaa539d3c9c1a6e7a3c02902dddd19440b81ea,Z_* g0_sensor
+M02,X fork_g0 与三元站,原母本复用,1060c1e93e47b82857e6abc34da54634e13aab3017b201b816316811d8b12926,X_* fork_g0
+M03,同模态父端、单源 B、f/r 及 World 选择,Level 1 配置,3aa5c7e0abe8edfcbfa9f21428397182a8b3be0ecb824ea3e9a8bf0ed486c744,"addresses, bindings, pins"
+M04,原空间注入、200 kΩ 感测、800 kΩ 传输和单向读头,原母本复用,59c5a8a5570e4899a952385054b3c729863abbae87b8ce2ca5557189b2255589,sigma_pair preserved as subset
+M05,同边反读的第二接收器及两向分路,Level 1 配置,7444fff2f606a7def5d7c684e53c38bedd637354a9e8e67a96d013ae72d26509,sigma_pair__sigma_dual.diff
+M06,sigma_open 与复接,Level 1 配置,8cd7d71656a514f0319d5491433d1b034af1ea540d7fb77edc8702159473eac6,sigma_dual__sigma_dual_open.diff
+M07,pulse_inv,Level 2 补偿组件,13e94afaea729635f4f01f9b618a69e8943c1f77b236ddc47e8e7831a5be13f8,pulse_inv per direction
+M08,空间负载驱动与独立偏置,原母本复用,f090e6a9fb80d3163cfd56eea56f61cb62f0afb17df3e190bee4386a40d10b0c,"isolated_bias 7/8, load_driver"
+M09,theta_core 工作、复接臂,原母本复用,b89822aed7651761c6741b27695630aec6a055c8546287782205dd3bd79cd6bb,theta_core independent
+M10,A-only、B-only、neither 端口选择,Level 1 配置,fb0ab54df3f139715e99264a4063c45658aae6068da2cbe3abb69291fd33ec14,pins and fanout
+M11,消融假栅及 h2 隔读诊断支路,Level 2 补偿组件,41362821fdc2805ab43f0c781c80331123699b30dd1a1d37a5f484bedac3b11d,M11 and theta_core__theta_isolated.diff
+M12,Σ 两向 op_aqb 与 Θ 两向 op_aq 的引脚映射,Level 1 配置,d550b6ec1813d55e58022979218a5d24bc3f3fef286c42ab23f600135e12e235,"E reserved, no pin change"
+M13,Z 已有负支 p / aqb 外引,Level 1 配置,939bc2eb9b221d22e8ec3c5b3557411ac6a6c717e41ce6e4f2385c793c935d37,deferred
+M14,X 缺失负支的 G0 补建,Level 1 配置,d35dee7c696430649b25e70de25f3406ae07cfcb1025fe606458875b16c38374,deferred
+M15,X 缺支需额外极性桥时,Level 2 补偿组件,b24e9bfa716e7e0b1913a06a0fd3fbda2b6d4de35684e5acdca5e53ff10ff53a,deferred
+M16,必要的实栅缓冲或隔离,Level 2 补偿组件,92298560cd77ab46a0e4470bb99d532a1f4271da2026df9f74f4bdf33e55997d,deferred
+M17,JOINT 双向 sigma_pair、B1 与 cm_adapter,原母本复用,a945d301bbcc23a44ef734feaf1e4626035f1b078caba4eb244c376573489e4a,excluded
+M18,温感及平面 Cdir 拓扑,原母本复用,f8feb452f65ce63cacb6b73ec93ad8aaf073975f317d93f527f84803dfe0037b,E deferred
+M19,跨模态关系再生成或全新方向判定,新关系元,4490dbfce5aef30d6f16e55debda6061cf12f60af3168e149889f0ce0e325cac,excluded
+M20,既有模型与装配入口,原母本复用,6f90c04452208dc03d0f469d1c6c8132850e7143e5010f0e62ea8c2238abf8a3,"model only, no execution"

@@ -1,0 +1,5 @@
+﻿bench,arm,mh,D,G,S,B,dummy,dummy_DGSB,undershoot,channel
+Z_THETA,f_cut,xtheta_f_cut.nreverse_full_pn_st_mh,xtheta_f_cut.reverse_full_pn_mi,0,xtheta_f_cut.reverse_full_pn_st_x,0,xtheta_f_cut.nread_dummy,0 h2_f_cut 0 0,v(xtheta_f_cut.reverse_full_pn_st_x),i(@n.xtheta_f_cut.nreverse_full_pn_st_mh[id])
+Z_THETA,r_cut,xtheta_r_cut.nreverse_full_pn_st_mh,xtheta_r_cut.reverse_full_pn_mi,0,xtheta_r_cut.reverse_full_pn_st_x,0,xtheta_r_cut.nread_dummy,0 h2_r_cut 0 0,v(xtheta_r_cut.reverse_full_pn_st_x),i(@n.xtheta_r_cut.nreverse_full_pn_st_mh[id])
+X_THETA,f_cut,xtheta_f_cut.nreverse_full_pn_st_mh,xtheta_f_cut.reverse_full_pn_mi,0,xtheta_f_cut.reverse_full_pn_st_x,0,xtheta_f_cut.nread_dummy,0 h2_f_cut 0 0,v(xtheta_f_cut.reverse_full_pn_st_x),i(@n.xtheta_f_cut.nreverse_full_pn_st_mh[id])
+X_THETA,r_cut,xtheta_r_cut.nreverse_full_pn_st_mh,xtheta_r_cut.reverse_full_pn_mi,0,xtheta_r_cut.reverse_full_pn_st_x,0,xtheta_r_cut.nread_dummy,0 h2_r_cut 0 0,v(xtheta_r_cut.reverse_full_pn_st_x),i(@n.xtheta_r_cut.nreverse_full_pn_st_mh[id])

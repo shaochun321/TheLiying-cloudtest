@@ -1,0 +1,469 @@
+﻿candidate_raw_name,unit,node_or_DGSB
+time,s,native
+v(div_full),V,node
+v(div_open),V,node
+v(div_restored),V,node
+v(iref_full),V,node
+v(iref_open),V,node
+v(iref_restored),V,node
+v(l_fork_x_0_gyro_demod),V,node
+v(l_fork_x_0_gyro_port),V,node
+v(l_fork_x_0_gyro_port_drive),V,node
+v(l_fork_x_1_gyro_demod),V,node
+v(l_fork_x_1_gyro_port),V,node
+v(l_fork_x_1_gyro_port_drive),V,node
+v(l_fork_x_2_gyro_demod),V,node
+v(l_fork_x_2_gyro_port),V,node
+v(l_fork_x_2_gyro_port_drive),V,node
+v(l_fork_x_gyro_aqb),V,node
+v(l_fork_x_gyro_mid),V,node
+v(l_fork_x_gyro_p),V,node
+v(l_fork_x_gyro_por),V,node
+v(l_fork_x_gyro_port),V,node
+v(l_fork_x_gyro_rail),V,node
+v(l_fork_x_gyro_rest),V,node
+v(l_fork_x_gyro_thr),V,node
+v(l_fork_x_gyro_vsrc),V,node
+v(l_fork_x_gyro_zero),V,node
+v(load_f_full),V,node
+v(load_f_open),V,node
+v(load_f_restored),V,node
+v(load_r_full),V,node
+v(load_r_open),V,node
+v(load_r_restored),V,node
+v(mid_full),V,node
+v(mid_open),V,node
+v(mid_restored),V,node
+v(minus_full),V,node
+v(minus_open),V,node
+v(minus_restored),V,node
+v(p_f_full),V,node
+v(p_f_open),V,node
+v(p_f_restored),V,node
+v(p_r_full),V,node
+v(p_r_open),V,node
+v(p_r_restored),V,node
+v(pb_f_full),V,node
+v(pb_f_open),V,node
+v(pb_f_restored),V,node
+v(pb_r_full),V,node
+v(pb_r_open),V,node
+v(pb_r_restored),V,node
+v(plus_full),V,node
+v(plus_open),V,node
+v(plus_restored),V,node
+v(por_full),V,node
+v(por_open),V,node
+v(por_restored),V,node
+v(q_f_full),V,node
+v(q_f_open),V,node
+v(q_f_restored),V,node
+v(q_r_full),V,node
+v(q_r_open),V,node
+v(q_r_restored),V,node
+v(r_fork_x_0_gyro_demod),V,node
+v(r_fork_x_0_gyro_port),V,node
+v(r_fork_x_0_gyro_port_drive),V,node
+v(r_fork_x_1_gyro_demod),V,node
+v(r_fork_x_1_gyro_port),V,node
+v(r_fork_x_1_gyro_port_drive),V,node
+v(r_fork_x_2_gyro_demod),V,node
+v(r_fork_x_2_gyro_port),V,node
+v(r_fork_x_2_gyro_port_drive),V,node
+v(r_fork_x_gyro_aqb),V,node
+v(r_fork_x_gyro_mid),V,node
+v(r_fork_x_gyro_p),V,node
+v(r_fork_x_gyro_por),V,node
+v(r_fork_x_gyro_port),V,node
+v(r_fork_x_gyro_rail),V,node
+v(r_fork_x_gyro_rest),V,node
+v(r_fork_x_gyro_thr),V,node
+v(r_fork_x_gyro_vsrc),V,node
+v(r_fork_x_gyro_zero),V,node
+v(rail_full),V,node
+v(rail_open),V,node
+v(rail_restored),V,node
+v(rest_full),V,node
+v(rest_open),V,node
+v(rest_restored),V,node
+v(src_full),V,node
+v(src_open),V,node
+v(src_restored),V,node
+v(thr_full),V,node
+v(thr_open),V,node
+v(thr_restored),V,node
+v(vm_f_full),V,node
+v(vm_f_open),V,node
+v(vm_f_restored),V,node
+v(vm_r_full),V,node
+v(vm_r_open),V,node
+v(vm_r_restored),V,node
+v(xbias_full.reverse_ilim_n),V,node
+v(xbias_full.reverse_ilimp_n),V,node
+v(xbias_full.reverse_irefp_n),V,node
+v(xbias_full.reverse_istep_n),V,node
+v(xbias_full.reverse_por_ok),V,node
+v(xbias_full.reverse_porc),V,node
+v(xbias_full.reverse_porx),V,node
+v(xbias_full.reverse_vrest_rf),V,node
+v(xbias_full.reverse_vthe),V,node
+v(xbias_full.reverse_yaw_vzero),V,node
+v(xbias_open.reverse_ilim_n),V,node
+v(xbias_open.reverse_ilimp_n),V,node
+v(xbias_open.reverse_irefp_n),V,node
+v(xbias_open.reverse_istep_n),V,node
+v(xbias_open.reverse_por_ok),V,node
+v(xbias_open.reverse_porc),V,node
+v(xbias_open.reverse_porx),V,node
+v(xbias_open.reverse_vrest_rf),V,node
+v(xbias_open.reverse_vthe),V,node
+v(xbias_open.reverse_yaw_vzero),V,node
+v(xbias_restored.reverse_ilim_n),V,node
+v(xbias_restored.reverse_ilimp_n),V,node
+v(xbias_restored.reverse_irefp_n),V,node
+v(xbias_restored.reverse_istep_n),V,node
+v(xbias_restored.reverse_por_ok),V,node
+v(xbias_restored.reverse_porc),V,node
+v(xbias_restored.reverse_porx),V,node
+v(xbias_restored.reverse_vrest_rf),V,node
+v(xbias_restored.reverse_vthe),V,node
+v(xbias_restored.reverse_yaw_vzero),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_b10_q),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_b1_q),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_b2_q),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_b3_q),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_b4_q),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_b5_q),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_b6_q),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_b7_q),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_b8_q),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_b9_q),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_cin_local_p),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_col_h),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_col_q),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_col_vm),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e10_h),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e10_q),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e10_vm),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e1_h),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e1_q),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e1_vm),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e2_h),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e2_q),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e2_vm),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e3_h),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e3_q),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e3_vm),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e4_h),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e4_q),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e4_vm),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e5_h),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e5_q),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e5_vm),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e6_h),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e6_q),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e6_vm),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e7_h),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e7_q),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e7_vm),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e8_h),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e8_q),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e8_vm),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e9_h),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e9_q),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_e9_vm),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_op_ad),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_op_aq),V,node
+v(xg_l_fork_x_gyro.reverse_front_p_op_at),V,node
+v(xg_l_fork_x_gyro.reverse_front_x_da),V,node
+v(xg_l_fork_x_gyro.reverse_front_x_db),V,node
+v(xg_l_fork_x_gyro.reverse_front_x_m),V,node
+v(xg_l_fork_x_gyro.reverse_iref_n),V,node
+v(xg_l_fork_x_gyro.reverse_irefp_n),V,node
+v(xg_l_fork_x_gyro.reverse_por_ok),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_b10_q),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_b1_q),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_b2_q),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_b3_q),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_b4_q),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_b5_q),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_b6_q),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_b7_q),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_b8_q),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_b9_q),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_cin_local_p),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_col_h),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_col_q),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_col_vm),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e10_h),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e10_q),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e10_vm),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e1_h),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e1_q),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e1_vm),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e2_h),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e2_q),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e2_vm),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e3_h),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e3_q),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e3_vm),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e4_h),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e4_q),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e4_vm),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e5_h),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e5_q),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e5_vm),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e6_h),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e6_q),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e6_vm),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e7_h),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e7_q),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e7_vm),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e8_h),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e8_q),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e8_vm),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e9_h),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e9_q),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_e9_vm),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_op_ad),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_op_aq),V,node
+v(xg_r_fork_x_gyro.reverse_front_p_op_at),V,node
+v(xg_r_fork_x_gyro.reverse_front_x_da),V,node
+v(xg_r_fork_x_gyro.reverse_front_x_db),V,node
+v(xg_r_fork_x_gyro.reverse_front_x_m),V,node
+v(xg_r_fork_x_gyro.reverse_iref_n),V,node
+v(xg_r_fork_x_gyro.reverse_irefp_n),V,node
+v(xg_r_fork_x_gyro.reverse_por_ok),V,node
+v(xload_f_full.reverse_full_pn_drive_cg),V,node
+v(xload_f_full.reverse_full_pn_drive_ena),V,node
+v(xload_f_full.reverse_full_pn_drive_local_p),V,node
+v(xload_f_open.reverse_full_pn_drive_cg),V,node
+v(xload_f_open.reverse_full_pn_drive_ena),V,node
+v(xload_f_open.reverse_full_pn_drive_local_p),V,node
+v(xload_f_restored.reverse_full_pn_drive_cg),V,node
+v(xload_f_restored.reverse_full_pn_drive_ena),V,node
+v(xload_f_restored.reverse_full_pn_drive_local_p),V,node
+v(xload_r_full.reverse_full_pn_drive_cg),V,node
+v(xload_r_full.reverse_full_pn_drive_ena),V,node
+v(xload_r_full.reverse_full_pn_drive_local_p),V,node
+v(xload_r_open.reverse_full_pn_drive_cg),V,node
+v(xload_r_open.reverse_full_pn_drive_ena),V,node
+v(xload_r_open.reverse_full_pn_drive_local_p),V,node
+v(xload_r_restored.reverse_full_pn_drive_cg),V,node
+v(xload_r_restored.reverse_full_pn_drive_ena),V,node
+v(xload_r_restored.reverse_full_pn_drive_local_p),V,node
+v(xs_full.reverse_full_sgw12f_h),V,node
+v(xs_full.reverse_full_sgw12f_kd1),V,node
+v(xs_full.reverse_full_sgw12f_knb),V,node
+v(xs_full.reverse_full_sgw12f_ko1),V,node
+v(xs_full.reverse_full_sgw12f_ktail),V,node
+v(xs_full.reverse_full_sgw12f_op_ad),V,node
+v(xs_full.reverse_full_sgw12f_op_adn),V,node
+v(xs_full.reverse_full_sgw12f_op_an),V,node
+v(xs_full.reverse_full_sgw12f_op_aq),V,node
+v(xs_full.reverse_full_sgw12f_op_aqb),V,node
+v(xs_full.reverse_full_sgw12f_op_at),V,node
+v(xs_full.reverse_full_sgw12f_op_pb),V,node
+v(xs_full.reverse_full_sgw12f_op_tt),V,node
+v(xs_full.reverse_full_sgw12f_ota_d1),V,node
+v(xs_full.reverse_full_sgw12f_ota_nb),V,node
+v(xs_full.reverse_full_sgw12f_ota_tail),V,node
+v(xs_full.reverse_full_sgw12f_qb),V,node
+v(xs_full.reverse_full_sgw12f_rec),V,node
+v(xs_full.reverse_full_sgw12f_rt),V,node
+v(xs_full.reverse_full_sgw12f_vmd),V,node
+v(xs_full.reverse_full_sgw12f_vms),V,node
+v(xs_full.reverse_full_sgw12r_h),V,node
+v(xs_full.reverse_full_sgw12r_kd1),V,node
+v(xs_full.reverse_full_sgw12r_knb),V,node
+v(xs_full.reverse_full_sgw12r_ko1),V,node
+v(xs_full.reverse_full_sgw12r_ktail),V,node
+v(xs_full.reverse_full_sgw12r_op_ad),V,node
+v(xs_full.reverse_full_sgw12r_op_adn),V,node
+v(xs_full.reverse_full_sgw12r_op_an),V,node
+v(xs_full.reverse_full_sgw12r_op_aq),V,node
+v(xs_full.reverse_full_sgw12r_op_aqb),V,node
+v(xs_full.reverse_full_sgw12r_op_at),V,node
+v(xs_full.reverse_full_sgw12r_op_pb),V,node
+v(xs_full.reverse_full_sgw12r_op_tt),V,node
+v(xs_full.reverse_full_sgw12r_ota_d1),V,node
+v(xs_full.reverse_full_sgw12r_ota_nb),V,node
+v(xs_full.reverse_full_sgw12r_ota_tail),V,node
+v(xs_full.reverse_full_sgw12r_qb),V,node
+v(xs_full.reverse_full_sgw12r_rec),V,node
+v(xs_full.reverse_full_sgw12r_rt),V,node
+v(xs_full.reverse_full_sgw12r_vmd),V,node
+v(xs_full.reverse_full_sgw12r_vms),V,node
+v(xs_full.reverse_full_spwi1_cg),V,node
+v(xs_full.reverse_full_spwi1_ena),V,node
+v(xs_full.reverse_full_spwi1_local_p),V,node
+v(xs_full.reverse_full_spwi2_cg),V,node
+v(xs_full.reverse_full_spwi2_ena),V,node
+v(xs_full.reverse_full_spwi2_local_p),V,node
+v(xs_open.reverse_full_sgw12f_h),V,node
+v(xs_open.reverse_full_sgw12f_kd1),V,node
+v(xs_open.reverse_full_sgw12f_knb),V,node
+v(xs_open.reverse_full_sgw12f_ko1),V,node
+v(xs_open.reverse_full_sgw12f_ktail),V,node
+v(xs_open.reverse_full_sgw12f_op_ad),V,node
+v(xs_open.reverse_full_sgw12f_op_adn),V,node
+v(xs_open.reverse_full_sgw12f_op_an),V,node
+v(xs_open.reverse_full_sgw12f_op_aq),V,node
+v(xs_open.reverse_full_sgw12f_op_aqb),V,node
+v(xs_open.reverse_full_sgw12f_op_at),V,node
+v(xs_open.reverse_full_sgw12f_op_pb),V,node
+v(xs_open.reverse_full_sgw12f_op_tt),V,node
+v(xs_open.reverse_full_sgw12f_ota_d1),V,node
+v(xs_open.reverse_full_sgw12f_ota_nb),V,node
+v(xs_open.reverse_full_sgw12f_ota_tail),V,node
+v(xs_open.reverse_full_sgw12f_qb),V,node
+v(xs_open.reverse_full_sgw12f_rec),V,node
+v(xs_open.reverse_full_sgw12f_rt),V,node
+v(xs_open.reverse_full_sgw12f_vmd),V,node
+v(xs_open.reverse_full_sgw12f_vms),V,node
+v(xs_open.reverse_full_sgw12r_h),V,node
+v(xs_open.reverse_full_sgw12r_kd1),V,node
+v(xs_open.reverse_full_sgw12r_knb),V,node
+v(xs_open.reverse_full_sgw12r_ko1),V,node
+v(xs_open.reverse_full_sgw12r_ktail),V,node
+v(xs_open.reverse_full_sgw12r_op_ad),V,node
+v(xs_open.reverse_full_sgw12r_op_adn),V,node
+v(xs_open.reverse_full_sgw12r_op_an),V,node
+v(xs_open.reverse_full_sgw12r_op_aq),V,node
+v(xs_open.reverse_full_sgw12r_op_aqb),V,node
+v(xs_open.reverse_full_sgw12r_op_at),V,node
+v(xs_open.reverse_full_sgw12r_op_pb),V,node
+v(xs_open.reverse_full_sgw12r_op_tt),V,node
+v(xs_open.reverse_full_sgw12r_ota_d1),V,node
+v(xs_open.reverse_full_sgw12r_ota_nb),V,node
+v(xs_open.reverse_full_sgw12r_ota_tail),V,node
+v(xs_open.reverse_full_sgw12r_qb),V,node
+v(xs_open.reverse_full_sgw12r_rec),V,node
+v(xs_open.reverse_full_sgw12r_rt),V,node
+v(xs_open.reverse_full_sgw12r_vmd),V,node
+v(xs_open.reverse_full_sgw12r_vms),V,node
+v(xs_open.reverse_full_spwi1_cg),V,node
+v(xs_open.reverse_full_spwi1_ena),V,node
+v(xs_open.reverse_full_spwi1_local_p),V,node
+v(xs_open.reverse_full_spwi2_cg),V,node
+v(xs_open.reverse_full_spwi2_ena),V,node
+v(xs_open.reverse_full_spwi2_local_p),V,node
+v(xs_restored.reverse_full_sgw12f_h),V,node
+v(xs_restored.reverse_full_sgw12f_kd1),V,node
+v(xs_restored.reverse_full_sgw12f_knb),V,node
+v(xs_restored.reverse_full_sgw12f_ko1),V,node
+v(xs_restored.reverse_full_sgw12f_ktail),V,node
+v(xs_restored.reverse_full_sgw12f_op_ad),V,node
+v(xs_restored.reverse_full_sgw12f_op_adn),V,node
+v(xs_restored.reverse_full_sgw12f_op_an),V,node
+v(xs_restored.reverse_full_sgw12f_op_aq),V,node
+v(xs_restored.reverse_full_sgw12f_op_aqb),V,node
+v(xs_restored.reverse_full_sgw12f_op_at),V,node
+v(xs_restored.reverse_full_sgw12f_op_pb),V,node
+v(xs_restored.reverse_full_sgw12f_op_tt),V,node
+v(xs_restored.reverse_full_sgw12f_ota_d1),V,node
+v(xs_restored.reverse_full_sgw12f_ota_nb),V,node
+v(xs_restored.reverse_full_sgw12f_ota_tail),V,node
+v(xs_restored.reverse_full_sgw12f_qb),V,node
+v(xs_restored.reverse_full_sgw12f_rec),V,node
+v(xs_restored.reverse_full_sgw12f_rt),V,node
+v(xs_restored.reverse_full_sgw12f_vmd),V,node
+v(xs_restored.reverse_full_sgw12f_vms),V,node
+v(xs_restored.reverse_full_sgw12r_h),V,node
+v(xs_restored.reverse_full_sgw12r_kd1),V,node
+v(xs_restored.reverse_full_sgw12r_knb),V,node
+v(xs_restored.reverse_full_sgw12r_ko1),V,node
+v(xs_restored.reverse_full_sgw12r_ktail),V,node
+v(xs_restored.reverse_full_sgw12r_op_ad),V,node
+v(xs_restored.reverse_full_sgw12r_op_adn),V,node
+v(xs_restored.reverse_full_sgw12r_op_an),V,node
+v(xs_restored.reverse_full_sgw12r_op_aq),V,node
+v(xs_restored.reverse_full_sgw12r_op_aqb),V,node
+v(xs_restored.reverse_full_sgw12r_op_at),V,node
+v(xs_restored.reverse_full_sgw12r_op_pb),V,node
+v(xs_restored.reverse_full_sgw12r_op_tt),V,node
+v(xs_restored.reverse_full_sgw12r_ota_d1),V,node
+v(xs_restored.reverse_full_sgw12r_ota_nb),V,node
+v(xs_restored.reverse_full_sgw12r_ota_tail),V,node
+v(xs_restored.reverse_full_sgw12r_qb),V,node
+v(xs_restored.reverse_full_sgw12r_rec),V,node
+v(xs_restored.reverse_full_sgw12r_rt),V,node
+v(xs_restored.reverse_full_sgw12r_vmd),V,node
+v(xs_restored.reverse_full_sgw12r_vms),V,node
+v(xs_restored.reverse_full_spwi1_cg),V,node
+v(xs_restored.reverse_full_spwi1_ena),V,node
+v(xs_restored.reverse_full_spwi1_local_p),V,node
+v(xs_restored.reverse_full_spwi2_cg),V,node
+v(xs_restored.reverse_full_spwi2_ena),V,node
+v(xs_restored.reverse_full_spwi2_local_p),V,node
+i(@n.xload_f_full.nreverse_full_pn_drive_cp[id]),A,load_f_full xload_f_full.reverse_full_pn_drive_cg rail_full src_full
+i(@n.xload_f_open.nreverse_full_pn_drive_cp[id]),A,load_f_open xload_f_open.reverse_full_pn_drive_cg rail_open src_open
+i(@n.xload_f_restored.nreverse_full_pn_drive_cp[id]),A,load_f_restored xload_f_restored.reverse_full_pn_drive_cg rail_restored src_restored
+i(@n.xload_r_full.nreverse_full_pn_drive_cp[id]),A,load_r_full xload_r_full.reverse_full_pn_drive_cg rail_full src_full
+i(@n.xload_r_open.nreverse_full_pn_drive_cp[id]),A,load_r_open xload_r_open.reverse_full_pn_drive_cg rail_open src_open
+i(@n.xload_r_restored.nreverse_full_pn_drive_cp[id]),A,load_r_restored xload_r_restored.reverse_full_pn_drive_cg rail_restored src_restored
+i(@n.xs_full.nreverse_full_sgw12f_dis[id]),A,vm_f_full q_f_full xs_full.reverse_full_sgw12f_vmd 0
+i(@n.xs_full.nreverse_full_sgw12f_kporclamp[id]),A,xs_full.reverse_full_sgw12f_ko1 por_full 0 0
+i(@n.xs_full.nreverse_full_sgw12f_ota_m1[id]),A,xs_full.reverse_full_sgw12f_ota_d1 plus_full xs_full.reverse_full_sgw12f_ota_tail 0
+i(@n.xs_full.nreverse_full_sgw12f_ota_m2[id]),A,vm_f_full div_full xs_full.reverse_full_sgw12f_ota_tail 0
+i(@n.xs_full.nreverse_full_sgw12f_ota_m3[id]),A,xs_full.reverse_full_sgw12f_ota_d1 xs_full.reverse_full_sgw12f_ota_d1 rail_full src_full
+i(@n.xs_full.nreverse_full_sgw12f_ota_m4[id]),A,vm_f_full xs_full.reverse_full_sgw12f_ota_d1 rail_full src_full
+i(@n.xs_full.nreverse_full_sgw12f_ota_mt[id]),A,xs_full.reverse_full_sgw12f_ota_tail xs_full.reverse_full_sgw12f_ota_nb 0 0
+i(@n.xs_full.nreverse_full_sgw12f_porm[id]),A,vm_f_full por_full rest_full 0
+i(@n.xs_full.nreverse_full_sgw12f_sh1[id]),A,vm_f_full xs_full.reverse_full_sgw12f_rec xs_full.reverse_full_sgw12f_vms 0
+i(@n.xs_full.nreverse_full_sgw12r_dis[id]),A,vm_r_full q_r_full xs_full.reverse_full_sgw12r_vmd 0
+i(@n.xs_full.nreverse_full_sgw12r_kporclamp[id]),A,xs_full.reverse_full_sgw12r_ko1 por_full 0 0
+i(@n.xs_full.nreverse_full_sgw12r_ota_m1[id]),A,xs_full.reverse_full_sgw12r_ota_d1 div_full xs_full.reverse_full_sgw12r_ota_tail 0
+i(@n.xs_full.nreverse_full_sgw12r_ota_m2[id]),A,vm_r_full plus_full xs_full.reverse_full_sgw12r_ota_tail 0
+i(@n.xs_full.nreverse_full_sgw12r_ota_m3[id]),A,xs_full.reverse_full_sgw12r_ota_d1 xs_full.reverse_full_sgw12r_ota_d1 rail_full src_full
+i(@n.xs_full.nreverse_full_sgw12r_ota_m4[id]),A,vm_r_full xs_full.reverse_full_sgw12r_ota_d1 rail_full src_full
+i(@n.xs_full.nreverse_full_sgw12r_ota_mt[id]),A,xs_full.reverse_full_sgw12r_ota_tail xs_full.reverse_full_sgw12r_ota_nb 0 0
+i(@n.xs_full.nreverse_full_sgw12r_porm[id]),A,vm_r_full por_full rest_full 0
+i(@n.xs_full.nreverse_full_sgw12r_sh1[id]),A,vm_r_full xs_full.reverse_full_sgw12r_rec xs_full.reverse_full_sgw12r_vms 0
+i(@n.xs_full.nreverse_full_spwi1_cp[id]),A,plus_full xs_full.reverse_full_spwi1_cg rail_full src_full
+i(@n.xs_full.nreverse_full_spwi2_cp[id]),A,minus_full xs_full.reverse_full_spwi2_cg rail_full src_full
+i(@n.xs_open.nreverse_full_sgw12f_dis[id]),A,vm_f_open q_f_open xs_open.reverse_full_sgw12f_vmd 0
+i(@n.xs_open.nreverse_full_sgw12f_kporclamp[id]),A,xs_open.reverse_full_sgw12f_ko1 por_open 0 0
+i(@n.xs_open.nreverse_full_sgw12f_ota_m1[id]),A,xs_open.reverse_full_sgw12f_ota_d1 plus_open xs_open.reverse_full_sgw12f_ota_tail 0
+i(@n.xs_open.nreverse_full_sgw12f_ota_m2[id]),A,vm_f_open div_open xs_open.reverse_full_sgw12f_ota_tail 0
+i(@n.xs_open.nreverse_full_sgw12f_ota_m3[id]),A,xs_open.reverse_full_sgw12f_ota_d1 xs_open.reverse_full_sgw12f_ota_d1 rail_open src_open
+i(@n.xs_open.nreverse_full_sgw12f_ota_m4[id]),A,vm_f_open xs_open.reverse_full_sgw12f_ota_d1 rail_open src_open
+i(@n.xs_open.nreverse_full_sgw12f_ota_mt[id]),A,xs_open.reverse_full_sgw12f_ota_tail xs_open.reverse_full_sgw12f_ota_nb 0 0
+i(@n.xs_open.nreverse_full_sgw12f_porm[id]),A,vm_f_open por_open rest_open 0
+i(@n.xs_open.nreverse_full_sgw12f_sh1[id]),A,vm_f_open xs_open.reverse_full_sgw12f_rec xs_open.reverse_full_sgw12f_vms 0
+i(@n.xs_open.nreverse_full_sgw12r_dis[id]),A,vm_r_open q_r_open xs_open.reverse_full_sgw12r_vmd 0
+i(@n.xs_open.nreverse_full_sgw12r_kporclamp[id]),A,xs_open.reverse_full_sgw12r_ko1 por_open 0 0
+i(@n.xs_open.nreverse_full_sgw12r_ota_m1[id]),A,xs_open.reverse_full_sgw12r_ota_d1 div_open xs_open.reverse_full_sgw12r_ota_tail 0
+i(@n.xs_open.nreverse_full_sgw12r_ota_m2[id]),A,vm_r_open plus_open xs_open.reverse_full_sgw12r_ota_tail 0
+i(@n.xs_open.nreverse_full_sgw12r_ota_m3[id]),A,xs_open.reverse_full_sgw12r_ota_d1 xs_open.reverse_full_sgw12r_ota_d1 rail_open src_open
+i(@n.xs_open.nreverse_full_sgw12r_ota_m4[id]),A,vm_r_open xs_open.reverse_full_sgw12r_ota_d1 rail_open src_open
+i(@n.xs_open.nreverse_full_sgw12r_ota_mt[id]),A,xs_open.reverse_full_sgw12r_ota_tail xs_open.reverse_full_sgw12r_ota_nb 0 0
+i(@n.xs_open.nreverse_full_sgw12r_porm[id]),A,vm_r_open por_open rest_open 0
+i(@n.xs_open.nreverse_full_sgw12r_sh1[id]),A,vm_r_open xs_open.reverse_full_sgw12r_rec xs_open.reverse_full_sgw12r_vms 0
+i(@n.xs_open.nreverse_full_spwi1_cp[id]),A,plus_open xs_open.reverse_full_spwi1_cg rail_open src_open
+i(@n.xs_open.nreverse_full_spwi2_cp[id]),A,minus_open xs_open.reverse_full_spwi2_cg rail_open src_open
+i(@n.xs_restored.nreverse_full_sgw12f_dis[id]),A,vm_f_restored q_f_restored xs_restored.reverse_full_sgw12f_vmd 0
+i(@n.xs_restored.nreverse_full_sgw12f_kporclamp[id]),A,xs_restored.reverse_full_sgw12f_ko1 por_restored 0 0
+i(@n.xs_restored.nreverse_full_sgw12f_ota_m1[id]),A,xs_restored.reverse_full_sgw12f_ota_d1 plus_restored xs_restored.reverse_full_sgw12f_ota_tail 0
+i(@n.xs_restored.nreverse_full_sgw12f_ota_m2[id]),A,vm_f_restored div_restored xs_restored.reverse_full_sgw12f_ota_tail 0
+i(@n.xs_restored.nreverse_full_sgw12f_ota_m3[id]),A,xs_restored.reverse_full_sgw12f_ota_d1 xs_restored.reverse_full_sgw12f_ota_d1 rail_restored src_restored
+i(@n.xs_restored.nreverse_full_sgw12f_ota_m4[id]),A,vm_f_restored xs_restored.reverse_full_sgw12f_ota_d1 rail_restored src_restored
+i(@n.xs_restored.nreverse_full_sgw12f_ota_mt[id]),A,xs_restored.reverse_full_sgw12f_ota_tail xs_restored.reverse_full_sgw12f_ota_nb 0 0
+i(@n.xs_restored.nreverse_full_sgw12f_porm[id]),A,vm_f_restored por_restored rest_restored 0
+i(@n.xs_restored.nreverse_full_sgw12f_sh1[id]),A,vm_f_restored xs_restored.reverse_full_sgw12f_rec xs_restored.reverse_full_sgw12f_vms 0
+i(@n.xs_restored.nreverse_full_sgw12r_dis[id]),A,vm_r_restored q_r_restored xs_restored.reverse_full_sgw12r_vmd 0
+i(@n.xs_restored.nreverse_full_sgw12r_kporclamp[id]),A,xs_restored.reverse_full_sgw12r_ko1 por_restored 0 0
+i(@n.xs_restored.nreverse_full_sgw12r_ota_m1[id]),A,xs_restored.reverse_full_sgw12r_ota_d1 div_restored xs_restored.reverse_full_sgw12r_ota_tail 0
+i(@n.xs_restored.nreverse_full_sgw12r_ota_m2[id]),A,vm_r_restored plus_restored xs_restored.reverse_full_sgw12r_ota_tail 0
+i(@n.xs_restored.nreverse_full_sgw12r_ota_m3[id]),A,xs_restored.reverse_full_sgw12r_ota_d1 xs_restored.reverse_full_sgw12r_ota_d1 rail_restored src_restored
+i(@n.xs_restored.nreverse_full_sgw12r_ota_m4[id]),A,vm_r_restored xs_restored.reverse_full_sgw12r_ota_d1 rail_restored src_restored
+i(@n.xs_restored.nreverse_full_sgw12r_ota_mt[id]),A,xs_restored.reverse_full_sgw12r_ota_tail xs_restored.reverse_full_sgw12r_ota_nb 0 0
+i(@n.xs_restored.nreverse_full_sgw12r_porm[id]),A,vm_r_restored por_restored rest_restored 0
+i(@n.xs_restored.nreverse_full_sgw12r_sh1[id]),A,vm_r_restored xs_restored.reverse_full_sgw12r_rec xs_restored.reverse_full_sgw12r_vms 0
+i(@n.xs_restored.nreverse_full_spwi1_cp[id]),A,plus_restored xs_restored.reverse_full_spwi1_cg rail_restored src_restored
+i(@n.xs_restored.nreverse_full_spwi2_cp[id]),A,minus_restored xs_restored.reverse_full_spwi2_cg rail_restored src_restored
+i(v.xg_l_fork_x_gyro.vreverse_src),A,source + to 0
+i(v.xg_r_fork_x_gyro.vreverse_src),A,source + to 0
+i(v.xbias_full.vreverse_src),A,source + to 0
+i(v.xbias_open.vreverse_src),A,source + to 0
+i(v.xbias_restored.vreverse_src),A,source + to 0

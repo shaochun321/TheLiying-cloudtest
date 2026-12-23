@@ -1,0 +1,102 @@
+{
+  "Z_candidate_f": {
+    "start_s": 3.0,
+    "second_s": 4.05,
+    "duration_s": 0.15,
+    "quiet_s": 0.9,
+    "peak_angle_rad": 0.31500000000000017,
+    "peak_torque_Nm": 0.07999999999999999,
+    "end_position_m": [
+      0.0,
+      0.0,
+      0.47753983709625064
+    ],
+    "end_velocity_m_s": [
+      0.0,
+      0.0,
+      0.6798352498601027
+    ],
+    "end_angle_rad": -0.31500000000000017,
+    "peak_Fz_N": 10.723539065302539,
+    "peak_A_V": 0.5433468345289224,
+    "peak_B_V": 0.5433461037331575,
+    "B_pre_abs_V": 8.692507751832622e-08,
+    "peak_unit_B_pre_delta_m_s2": 0.012000000000000455,
+    "A_gap_min_V": -0.09050122250446752,
+    "A_gap_max_V": -0.013971725133830184,
+    "A_at_B_start_V": -0.013942658985432718
+  },
+  "Z_candidate_r": {
+    "start_s": 3.0,
+    "second_s": 4.05,
+    "duration_s": 0.15,
+    "quiet_s": 0.9,
+    "peak_angle_rad": 0.31500000000000017,
+    "peak_torque_Nm": 0.07999999999999999,
+    "end_position_m": [
+      0.0,
+      0.0,
+      0.47753983709625064
+    ],
+    "end_velocity_m_s": [
+      0.0,
+      0.0,
+      0.6798352498601027
+    ],
+    "end_angle_rad": 0.31500000000000017,
+    "peak_Fz_N": 10.723539065302539,
+    "peak_A_V": 0.5433468345289224,
+    "peak_B_V": 0.5433461037331575,
+    "B_pre_abs_V": 8.692507751832622e-08,
+    "peak_unit_B_pre_delta_m_s2": 0.012000000000000455,
+    "A_gap_min_V": -0.09050122250446752,
+    "A_gap_max_V": -0.013971725133830184,
+    "A_at_B_start_V": -0.013942658985432718
+  },
+  "X_candidate_f": {
+    "start_s": 0.2,
+    "second_s": 1.05,
+    "duration_s": 0.4,
+    "quiet_s": 0.45,
+    "peak_angle_rad": 0.03400000000000001,
+    "peak_torque_Nm": 0.02670353755551324,
+    "end_position_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "end_velocity_m_s": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "end_angle_rad": -2.0474548229841177e-17,
+    "peak_Fz_N": 9.80665,
+    "B_positive_omega_before_second": 0.0,
+    "peak_abs_local_alpha": 1.335176877775662,
+    "peak_abs_normal_omega": 0.17
+  },
+  "X_candidate_r": {
+    "start_s": 0.2,
+    "second_s": 1.05,
+    "duration_s": 0.4,
+    "quiet_s": 0.45,
+    "peak_angle_rad": 0.03400000000000001,
+    "peak_torque_Nm": 0.02670353755551324,
+    "end_position_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "end_velocity_m_s": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "end_angle_rad": 2.0474548229841177e-17,
+    "peak_Fz_N": 9.80665,
+    "B_positive_omega_before_second": 0.0,
+    "peak_abs_local_alpha": 1.335176877775662,
+    "peak_abs_normal_omega": 0.17
+  }
+}

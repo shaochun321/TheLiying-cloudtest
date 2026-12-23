@@ -1,0 +1,23 @@
+{
+  "fatal": [],
+  "review": [
+    "Warning: singular matrix:  check node xg_xy_xplus.reverse_front_p_e3_vms",
+    "Warning: singular matrix:  check node xg_xy_xminus.reverse_front_p_col_ktail",
+    "Warning: singular matrix:  check node xg_xy_xplus.reverse_front_p_e3_kd1",
+    "Warning: Dynamic gmin stepping failed",
+    "Warning: singular matrix:  check node xg_xy_xplus.reverse_front_p_e3_vms",
+    "Warning: True gmin stepping failed",
+    "Warning: singular matrix:  check node xg_xy_xplus.reverse_front_p_e3_kd1",
+    "Warning: singular matrix:  check node xg_xy_xminus.reverse_front_p_col_ktail",
+    "Warning: singular matrix:  check node xg_xy_xplus.reverse_front_p_e3_kd1",
+    "Warning: Dynamic gmin stepping failed",
+    "Warning: singular matrix:  check node xg_xy_xplus.reverse_front_p_e3_vms",
+    "Warning: True gmin stepping failed",
+    "Warning: singular matrix:  check node r_stone_z_0_displacement"
+  ],
+  "startup": [
+    "Warning: can't find the initialization file spinit.",
+    "Note: Source stepping completed",
+    "Note: Source stepping completed"
+  ]
+}

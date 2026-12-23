@@ -1,0 +1,23 @@
+--- theta_core
++++ theta_isolated
+@@ -1,11 +1,12 @@
+-.subckt theta_core a b rail h1 h2 tm trip tq load mid rest vsrc vthr por reverse_iref_n
++.subckt theta_isolated a b rail h1 h2 tm trip tq load mid rest vsrc vthr por reverse_iref_n
+ nreverse_full_hp_sw reverse_full_hp_sd a rail vsrc pch W=4e-06 L=5e-07
+ rreverse_full_hp_rr reverse_full_hp_sd h1 100000
+ creverse_full_hp_c1 h1 0 8e-8
+ rreverse_full_hp_r2 h1 h2 1e+06
+ creverse_full_hp_c2 h2 0 3.76e-8
+ rreverse_full_hp_rl h2 0 4.7e+06
+-nreverse_full_pn_st_mh reverse_full_pn_mi h2 reverse_full_pn_st_x 0 nch W=2e-06 L=4e-06
++nreverse_full_pn_st_mh reverse_full_pn_mi 0 reverse_full_pn_st_x 0 nch W=2e-06 L=4e-06
++nread_dummy 0 h2 0 0 nch W=2e-06 L=4e-06
+ nreverse_full_pn_st_mp reverse_full_pn_st_x b 0 0 nch W=4e-06 L=1e-06
+ creverse_full_pn_cm tm 0 7.5e-08
+ rreverse_full_pn_rm tm rest 1e+06
+@@ -94,4 +95,4 @@
+ cpar_reverse_full_pn_vm tm 0 5e-14
+ cpar_reverse_full_pn_vmd reverse_full_pn_vmd 0 5e-14
+ cpar_reverse_full_pn_vms reverse_full_pn_vms 0 5e-14
+-.ends theta_core
++.ends theta_isolated

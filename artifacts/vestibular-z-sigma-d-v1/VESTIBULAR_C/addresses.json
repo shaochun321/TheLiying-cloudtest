@@ -1,0 +1,378 @@
+{
+  "Z": {
+    "r_stone_z_0": {
+      "group": "r_stone_z",
+      "side": "r",
+      "family": "stone",
+      "axis": "z",
+      "position_m": [
+        0.10300000000000001,
+        0.0,
+        0.0
+      ],
+      "center_m": [
+        0.1,
+        0.0,
+        0.0
+      ],
+      "sensitive": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "index": 0,
+      "input_node": "r_stone_z_0_input"
+    },
+    "r_stone_z_1": {
+      "group": "r_stone_z",
+      "side": "r",
+      "family": "stone",
+      "axis": "z",
+      "position_m": [
+        0.0985,
+        0.0025980762113533163,
+        0.0
+      ],
+      "center_m": [
+        0.1,
+        0.0,
+        0.0
+      ],
+      "sensitive": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "index": 1,
+      "input_node": "r_stone_z_1_input"
+    },
+    "r_stone_z_2": {
+      "group": "r_stone_z",
+      "side": "r",
+      "family": "stone",
+      "axis": "z",
+      "position_m": [
+        0.0985,
+        -0.002598076211353315,
+        0.0
+      ],
+      "center_m": [
+        0.1,
+        0.0,
+        0.0
+      ],
+      "sensitive": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "index": 2,
+      "input_node": "r_stone_z_2_input"
+    },
+    "l_stone_z_0": {
+      "group": "l_stone_z",
+      "side": "l",
+      "family": "stone",
+      "axis": "z",
+      "position_m": [
+        -0.10300000000000001,
+        0.0,
+        0.0
+      ],
+      "center_m": [
+        -0.1,
+        -0.0,
+        -0.0
+      ],
+      "sensitive": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "index": 0,
+      "input_node": "l_stone_z_0_input"
+    },
+    "l_stone_z_1": {
+      "group": "l_stone_z",
+      "side": "l",
+      "family": "stone",
+      "axis": "z",
+      "position_m": [
+        -0.0985,
+        0.0025980762113533163,
+        0.0
+      ],
+      "center_m": [
+        -0.1,
+        -0.0,
+        -0.0
+      ],
+      "sensitive": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "index": 1,
+      "input_node": "l_stone_z_1_input"
+    },
+    "l_stone_z_2": {
+      "group": "l_stone_z",
+      "side": "l",
+      "family": "stone",
+      "axis": "z",
+      "position_m": [
+        -0.0985,
+        -0.002598076211353315,
+        -0.0
+      ],
+      "center_m": [
+        -0.1,
+        -0.0,
+        -0.0
+      ],
+      "sensitive": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "index": 2,
+      "input_node": "l_stone_z_2_input"
+    }
+  },
+  "X": {
+    "r_fork_x_0": {
+      "group": "r_fork_x",
+      "side": "r",
+      "family": "fork",
+      "axis": "x",
+      "position_m": [
+        0.1,
+        0.0015000000000000005,
+        0.002598076211353316
+      ],
+      "center_m": [
+        0.1,
+        0.0,
+        0.0
+      ],
+      "sensitive": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "index": 0,
+      "frame": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    "r_fork_x_1": {
+      "group": "r_fork_x",
+      "side": "r",
+      "family": "fork",
+      "axis": "x",
+      "position_m": [
+        0.1,
+        -0.003,
+        3.6739403974420597e-19
+      ],
+      "center_m": [
+        0.1,
+        0.0,
+        0.0
+      ],
+      "sensitive": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "index": 1,
+      "frame": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    "r_fork_x_2": {
+      "group": "r_fork_x",
+      "side": "r",
+      "family": "fork",
+      "axis": "x",
+      "position_m": [
+        0.1,
+        0.0015000000000000005,
+        -0.002598076211353316
+      ],
+      "center_m": [
+        0.1,
+        0.0,
+        0.0
+      ],
+      "sensitive": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "index": 2,
+      "frame": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    "l_fork_x_0": {
+      "group": "l_fork_x",
+      "side": "l",
+      "family": "fork",
+      "axis": "x",
+      "position_m": [
+        -0.1,
+        0.0015000000000000005,
+        0.002598076211353316
+      ],
+      "center_m": [
+        -0.1,
+        -0.0,
+        -0.0
+      ],
+      "sensitive": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "index": 0,
+      "frame": [
+        [
+          0.0,
+          -0.0,
+          -1.0
+        ],
+        [
+          1.0,
+          -0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      ]
+    },
+    "l_fork_x_1": {
+      "group": "l_fork_x",
+      "side": "l",
+      "family": "fork",
+      "axis": "x",
+      "position_m": [
+        -0.1,
+        -0.003,
+        3.6739403974420597e-19
+      ],
+      "center_m": [
+        -0.1,
+        -0.0,
+        -0.0
+      ],
+      "sensitive": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "index": 1,
+      "frame": [
+        [
+          0.0,
+          -0.0,
+          -1.0
+        ],
+        [
+          1.0,
+          -0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      ]
+    },
+    "l_fork_x_2": {
+      "group": "l_fork_x",
+      "side": "l",
+      "family": "fork",
+      "axis": "x",
+      "position_m": [
+        -0.1,
+        0.0015000000000000005,
+        -0.002598076211353316
+      ],
+      "center_m": [
+        -0.1,
+        -0.0,
+        -0.0
+      ],
+      "sensitive": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "index": 2,
+      "frame": [
+        [
+          0.0,
+          -0.0,
+          -1.0
+        ],
+        [
+          1.0,
+          -0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      ]
+    }
+  }
+}

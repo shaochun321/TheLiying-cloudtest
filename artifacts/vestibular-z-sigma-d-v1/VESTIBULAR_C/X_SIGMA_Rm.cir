@@ -1,0 +1,5 @@
+* C-1 offline input binding Rm, no analysis
+.include "c05_ekv26_typ.lib"
+.include "X_SIGMA.inc"
+.include "Rm.pwl.inc"
+.end

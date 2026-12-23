@@ -1,0 +1,28 @@
+{
+  "geometry": {
+    "body_mass_kg": 1.0,
+    "cuboid_side_m": 0.34641016151377546,
+    "inertia_kg_m2": [
+      0.019999999999999997,
+      0.019999999999999997,
+      0.019999999999999997
+    ],
+    "sensor_radius_m": 0.1,
+    "gravity_world_m_s2": [
+      0.0,
+      0.0,
+      -9.80665
+    ]
+  },
+  "residuals": {
+    "R": 0.0,
+    "euler_rad_s2": 0.0,
+    "specific_m_s2": 3.552713678800501e-15,
+    "accel_m_s2": 0.0,
+    "initial": 0.0,
+    "carrier_reference_deviation_m_s2": 4.6497574959780685e-07,
+    "max_pair_error_m_s2": 0.0,
+    "front_vs_xy_csv_V": 0.0,
+    "reflected_front_error_V": 0.0
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "01_xy": {
+    "index": {
+      "timestamp": 1797960731.546284,
+      "key": "gpt/thermal-g3/v6/2026-12-14/vestibular-d/z-sigma-v1/01_xy/INDEX.json",
+      "bytes": 366,
+      "sha256": "e8567ef6fb4c767479d27b3bdfe6ff8a5716aea8cbaf675f5ae58c3cef974796"
+    },
+    "raw": {
+      "status": "NATIVE_RAW_BYTES_LOSSLESSLY_ARCHIVED",
+      "original_raw_bytes": 3316557347,
+      "reconstructed_raw_sha256": "950ffa5793e30d8c9a488d2a7cb30dc3c67be95266fce8db4c02c64d16c5fdc8",
+      "row_order_payload_sha256": "4861d88ac4671ec35fab107c4f279c061800087a4dfd39423eff670d8b11990d",
+      "variables": 628,
+      "complete_records": 660137,
+      "declared_points": 660137,
+      "trailing_bytes": 0,
+      "header_count_consistent": true,
+      "last_time_s": 3.75,
+      "archive_pack_bytes": 1345689324,
+      "runtime_file_is_not_canonical_RAW": true,
+      "source_blocks_checked_before_page_release": true,
+      "final_archive_roundtrip_verified": true,
+      "interpolation": false,
+      "time_shift": false,
+      "arithmetic_on_scientific_values": false
+    },
+    "freeze": "a2a69eac2f960815c4cc6197dc7a462d660f95e2f6520606f0bf326a9abecfc6",
+    "blocks": 430,
+    "windows_sha": "e3fe6830b84fe5ae8c0d9d62aeefa9a7ef597f866c917d6f6be55b9bca94fb06",
+    "scientific": "REVIEW_D_REQUEST"
+  },
+  "02_minus_xy_R1": {
+    "index": {
+      "timestamp": 1797977211.4573982,
+      "key": "gpt/thermal-g3/v6/2026-12-14/vestibular-d/z-sigma-v1/02_minus_xy/INDEX.json",
+      "bytes": 378,
+      "sha256": "63b30426521fb517a33b55a58e312d71975c5d8f298343cc5d8f9eda12818871"
+    },
+    "raw": {
+      "status": "NATIVE_RAW_BYTES_LOSSLESSLY_ARCHIVED",
+      "original_raw_bytes": 3314517609,
+      "reconstructed_raw_sha256": "7093994c1384358e05658e857e1a1ad1735209a34cf12f3bca9da8d18c7df85a",
+      "row_order_payload_sha256": "2b6e0da85054756fafbc27a0260b57a48064eaa06128110e52b34760a2184bb2",
+      "variables": 628,
+      "complete_records": 659731,
+      "declared_points": 659731,
+      "trailing_bytes": 0,
+      "header_count_consistent": true,
+      "last_time_s": 3.75,
+      "archive_pack_bytes": 1349737749,
+      "runtime_file_is_not_canonical_RAW": true,
+      "source_blocks_checked_before_page_release": true,
+      "final_archive_roundtrip_verified": true,
+      "interpolation": false,
+      "time_shift": false,
+      "arithmetic_on_scientific_values": false
+    },
+    "freeze": "aa80c1de31df3130b2f7f99284fae2095ced99f1ba5bb9da94031e886e0686ac",
+    "blocks": 430,
+    "windows_sha": "71545393b75461e61d9c61a0e74e83378d34dcce10eb63fe0a82e56ac8b44c81",
+    "scientific": "REVIEW_D_REQUEST"
+  },
+  "03_TplusZ_R1": {
+    "index": {
+      "timestamp": 1797988012.1664517,
+      "key": "gpt/thermal-g3/v6/2026-12-14/vestibular-d/z-sigma-v1/03_TplusZ/INDEX.json",
+      "bytes": 374,
+      "sha256": "3f258fbaa91d29564eb09879e3b4935deaa66d18f8cd74137aa1805af83dceb4"
+    },
+    "raw": {
+      "status": "NATIVE_RAW_BYTES_LOSSLESSLY_ARCHIVED",
+      "original_raw_bytes": 3807693543,
+      "reconstructed_raw_sha256": "26c06a56f2b998f893b952bf0b33850f3cd148843c49653ad19b663d053b665e",
+      "row_order_payload_sha256": "815dd4a307e764944d8c3d49f9d014404b4fd130dd1f99031afa95736080a561",
+      "variables": 628,
+      "complete_records": 757895,
+      "declared_points": 757895,
+      "trailing_bytes": 0,
+      "header_count_consistent": true,
+      "last_time_s": 2.4000000000000004,
+      "archive_pack_bytes": 1368962408,
+      "runtime_file_is_not_canonical_RAW": true,
+      "source_blocks_checked_before_page_release": true,
+      "final_archive_roundtrip_verified": true,
+      "interpolation": false,
+      "time_shift": false,
+      "arithmetic_on_scientific_values": false
+    },
+    "freeze": "aa80c1de31df3130b2f7f99284fae2095ced99f1ba5bb9da94031e886e0686ac",
+    "blocks": 494,
+    "windows_sha": "77b137e650871b0b7d559ecae8828936da7414045c9c03b5e132d29fb0e98350",
+    "scientific": "REVIEW_D_REQUEST"
+  }
+}

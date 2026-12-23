@@ -1,0 +1,31 @@
+{
+  "index": {
+    "timestamp": 1797988012.1664517,
+    "key": "gpt/thermal-g3/v6/2026-12-14/vestibular-d/z-sigma-v1/03_TplusZ/INDEX.json",
+    "bytes": 374,
+    "sha256": "3f258fbaa91d29564eb09879e3b4935deaa66d18f8cd74137aa1805af83dceb4"
+  },
+  "raw": {
+    "status": "NATIVE_RAW_BYTES_LOSSLESSLY_ARCHIVED",
+    "original_raw_bytes": 3807693543,
+    "reconstructed_raw_sha256": "26c06a56f2b998f893b952bf0b33850f3cd148843c49653ad19b663d053b665e",
+    "row_order_payload_sha256": "815dd4a307e764944d8c3d49f9d014404b4fd130dd1f99031afa95736080a561",
+    "variables": 628,
+    "complete_records": 757895,
+    "declared_points": 757895,
+    "trailing_bytes": 0,
+    "header_count_consistent": true,
+    "last_time_s": 2.4000000000000004,
+    "archive_pack_bytes": 1368962408,
+    "runtime_file_is_not_canonical_RAW": true,
+    "source_blocks_checked_before_page_release": true,
+    "final_archive_roundtrip_verified": true,
+    "interpolation": false,
+    "time_shift": false,
+    "arithmetic_on_scientific_values": false
+  },
+  "freeze": "aa80c1de31df3130b2f7f99284fae2095ced99f1ba5bb9da94031e886e0686ac",
+  "blocks": 494,
+  "windows_sha": "77b137e650871b0b7d559ecae8828936da7414045c9c03b5e132d29fb0e98350",
+  "scientific": "REVIEW_D_REQUEST"
+}
