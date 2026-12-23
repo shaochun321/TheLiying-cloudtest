@@ -1,0 +1,27 @@
+# 01_xy 9c58a16293d075e5a032d83b29cc758e149a23144678f1a41f8f6c356db79a98 -> 02_minus_xy_R1 2022d500432a76f062fd97393c41e9d63982e116ac45f4bd25693c3dce1ab132
+--- 01_xy
++++ 02_minus_xy_R1
+@@ -1,5 +1,5 @@
+-* C-1 offline input binding xy, no analysis
++* C-1 offline input binding minus_xy, no analysis
+ .include "c05_ekv26_typ.lib"
+ .include "Z_SIGMA.inc"
+-.include "xy.pwl.inc"
++.include "minus_xy.pwl.inc"
+ .temp 20
+# 02_minus_xy 2022d500432a76f062fd97393c41e9d63982e116ac45f4bd25693c3dce1ab132 -> 02_minus_xy_R1 2022d500432a76f062fd97393c41e9d63982e116ac45f4bd25693c3dce1ab132
+# 01_xy 9c58a16293d075e5a032d83b29cc758e149a23144678f1a41f8f6c356db79a98 -> 03_TplusZ_R1 95fba5f621aee70edec5bc515cfb7d500bc4aa01bb03ba54a4a49444e0d3e4ce
+--- 01_xy
++++ 03_TplusZ_R1
+@@ -1,8 +1,8 @@
+-* C-1 offline input binding xy, no analysis
++* C-1 offline input binding TplusZ, no analysis
+ .include "c05_ekv26_typ.lib"
+ .include "Z_SIGMA.inc"
+-.include "xy.pwl.inc"
++.include "TplusZ.pwl.inc"
+ .temp 20
+ .options klu method=gear reltol=1e-5 abstol=1e-16 trtol=1
+-.tran 5e-06 3.75 0 0.000125
++.tran 5e-06 2.4 0 0.000125
+ .control

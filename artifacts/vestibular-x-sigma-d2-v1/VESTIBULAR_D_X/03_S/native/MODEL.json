@@ -1,0 +1,38 @@
+{
+  "backend": {
+    "binary": "../backend/ngspice",
+    "sha256": "d98c63cd0ca906f34c7d886e59e4d90025ce50149867c51cffbd79b112aa85eb",
+    "args": [
+      "-b",
+      "BENCH.cir"
+    ],
+    "unset": [
+      "B1_SHADOW_ONLY"
+    ],
+    "env": {
+      "TG3_RUN189_TRACE": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "residual_writeback": true
+  },
+  "OSDI": "7c07ae3728941189b77bf0ecfca5ebe56473d01eedc6ea59c46cc32bfdb9a43f",
+  "library": "f6acb2379baacfdb5f53cfc30015f3b7c5690bb1118a5e32a678b76c0b739634",
+  "descriptor": "ekv26_va 80 13\nId A Drain current\nIspec A Specific current\nIC - Inversion coefficient\nn0 - Slope factor\ngm A/V Gate transconductance\ngms A/V Source transconductance\ngds A/V Output conductance\ngmbs A/V Substrate conductance\nRn Ohm Input-referred thermal noise resistance\nVnth V/sqrt(Hz) Input-referred thermal noise voltage\ngamman - Thermal noise excess factor\nVnfl V/sqrt(Hz) Input-referred flicker noise voltage at 1 Hz\nVdsat V Saturation voltage\n",
+  "run221_header_only": [
+    "\t99\ti(@n.xfr_recent_early.nreverse_full_pn_st_mh[id])\tcurrent",
+    "\t100\ti(@n.xfr_recent_early.nreverse_full_pn_rm_mo[id])\tcurrent",
+    "\t103\ti(@n.xfr_recent_late.nreverse_full_pn_st_mh[id])\tcurrent",
+    "\t104\ti(@n.xfr_recent_late.nreverse_full_pn_rm_mo[id])\tcurrent",
+    "\t107\ti(@n.xfr_earlier_early.nreverse_full_pn_st_mh[id])\tcurrent",
+    "\t108\ti(@n.xfr_earlier_early.nreverse_full_pn_rm_mo[id])\tcurrent",
+    "\t111\ti(@n.xfr_earlier_late.nreverse_full_pn_st_mh[id])\tcurrent",
+    "\t112\ti(@n.xfr_earlier_late.nreverse_full_pn_rm_mo[id])\tcurrent",
+    "\t115\ti(@n.xfr_cut_history.nreverse_full_pn_st_mh[id])\tcurrent",
+    "\t116\ti(@n.xfr_cut_history.nreverse_full_pn_rm_mo[id])\tcurrent",
+    "\t119\ti(@n.xfr_cut_arrival.nreverse_full_pn_st_mh[id])\tcurrent",
+    "\t120\ti(@n.xfr_cut_arrival.nreverse_full_pn_rm_mo[id])\tcurrent",
+    "\t123\ti(@n.xfr_original_envelope.nreverse_full_pn_st_mh[id])\tcurrent",
+    "\t124\ti(@n.xfr_original_envelope.nreverse_full_pn_rm_mo[id])\tcurrent"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "case": "Rm",
+  "ordinal": 302,
+  "freeze": "455ad62510ef1e718840924a1b91207cada2687589e576727cff20f85276d8ad",
+  "resources": {
+    "free": 1461362688,
+    "tmp": 4860551168,
+    "ram": 7744069632,
+    "cgroup_max": 8589934592,
+    "current": 857374720,
+    "peak": 3373068288
+  },
+  "end": 2.4,
+  "columns": 468,
+  "threads": 1
+}

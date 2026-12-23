@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "prior": 300,
+  "native_starts": 0,
+  "models_and_prior_freeze": true,
+  "header": "synthetic only",
+  "columns": 468,
+  "projected": 110,
+  "op_checks": 65,
+  "bytes_before": 7696384,
+  "bytes_after": 32768,
+  "roundtrip": {
+    "status": "NATIVE_RAW_BYTES_LOSSLESSLY_ARCHIVED",
+    "original_raw_bytes": 7689774,
+    "reconstructed_raw_sha256": "5805100383ddde92107827fa858ed083aea6cd60c6df5e901996675fe75ecbab",
+    "row_order_payload_sha256": "72086712582db36f50886b34bcaf3347f01b74677f0bbb19b8df83db66d08aed",
+    "variables": 468,
+    "complete_records": 2048,
+    "declared_points": 2048,
+    "trailing_bytes": 0,
+    "header_count_consistent": true,
+    "last_time_s": 0.0020469999999999998,
+    "archive_pack_bytes": 7092043,
+    "runtime_file_is_not_canonical_RAW": true,
+    "source_blocks_checked_before_page_release": true,
+    "final_archive_roundtrip_verified": true,
+    "interpolation": false,
+    "time_shift": false,
+    "arithmetic_on_scientific_values": false
+  },
+  "at": 1798025826.2932332,
+  "resources": {
+    "free": 1482301440,
+    "tmp": 4860588032,
+    "ram": 7637692416,
+    "cgroup_max": 8589934592,
+    "current": 1016156160,
+    "peak": 3373068288
+  }
+}

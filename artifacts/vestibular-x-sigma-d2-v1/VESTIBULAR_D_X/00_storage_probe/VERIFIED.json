@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "native_starts": 0,
+  "before": 7684096,
+  "after": 20480,
+  "roundtrip": "01885ef2be97438616b73fe08c20d9d9cbbc89f276111a880867cd33092fc3ed",
+  "index": {
+    "timestamp": 1798043357.584292,
+    "key": "gpt/thermal-g3/v6/2026-12-14/vestibular-d/x-sigma-v1/00_storage_probe/INDEX.json",
+    "bytes": 191,
+    "sha256": "5ac72f7f59ec6e83e7f6bc6bcd6eeb1d1580bf947159358c36fbb40d47a46d0f"
+  },
+  "source": "dd19f74616900f816903ce18c7416ae47629ede2eee71005078939d3a219f5d9"
+}

@@ -1,0 +1,17 @@
+{
+  "fatal": [],
+  "review": [
+    "Warning: Dynamic gmin stepping failed",
+    "Warning: True gmin stepping failed",
+    "Warning: singular matrix:  check node xg_r_fork_x_gyro.reverse_front_p_e3_vms",
+    "Warning: singular matrix:  check node xs_open.reverse_full_sgw12f_op_pb",
+    "Warning: Dynamic gmin stepping failed",
+    "Warning: True gmin stepping failed",
+    "Warning: singular matrix:  check node xg_r_fork_x_gyro.reverse_front_p_e3_vms"
+  ],
+  "startup": [
+    "Warning: can't find the initialization file spinit.",
+    "Note: Source stepping completed",
+    "Note: Source stepping completed"
+  ]
+}

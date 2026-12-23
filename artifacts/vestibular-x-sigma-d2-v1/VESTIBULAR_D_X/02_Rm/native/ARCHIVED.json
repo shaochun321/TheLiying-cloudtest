@@ -1,0 +1,19 @@
+{
+  "status": "NATIVE_RAW_BYTES_LOSSLESSLY_ARCHIVED",
+  "original_raw_bytes": 1577059116,
+  "reconstructed_raw_sha256": "bb5a9f3f040ce6575d25e14e2b52b9c6989f3dfcd1b74ca327b6c720644bd077",
+  "row_order_payload_sha256": "ba6294840a30b5d0181099d408f303e231747a7391b607552bcbc18047d0cac8",
+  "variables": 468,
+  "complete_records": 421217,
+  "declared_points": 421217,
+  "trailing_bytes": 0,
+  "header_count_consistent": true,
+  "last_time_s": 2.4,
+  "archive_pack_bytes": 606543901,
+  "runtime_file_is_not_canonical_RAW": true,
+  "source_blocks_checked_before_page_release": true,
+  "final_archive_roundtrip_verified": true,
+  "interpolation": false,
+  "time_shift": false,
+  "arithmetic_on_scientific_values": false
+}

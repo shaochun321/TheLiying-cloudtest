@@ -1,0 +1,4 @@
+{"timestamp": 1798043422.3528156, "pending": true, "key": "gpt/thermal-g3/v6/2026-12-14/vestibular-d/x-sigma-v1/03_S/transport.bin", "bytes": 8000000, "sha256": "0808c72444fe2d9ebe7eb3f62e9915cdf7b57abb333299bffd069da2c1b76623"}
+{"timestamp": 1798043433.6037188, "key": "gpt/thermal-g3/v6/2026-12-14/vestibular-d/x-sigma-v1/03_S/transport.bin", "method": "PUT", "attempt": 1, "http": 200, "error": null, "elapsed": 11.248410290994798, "free": 1469288448, "ram": 7771271168}
+{"timestamp": 1798043435.0393543, "key": "gpt/thermal-g3/v6/2026-12-14/vestibular-d/x-sigma-v1/03_S/transport.bin", "method": "GET", "attempt": 1, "http": 200, "error": null, "elapsed": 1.432128594009555, "free": 1469288448, "ram": 7771144192}
+{"timestamp": 1798043435.0684478, "key": "gpt/thermal-g3/v6/2026-12-14/vestibular-d/x-sigma-v1/03_S/transport.bin", "verified": true, "bytes": 8000000, "sha256": "0808c72444fe2d9ebe7eb3f62e9915cdf7b57abb333299bffd069da2c1b76623"}

@@ -1,0 +1,34 @@
+{
+  "signed_sha": "00a6cc4f9616c78792d93d342cb0f1a8708b27c51fda62c2d18eed88b64bee05",
+  "expires": 1798302182,
+  "unique_signatures": 9336,
+  "objects": 4668,
+  "verified": true,
+  "tests": {
+    "01_Rp": {
+      "key": "gpt/thermal-g3/v6/2026-12-14/vestibular-d/x-sigma-v1/01_Rp/transport.bin",
+      "bytes": 8000000,
+      "sha256": "6ccf568b5e3e85ec78d2bf002d1ea99b49f47725d93b2b3a497574d8a04f1787"
+    },
+    "02_Rm": {
+      "key": "gpt/thermal-g3/v6/2026-12-14/vestibular-d/x-sigma-v1/02_Rm/transport.bin",
+      "bytes": 8000000,
+      "sha256": "f18bf26230da90428ba627fbc5ded9bedd6ac29e6f2b6754a0a94e20c3bd8a03"
+    },
+    "03_S": {
+      "key": "gpt/thermal-g3/v6/2026-12-14/vestibular-d/x-sigma-v1/03_S/transport.bin",
+      "bytes": 8000000,
+      "sha256": "0808c72444fe2d9ebe7eb3f62e9915cdf7b57abb333299bffd069da2c1b76623"
+    }
+  },
+  "resources": {
+    "free": 1477296128,
+    "tmp": 4860588032,
+    "ram": 7779143680,
+    "cgroup_max": 8589934592,
+    "current": 1005748224,
+    "peak": 3373068288
+  },
+  "probe": "377cbf2a1f38ed5f3f26c5e2f4e7318517028fd7634bf632f6e533bd7271d90f",
+  "at": 1798043435.6907754
+}

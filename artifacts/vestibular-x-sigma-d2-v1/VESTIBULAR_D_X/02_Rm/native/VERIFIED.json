@@ -1,0 +1,31 @@
+{
+  "index": {
+    "timestamp": 1798052263.998828,
+    "key": "gpt/thermal-g3/v6/2026-12-14/vestibular-d/x-sigma-v1/02_Rm/INDEX.json",
+    "bytes": 183,
+    "sha256": "5b8545aed4a2b362134734e57ea723f5cd2fc447b09a63a577f5aab0041d2ed9"
+  },
+  "raw": {
+    "status": "NATIVE_RAW_BYTES_LOSSLESSLY_ARCHIVED",
+    "original_raw_bytes": 1577059116,
+    "reconstructed_raw_sha256": "bb5a9f3f040ce6575d25e14e2b52b9c6989f3dfcd1b74ca327b6c720644bd077",
+    "row_order_payload_sha256": "ba6294840a30b5d0181099d408f303e231747a7391b607552bcbc18047d0cac8",
+    "variables": 468,
+    "complete_records": 421217,
+    "declared_points": 421217,
+    "trailing_bytes": 0,
+    "header_count_consistent": true,
+    "last_time_s": 2.4,
+    "archive_pack_bytes": 606543901,
+    "runtime_file_is_not_canonical_RAW": true,
+    "source_blocks_checked_before_page_release": true,
+    "final_archive_roundtrip_verified": true,
+    "interpolation": false,
+    "time_shift": false,
+    "arithmetic_on_scientific_values": false
+  },
+  "freeze": "455ad62510ef1e718840924a1b91207cada2687589e576727cff20f85276d8ad",
+  "blocks": 206,
+  "windows_sha": "056db15533fe4a4705216c3e7245514a3adeb230ebb4a5baa1b0bdbde495ef62",
+  "scientific": "X_SIGMA_D2"
+}
