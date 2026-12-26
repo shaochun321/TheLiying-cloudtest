@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "scope": "SYNTHETIC_OFFLINE_ONLY",
+  "native_starts": 0,
+  "cos_requests": 0,
+  "slots": "in-memory prefix checks only",
+  "fixtures": [
+    {
+      "metadata_verified": true,
+      "order_times_verified": 3041,
+      "local_zstd_verified": true,
+      "fixture": "f",
+      "rows": 3042,
+      "block_rows": [
+        960,
+        960,
+        960,
+        162
+      ],
+      "reconstructed_sha256": "7ac4d9175ff3d71e87cacee16ec70556100f7e25bcb04430412f9fa00bc07c6a",
+      "two_pass_reads": 8,
+      "queue_bytes": 401408,
+      "persistent_fixture_bytes": 806912,
+      "scores_bytes": 356352,
+      "rest_tmp_bytes": 17664,
+      "max_supply_integration_error_C": 1.3234889800848443e-23,
+      "disk_free_after_fixture": 855900160
+    },
+    {
+      "metadata_verified": true,
+      "order_times_verified": 3041,
+      "local_zstd_verified": true,
+      "fixture": "f_ctrl",
+      "rows": 3042,
+      "block_rows": [
+        960,
+        960,
+        960,
+        162
+      ],
+      "reconstructed_sha256": "a640b6272f48ce8a39055092ae757146dbc873d8dfa1c00ba40ad66855af7446",
+      "two_pass_reads": 8,
+      "queue_bytes": 401408,
+      "persistent_fixture_bytes": 696320,
+      "scores_bytes": 245760,
+      "rest_tmp_bytes": 17664,
+      "max_supply_integration_error_C": 1.3234889800848443e-23,
+      "disk_free_after_fixture": 856010752
+    }
+  ],
+  "worst_object_bytes": 7903782,
+  "column_count": 1013,
+  "OP_candidates": 152,
+  "channels": 130,
+  "rest_median": "exact",
+  "peak_process_KiB": 96964
+}
