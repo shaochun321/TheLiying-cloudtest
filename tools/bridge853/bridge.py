@@ -223,7 +223,7 @@ class Outbox:
     def drained(self):
         return (self.closed and self.thread is not None and not self.thread.is_alive() and
                 self.failure is None and len(self.records)>0 and len(self.records)==len(self.receipts)
-                and not self.used() and not list(self.path.glob('*.bin')))
+                and not self.used() and not list(self.path.glob('block-*.bin')))
 
 class Capture853:
     """Attach only to a newly staged runtime. No solver launch API."""
