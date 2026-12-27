@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "scope": "SYNTHETIC_OFFLINE_ONLY",
+  "native_starts": 0,
+  "cos_requests": 0,
+  "slots": "in-memory prefix checks only",
+  "fixtures": [
+    {
+      "direction": "r",
+      "late_read": "OBSERVED",
+      "main_anchor_s": [
+        3.4389499999999997,
+        3.47005
+      ],
+      "matched_control_s": null,
+      "mirror_B_check": "NOT_APPLICABLE",
+      "metadata_verified": true,
+      "handoff_direction": "r",
+      "cross_block_id_charge_checked": true,
+      "order_times_verified": 3041,
+      "local_zstd_verified": true,
+      "fixture": "r",
+      "rows": 3042,
+      "block_rows": [
+        960,
+        960,
+        960,
+        162
+      ],
+      "reconstructed_sha256": "0f34917cb76339f61b2da0f10106acc808303d8861f5cc093f309e611680e7cf",
+      "two_pass_reads": 8,
+      "queue_bytes": 401408,
+      "persistent_fixture_bytes": 811008,
+      "scores_bytes": 356352,
+      "rest_tmp_bytes": 17664,
+      "max_supply_integration_error_C": 1.3234889800848443e-23,
+      "disk_free_after_fixture": 816947200
+    },
+    {
+      "direction": "r",
+      "late_read": "UNMEASURED",
+      "main_anchor_s": null,
+      "matched_control_s": [
+        3.4389499999999997,
+        3.47005
+      ],
+      "mirror_B_check": "PASS",
+      "metadata_verified": true,
+      "handoff_direction": "r",
+      "cross_block_id_charge_checked": false,
+      "order_times_verified": 3041,
+      "local_zstd_verified": true,
+      "fixture": "r_ctrl",
+      "rows": 3042,
+      "block_rows": [
+        960,
+        960,
+        960,
+        162
+      ],
+      "reconstructed_sha256": "127822147d374914575abb86ae1ab81a85adfe8a6e84e9cfc580eec2d6007552",
+      "two_pass_reads": 8,
+      "queue_bytes": 401408,
+      "persistent_fixture_bytes": 700416,
+      "scores_bytes": 245760,
+      "rest_tmp_bytes": 17664,
+      "max_supply_integration_error_C": 1.3234889800848443e-23,
+      "disk_free_after_fixture": 817057792
+    }
+  ],
+  "worst_object_bytes": 7903782,
+  "column_count": 1013,
+  "OP_candidates": 152,
+  "channels": 130,
+  "rest_median": "exact",
+  "peak_process_KiB": 97072
+}
