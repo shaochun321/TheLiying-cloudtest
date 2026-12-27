@@ -66,3 +66,7 @@ python -B tools/legacy_baseline.py artifacts/old-01
 ### 三感受器组装配
 
 在仓库根执行 `python -m reconstruction build-triads --mechanics ../output/fork_triad_20261214 --out /tmp/triads-new`。输入为 MOUNTS.json 与 36 个机械 NPZ，输出须为新目录。命令校验右 Y 石耳冻结文件并生成左右 X 音叉台架，不调用 SPICE。冻结依据见 reconstruction/protocols/triad_freeze.json。原生结果复核入口为 reconstruction.triad_review.review(root, baseline, out)，参数分别为三石耳原生目录、N=1 评分目录及新 JSON 路径。原实验归档不覆写。
+
+## 阶段 D 后续研究
+
+- [RECOVERY-01 · 物理组织的恢复状态、活动容量与再次发生条件](docs/RECOVERY_STATE.md) · [实际 RAW 列映射](docs/RECOVERY_COLUMNS.csv)。议题已登记，限既有数据只读分析。下一次评审从四项可分辨边界和证据缺口开始。
