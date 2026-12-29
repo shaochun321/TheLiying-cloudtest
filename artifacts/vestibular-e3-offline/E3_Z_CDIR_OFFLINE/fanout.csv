@@ -1,0 +1,91 @@
+﻿net,classification,owner,device,terminals,parameters
+xy_xplus_aqb,other,G0,n.xg_xy_xplus.nreverse_front_p_op_abp,xy_xplus_aqb xg_xy_xplus.reverse_front_p_op_aq xy_xplus_rail xy_xplus_vsrc,pch w=2.4e-06 l=5e-07
+xy_xplus_aqb,other,G0,n.xg_xy_xplus.nreverse_front_p_op_abn,xy_xplus_aqb xg_xy_xplus.reverse_front_p_op_aq 0 0,nch w=1.2e-06 l=5e-07
+xy_xplus_aqb,other,G0,c.xg_xy_xplus.cpar_reverse_front_p_op_aqb,xy_xplus_aqb 0,5e-14
+xy_xplus_aqb,other,G0,rr_mon_aqb,xy_xplus_aqb xy_xplus_rail,2e6
+xy_xplus_aqb,other,G0,cr_mon_aqb,xy_xplus_aqb 0,5e-14
+xy_xplus_aqb,Sigma_live,Sigma,n.xs_full.nreverse_full_spwi1_eni_p,xs_full.reverse_full_spwi1_ena xy_xplus_aqb rail_full src_full,pch w=2.4e-06 l=5e-07
+xy_xplus_aqb,Sigma_live,Sigma,n.xs_full.nreverse_full_spwi1_eni_n,xs_full.reverse_full_spwi1_ena xy_xplus_aqb 0 0,nch w=1.2e-06 l=5e-07
+xy_xplus_aqb,Sigma_live,Sigma,n.xs_full.nreverse_full_spwi1_bias,xs_full.reverse_full_spwi1_local_p xy_xplus_aqb xs_full.reverse_full_spwi1_cg src_full,pch w=1.2e-06 l=1e-06
+xy_xplus_aqb,Sigma_live,Sigma,n.xs_open.nreverse_full_spwi1_eni_p,xs_open.reverse_full_spwi1_ena xy_xplus_aqb rail_open src_open,pch w=2.4e-06 l=5e-07
+xy_xplus_aqb,Sigma_live,Sigma,n.xs_open.nreverse_full_spwi1_eni_n,xs_open.reverse_full_spwi1_ena xy_xplus_aqb 0 0,nch w=1.2e-06 l=5e-07
+xy_xplus_aqb,Sigma_live,Sigma,n.xs_open.nreverse_full_spwi1_bias,xs_open.reverse_full_spwi1_local_p xy_xplus_aqb xs_open.reverse_full_spwi1_cg src_open,pch w=1.2e-06 l=1e-06
+xy_xplus_aqb,Sigma_live,Sigma,n.xs_restored.nreverse_full_spwi1_eni_p,xs_restored.reverse_full_spwi1_ena xy_xplus_aqb rail_restored src_restored,pch w=2.4e-06 l=5e-07
+xy_xplus_aqb,Sigma_live,Sigma,n.xs_restored.nreverse_full_spwi1_eni_n,xs_restored.reverse_full_spwi1_ena xy_xplus_aqb 0 0,nch w=1.2e-06 l=5e-07
+xy_xplus_aqb,Sigma_live,Sigma,n.xs_restored.nreverse_full_spwi1_bias,xs_restored.reverse_full_spwi1_local_p xy_xplus_aqb xs_restored.reverse_full_spwi1_cg src_restored,pch w=1.2e-06 l=1e-06
+xy_xplus_aqb,Theta_live,Theta,n.xtheta_f_ab.nreverse_full_hp_sw,xtheta_f_ab.reverse_full_hp_sd xy_xplus_aqb rail_f_ab src_f_ab,pch w=4e-06 l=5e-07
+xy_xplus_aqb,Theta_live,Theta,n.xtheta_f_aonly.nreverse_full_hp_sw,xtheta_f_aonly.reverse_full_hp_sd xy_xplus_aqb rail_f_aonly src_f_aonly,pch w=4e-06 l=5e-07
+xy_xplus_aqb,Theta_dummy,Theta,ndummy_a_f_bonly,rail_f_bonly xy_xplus_aqb rail_f_bonly src_f_bonly,pch w=4e-06 l=5e-07
+xy_xplus_aqb,Theta_dummy,Theta,ndummy_a_f_neither,rail_f_neither xy_xplus_aqb rail_f_neither src_f_neither,pch w=4e-06 l=5e-07
+xy_xplus_aqb,Theta_live,Theta,n.xtheta_f_cut.nreverse_full_hp_sw,xtheta_f_cut.reverse_full_hp_sd xy_xplus_aqb rail_f_cut src_f_cut,pch w=4e-06 l=5e-07
+xy_xplus_aqb,Theta_live,Theta,n.xtheta_f_restored.nreverse_full_hp_sw,xtheta_f_restored.reverse_full_hp_sd xy_xplus_aqb rail_f_restored src_f_restored,pch w=4e-06 l=5e-07
+xy_xplus_p,other,G0,n.xg_xy_xplus.nreverse_front_p_op_op,xy_xplus_p xg_xy_xplus.reverse_front_p_op_pb xy_xplus_rail xy_xplus_vsrc,pch w=2.4e-06 l=5e-07
+xy_xplus_p,other,G0,n.xg_xy_xplus.nreverse_front_p_op_on,xy_xplus_p xg_xy_xplus.reverse_front_p_op_pb 0 0,nch w=1.2e-06 l=5e-07
+xy_xplus_p,other,G0,c.xg_xy_xplus.cpar_reverse_front_p_op_p,xy_xplus_p 0,5e-14
+xy_xplus_p,other,G0,rr_mon_p,xy_xplus_p 0,2e6
+xy_xplus_p,other,G0,cr_mon_p,xy_xplus_p 0,5e-14
+xy_xplus_p,Theta_live,Theta,n.xtheta_r_ab.nreverse_full_pn_st_mp,xtheta_r_ab.reverse_full_pn_st_x xy_xplus_p 0 0,nch w=4e-06 l=1e-06
+xy_xplus_p,Theta_dummy,Theta,ndummy_b_r_aonly,0 xy_xplus_p 0 0,nch w=4e-06 l=1e-06
+xy_xplus_p,Theta_live,Theta,n.xtheta_r_bonly.nreverse_full_pn_st_mp,xtheta_r_bonly.reverse_full_pn_st_x xy_xplus_p 0 0,nch w=4e-06 l=1e-06
+xy_xplus_p,Theta_dummy,Theta,ndummy_b_r_neither,0 xy_xplus_p 0 0,nch w=4e-06 l=1e-06
+xy_xplus_p,Theta_live,Theta,n.xtheta_r_cut.nreverse_full_pn_st_mp,xtheta_r_cut.reverse_full_pn_st_x xy_xplus_p 0 0,nch w=4e-06 l=1e-06
+xy_xplus_p,Theta_live,Theta,n.xtheta_r_restored.nreverse_full_pn_st_mp,xtheta_r_restored.reverse_full_pn_st_x xy_xplus_p 0 0,nch w=4e-06 l=1e-06
+xy_xminus_aqb,other,G0,n.xg_xy_xminus.nreverse_front_p_op_abp,xy_xminus_aqb xg_xy_xminus.reverse_front_p_op_aq xy_xminus_rail xy_xminus_vsrc,pch w=2.4e-06 l=5e-07
+xy_xminus_aqb,other,G0,n.xg_xy_xminus.nreverse_front_p_op_abn,xy_xminus_aqb xg_xy_xminus.reverse_front_p_op_aq 0 0,nch w=1.2e-06 l=5e-07
+xy_xminus_aqb,other,G0,c.xg_xy_xminus.cpar_reverse_front_p_op_aqb,xy_xminus_aqb 0,5e-14
+xy_xminus_aqb,other,G0,rl_mon_aqb,xy_xminus_aqb xy_xminus_rail,2e6
+xy_xminus_aqb,other,G0,cl_mon_aqb,xy_xminus_aqb 0,5e-14
+xy_xminus_aqb,Sigma_live,Sigma,n.xs_full.nreverse_full_spwi2_eni_p,xs_full.reverse_full_spwi2_ena xy_xminus_aqb rail_full src_full,pch w=2.4e-06 l=5e-07
+xy_xminus_aqb,Sigma_live,Sigma,n.xs_full.nreverse_full_spwi2_eni_n,xs_full.reverse_full_spwi2_ena xy_xminus_aqb 0 0,nch w=1.2e-06 l=5e-07
+xy_xminus_aqb,Sigma_live,Sigma,n.xs_full.nreverse_full_spwi2_bias,xs_full.reverse_full_spwi2_local_p xy_xminus_aqb xs_full.reverse_full_spwi2_cg src_full,pch w=1.2e-06 l=1e-06
+xy_xminus_aqb,Sigma_live,Sigma,n.xs_open.nreverse_full_spwi2_eni_p,xs_open.reverse_full_spwi2_ena xy_xminus_aqb rail_open src_open,pch w=2.4e-06 l=5e-07
+xy_xminus_aqb,Sigma_live,Sigma,n.xs_open.nreverse_full_spwi2_eni_n,xs_open.reverse_full_spwi2_ena xy_xminus_aqb 0 0,nch w=1.2e-06 l=5e-07
+xy_xminus_aqb,Sigma_live,Sigma,n.xs_open.nreverse_full_spwi2_bias,xs_open.reverse_full_spwi2_local_p xy_xminus_aqb xs_open.reverse_full_spwi2_cg src_open,pch w=1.2e-06 l=1e-06
+xy_xminus_aqb,Sigma_live,Sigma,n.xs_restored.nreverse_full_spwi2_eni_p,xs_restored.reverse_full_spwi2_ena xy_xminus_aqb rail_restored src_restored,pch w=2.4e-06 l=5e-07
+xy_xminus_aqb,Sigma_live,Sigma,n.xs_restored.nreverse_full_spwi2_eni_n,xs_restored.reverse_full_spwi2_ena xy_xminus_aqb 0 0,nch w=1.2e-06 l=5e-07
+xy_xminus_aqb,Sigma_live,Sigma,n.xs_restored.nreverse_full_spwi2_bias,xs_restored.reverse_full_spwi2_local_p xy_xminus_aqb xs_restored.reverse_full_spwi2_cg src_restored,pch w=1.2e-06 l=1e-06
+xy_xminus_aqb,Theta_live,Theta,n.xtheta_r_ab.nreverse_full_hp_sw,xtheta_r_ab.reverse_full_hp_sd xy_xminus_aqb rail_r_ab src_r_ab,pch w=4e-06 l=5e-07
+xy_xminus_aqb,Theta_live,Theta,n.xtheta_r_aonly.nreverse_full_hp_sw,xtheta_r_aonly.reverse_full_hp_sd xy_xminus_aqb rail_r_aonly src_r_aonly,pch w=4e-06 l=5e-07
+xy_xminus_aqb,Theta_dummy,Theta,ndummy_a_r_bonly,rail_r_bonly xy_xminus_aqb rail_r_bonly src_r_bonly,pch w=4e-06 l=5e-07
+xy_xminus_aqb,Theta_dummy,Theta,ndummy_a_r_neither,rail_r_neither xy_xminus_aqb rail_r_neither src_r_neither,pch w=4e-06 l=5e-07
+xy_xminus_aqb,Theta_live,Theta,n.xtheta_r_cut.nreverse_full_hp_sw,xtheta_r_cut.reverse_full_hp_sd xy_xminus_aqb rail_r_cut src_r_cut,pch w=4e-06 l=5e-07
+xy_xminus_aqb,Theta_live,Theta,n.xtheta_r_restored.nreverse_full_hp_sw,xtheta_r_restored.reverse_full_hp_sd xy_xminus_aqb rail_r_restored src_r_restored,pch w=4e-06 l=5e-07
+xy_xminus_p,other,G0,n.xg_xy_xminus.nreverse_front_p_op_op,xy_xminus_p xg_xy_xminus.reverse_front_p_op_pb xy_xminus_rail xy_xminus_vsrc,pch w=2.4e-06 l=5e-07
+xy_xminus_p,other,G0,n.xg_xy_xminus.nreverse_front_p_op_on,xy_xminus_p xg_xy_xminus.reverse_front_p_op_pb 0 0,nch w=1.2e-06 l=5e-07
+xy_xminus_p,other,G0,c.xg_xy_xminus.cpar_reverse_front_p_op_p,xy_xminus_p 0,5e-14
+xy_xminus_p,other,G0,rl_mon_p,xy_xminus_p 0,2e6
+xy_xminus_p,other,G0,cl_mon_p,xy_xminus_p 0,5e-14
+xy_xminus_p,Theta_live,Theta,n.xtheta_f_ab.nreverse_full_pn_st_mp,xtheta_f_ab.reverse_full_pn_st_x xy_xminus_p 0 0,nch w=4e-06 l=1e-06
+xy_xminus_p,Theta_dummy,Theta,ndummy_b_f_aonly,0 xy_xminus_p 0 0,nch w=4e-06 l=1e-06
+xy_xminus_p,Theta_live,Theta,n.xtheta_f_bonly.nreverse_full_pn_st_mp,xtheta_f_bonly.reverse_full_pn_st_x xy_xminus_p 0 0,nch w=4e-06 l=1e-06
+xy_xminus_p,Theta_dummy,Theta,ndummy_b_f_neither,0 xy_xminus_p 0 0,nch w=4e-06 l=1e-06
+xy_xminus_p,Theta_live,Theta,n.xtheta_f_cut.nreverse_full_pn_st_mp,xtheta_f_cut.reverse_full_pn_st_x xy_xminus_p 0 0,nch w=4e-06 l=1e-06
+xy_xminus_p,Theta_live,Theta,n.xtheta_f_restored.nreverse_full_pn_st_mp,xtheta_f_restored.reverse_full_pn_st_x xy_xminus_p 0 0,nch w=4e-06 l=1e-06
+sf_aqb,other,Sigma,n.xs_full.nreverse_full_sgw12f_op_abp,sf_aqb xs_full.reverse_full_sgw12f_op_aq rail_full src_full,pch w=2.4e-06 l=5e-07
+sf_aqb,other,Sigma,n.xs_full.nreverse_full_sgw12f_op_abn,sf_aqb xs_full.reverse_full_sgw12f_op_aq 0 0,nch w=1.2e-06 l=5e-07
+sf_aqb,other,Sigma,c.xs_full.cpar_reverse_full_sgw12f_op_aqb,sf_aqb 0,5e-14
+sf_aqb,CD_live,CD,n.xcd.nfr_full_cdw12f_hsf_sw,xcd.fr_full_cdw12f_hsf_sd sf_aqb rail_cd src_cd,pch w=4e-06 l=5e-07
+sf_aqb,CD_live,CD,n.xcd.nfr_full_cdw12r_hcf_sw,xcd.fr_full_cdw12r_hcf_sd sf_aqb rail_cd src_cd,pch w=4e-06 l=5e-07
+sr_aqb,other,Sigma,n.xs_full.nreverse_full_sgw12r_op_abp,sr_aqb xs_full.reverse_full_sgw12r_op_aq rail_full src_full,pch w=2.4e-06 l=5e-07
+sr_aqb,other,Sigma,n.xs_full.nreverse_full_sgw12r_op_abn,sr_aqb xs_full.reverse_full_sgw12r_op_aq 0 0,nch w=1.2e-06 l=5e-07
+sr_aqb,other,Sigma,c.xs_full.cpar_reverse_full_sgw12r_op_aqb,sr_aqb 0,5e-14
+sr_aqb,CD_live,CD,n.xcd.nfr_full_cdw12f_hcf_sw,xcd.fr_full_cdw12f_hcf_sd sr_aqb rail_cd src_cd,pch w=4e-06 l=5e-07
+sr_aqb,CD_live,CD,n.xcd.nfr_full_cdw12r_hsf_sw,xcd.fr_full_cdw12r_hsf_sd sr_aqb rail_cd src_cd,pch w=4e-06 l=5e-07
+tf_aq,other,Theta,n.xtheta_f_ab.nreverse_full_pn_op_sh2p,tf_aq xtheta_f_ab.reverse_full_pn_op_an rail_f_ab src_f_ab,pch w=2.4e-06 l=5e-07
+tf_aq,other,Theta,n.xtheta_f_ab.nreverse_full_pn_op_sh2n,tf_aq xtheta_f_ab.reverse_full_pn_op_an 0 0,nch w=1.2e-06 l=5e-07
+tf_aq,Theta_live,Theta,n.xtheta_f_ab.nreverse_full_pn_op_abp,xtheta_f_ab.reverse_full_pn_op_aqb tf_aq rail_f_ab src_f_ab,pch w=2.4e-06 l=5e-07
+tf_aq,Theta_live,Theta,n.xtheta_f_ab.nreverse_full_pn_op_abn,xtheta_f_ab.reverse_full_pn_op_aqb tf_aq 0 0,nch w=1.2e-06 l=5e-07
+tf_aq,other,Theta,r.xtheta_f_ab.rreverse_full_pn_op_dr,tf_aq xtheta_f_ab.reverse_full_pn_op_ad,1e+06
+tf_aq,Theta_live,Theta,n.xtheta_f_ab.nreverse_full_pn_op_gpa,xtheta_f_ab.reverse_full_pn_op_pb tf_aq rail_f_ab src_f_ab,pch w=2.4e-06 l=5e-07
+tf_aq,other,Theta,c.xtheta_f_ab.cpar_reverse_full_pn_op_aq,tf_aq 0,5e-14
+tf_aq,CD_live,CD,n.xcd.nfr_full_cdw12f_st_mp,xcd.fr_full_cdw12f_st_x tf_aq 0 0,nch w=4e-06 l=1e-06
+tf_aq,CD_live,CD,n.xcd.nfr_full_cdw12f_kp,xcd.fr_full_cdw12f_kx tf_aq rest_cd 0,nch w=4e-06 l=1e-06
+tr_aq,other,Theta,n.xtheta_r_ab.nreverse_full_pn_op_sh2p,tr_aq xtheta_r_ab.reverse_full_pn_op_an rail_r_ab src_r_ab,pch w=2.4e-06 l=5e-07
+tr_aq,other,Theta,n.xtheta_r_ab.nreverse_full_pn_op_sh2n,tr_aq xtheta_r_ab.reverse_full_pn_op_an 0 0,nch w=1.2e-06 l=5e-07
+tr_aq,Theta_live,Theta,n.xtheta_r_ab.nreverse_full_pn_op_abp,xtheta_r_ab.reverse_full_pn_op_aqb tr_aq rail_r_ab src_r_ab,pch w=2.4e-06 l=5e-07
+tr_aq,Theta_live,Theta,n.xtheta_r_ab.nreverse_full_pn_op_abn,xtheta_r_ab.reverse_full_pn_op_aqb tr_aq 0 0,nch w=1.2e-06 l=5e-07
+tr_aq,other,Theta,r.xtheta_r_ab.rreverse_full_pn_op_dr,tr_aq xtheta_r_ab.reverse_full_pn_op_ad,1e+06
+tr_aq,Theta_live,Theta,n.xtheta_r_ab.nreverse_full_pn_op_gpa,xtheta_r_ab.reverse_full_pn_op_pb tr_aq rail_r_ab src_r_ab,pch w=2.4e-06 l=5e-07
+tr_aq,other,Theta,c.xtheta_r_ab.cpar_reverse_full_pn_op_aq,tr_aq 0,5e-14
+tr_aq,CD_live,CD,n.xcd.nfr_full_cdw12r_st_mp,xcd.fr_full_cdw12r_st_x tr_aq 0 0,nch w=4e-06 l=1e-06
+tr_aq,CD_live,CD,n.xcd.nfr_full_cdw12r_kp,xcd.fr_full_cdw12r_kx tr_aq rest_cd 0,nch w=4e-06 l=1e-06

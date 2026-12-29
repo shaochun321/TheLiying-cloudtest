@@ -1,0 +1,9 @@
+﻿net,gates,breakdown
+xy_xplus_aqb,15,"{""Sigma_live"": 9, ""Theta_dummy"": 2, ""Theta_live"": 4}"
+xy_xplus_p,6,"{""Theta_dummy"": 2, ""Theta_live"": 4}"
+xy_xminus_aqb,15,"{""Sigma_live"": 9, ""Theta_dummy"": 2, ""Theta_live"": 4}"
+xy_xminus_p,6,"{""Theta_dummy"": 2, ""Theta_live"": 4}"
+sf_aqb,2,"{""CD_live"": 2}"
+sr_aqb,2,"{""CD_live"": 2}"
+tf_aq,5,"{""CD_live"": 2, ""Theta_live"": 3}"
+tr_aq,5,"{""CD_live"": 2, ""Theta_live"": 3}"

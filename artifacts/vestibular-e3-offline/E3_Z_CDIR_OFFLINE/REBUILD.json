@@ -1,0 +1,26 @@
+{
+  "files": {
+    "provenance.csv": "c5925bbd96ef683f3d5c819c3b4c5507e6ca0e9d6a5535f21be8c61798237749",
+    "BUDGET.json": "073d50e05053c6aa4a6f885b93a9b9701b9b62d01ded8d7180f414d26c19c14d",
+    "E3_KEYS_3126.txt": "7ff9bb1dd1e2ed91c8c3cef8027831377343a0634a9f4effbf00c92fdd3864bd",
+    "E3_KEYS_2102.txt": "8a1811828b4e413ed4284450d1c3ac409dcd7267a139320435d47ec36b0fe5b4",
+    "PARENT_OP.csv": "124ef0c68b38335b27e65048f7c11e8445382ff13a3183a82b005e3917eb807c",
+    "OP_GATES.csv": "314108bfd0ea002a5052d68df2e44b01adefed1736900336e3555b4feb5b232f",
+    "assemble.py": "f64c3293c60ae8dfcf325e610f334d0d52eafd94588b6a2331176c3e4adb03b5",
+    "op_check.py": "156a01708132491367cb3966d97cc3e0a7ac0012030e5142d5529acb2ce462fc",
+    "supply.csv": "474dfedd228251cd44e38db3bcdff4d718346fcfbf9c3823b66a03dbeed9c577",
+    "E3_Z_CDIR_f.cir": "2dcdd7878f0a3d593256c514dcd9e89f9ce9f1404800dbc826fbd17757fe7abc",
+    "observations.csv": "a164b5ce98d078d0b8bd90ef82ff5b24ad52967a2830998c472170662738a13d",
+    "mapping.csv": "657265a1be2e01b64909e8e16ce45f63fb4a15f9da86196e1103a8e27105b3d9",
+    "bindings.csv": "d201e9994a26ad03a16e3794e0ac70b630b8c1d92627741617d294db656211ee",
+    "incidence.csv": "3dabc4c8950bf50954811b70b4179bfec2d3239f25e95cb0391996623b909db2",
+    "E3.inc": "ad0672c5bc19d4b363e584ce9766ca69c04f7601158dd750870b5c4d5dd52eca",
+    "inputs.csv": "5ab83621b276d6174699f4d0aee9726d6e45cf4e66a72bedd6fe0534408b74bb",
+    "f.pwl.inc": "89fad851af7e0ac4e255094ff55ee8f0173b512f2ba5f89f12121b477cdd3c53",
+    "ekv26_linux.osdi": "7c07ae3728941189b77bf0ecfca5ebe56473d01eedc6ea59c46cc32bfdb9a43f",
+    "c05_ekv26_typ.lib": "f6acb2379baacfdb5f53cfc30015f3b7c5690bb1118a5e32a678b76c0b739634"
+  },
+  "identical": 19,
+  "prior_columns_equal": true,
+  "full_net_sha": "c56b8763c3a09570a2ef6c6e8f0573824fabe31f97758d84c82f379aa2563543"
+}

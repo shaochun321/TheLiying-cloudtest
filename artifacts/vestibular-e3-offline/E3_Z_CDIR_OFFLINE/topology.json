@@ -1,0 +1,49 @@
+{
+  "common_prefix_sha": "a1a7bb3467f3505e98507967b28c82974cbf4606ffa7db4b7215be069543b53c",
+  "prefix_B": 136808,
+  "g0_sha": "64a0c19f148166ab3ae8654f5cde6c391c7fc967ded2f0d372381f5f54d0ca74",
+  "common_cards": {
+    "v": 4,
+    "r": 534,
+    "c": 1090,
+    "n": 1530,
+    "b": 50
+  },
+  "sig": {
+    "v": 10,
+    "r": 674,
+    "c": 1402,
+    "n": 1875,
+    "b": 50
+  },
+  "theta": {
+    "v": 28,
+    "r": 918,
+    "c": 1810,
+    "n": 2176,
+    "b": 50
+  },
+  "additional": {
+    "v": 2,
+    "r": 53,
+    "c": 42,
+    "n": 109
+  },
+  "total_excl_6_PWL": {
+    "v": 36,
+    "r": 1111,
+    "c": 2164,
+    "n": 2630,
+    "b": 50
+  },
+  "columns": 1472,
+  "units": {
+    "s": 1,
+    "V": 1203,
+    "A": 268
+  },
+  "id": 250,
+  "same": 307,
+  "full_net_sha": "c56b8763c3a09570a2ef6c6e8f0573824fabe31f97758d84c82f379aa2563543",
+  "cdir185_sha": "b285dbaabd65d9fe8aadfb396f8b0a8cb4e83ee9496e4fd5147c8142a22b2846"
+}
