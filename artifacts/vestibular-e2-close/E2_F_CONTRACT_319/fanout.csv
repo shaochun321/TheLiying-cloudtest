@@ -1,0 +1,32 @@
+﻿node,device,terminal_indices_1based,DGSB_or_nodes,parameters
+sf_aqb,n.xs_full.nreverse_full_sgw12f_op_abp,1,sf_aqb xs_full.reverse_full_sgw12f_op_aq rail_full src_full,pch w=2.4e-06 l=5e-07
+sf_aqb,n.xs_full.nreverse_full_sgw12f_op_abn,1,sf_aqb xs_full.reverse_full_sgw12f_op_aq 0 0,nch w=1.2e-06 l=5e-07
+sf_aqb,c.xs_full.cpar_reverse_full_sgw12f_op_aqb,1,sf_aqb 0,5e-14
+sf_aqb,n.xcd.nfr_full_cdw12f_hsf_sw,2,xcd.fr_full_cdw12f_hsf_sd sf_aqb rail_cd src_cd,pch w=4e-06 l=5e-07
+sf_aqb,n.xcd.nfr_full_cdw12r_hcf_sw,2,xcd.fr_full_cdw12r_hcf_sd sf_aqb rail_cd src_cd,pch w=4e-06 l=5e-07
+sr_aqb,n.xs_full.nreverse_full_sgw12r_op_abp,1,sr_aqb xs_full.reverse_full_sgw12r_op_aq rail_full src_full,pch w=2.4e-06 l=5e-07
+sr_aqb,n.xs_full.nreverse_full_sgw12r_op_abn,1,sr_aqb xs_full.reverse_full_sgw12r_op_aq 0 0,nch w=1.2e-06 l=5e-07
+sr_aqb,c.xs_full.cpar_reverse_full_sgw12r_op_aqb,1,sr_aqb 0,5e-14
+sr_aqb,n.xcd.nfr_full_cdw12f_hcf_sw,2,xcd.fr_full_cdw12f_hcf_sd sr_aqb rail_cd src_cd,pch w=4e-06 l=5e-07
+sr_aqb,n.xcd.nfr_full_cdw12r_hsf_sw,2,xcd.fr_full_cdw12r_hsf_sd sr_aqb rail_cd src_cd,pch w=4e-06 l=5e-07
+tf_aq,n.xtheta_f_ab.nreverse_full_pn_op_sh2p,1,tf_aq xtheta_f_ab.reverse_full_pn_op_an rail_f_ab src_f_ab,pch w=2.4e-06 l=5e-07
+tf_aq,n.xtheta_f_ab.nreverse_full_pn_op_sh2n,1,tf_aq xtheta_f_ab.reverse_full_pn_op_an 0 0,nch w=1.2e-06 l=5e-07
+tf_aq,n.xtheta_f_ab.nreverse_full_pn_op_abp,2,xtheta_f_ab.reverse_full_pn_op_aqb tf_aq rail_f_ab src_f_ab,pch w=2.4e-06 l=5e-07
+tf_aq,n.xtheta_f_ab.nreverse_full_pn_op_abn,2,xtheta_f_ab.reverse_full_pn_op_aqb tf_aq 0 0,nch w=1.2e-06 l=5e-07
+tf_aq,r.xtheta_f_ab.rreverse_full_pn_op_dr,1,tf_aq xtheta_f_ab.reverse_full_pn_op_ad,1e+06
+tf_aq,n.xtheta_f_ab.nreverse_full_pn_op_gpa,2,xtheta_f_ab.reverse_full_pn_op_pb tf_aq rail_f_ab src_f_ab,pch w=2.4e-06 l=5e-07
+tf_aq,c.xtheta_f_ab.cpar_reverse_full_pn_op_aq,1,tf_aq 0,5e-14
+tf_aq,n.xcd.nfr_full_cdw12f_st_mp,2,xcd.fr_full_cdw12f_st_x tf_aq 0 0,nch w=4e-06 l=1e-06
+tf_aq,n.xcd.nfr_full_cdw12f_kp,2,xcd.fr_full_cdw12f_kx tf_aq rest_cd 0,nch w=4e-06 l=1e-06
+tr_aq,n.xtheta_r_ab.nreverse_full_pn_op_sh2p,1,tr_aq xtheta_r_ab.reverse_full_pn_op_an rail_r_ab src_r_ab,pch w=2.4e-06 l=5e-07
+tr_aq,n.xtheta_r_ab.nreverse_full_pn_op_sh2n,1,tr_aq xtheta_r_ab.reverse_full_pn_op_an 0 0,nch w=1.2e-06 l=5e-07
+tr_aq,n.xtheta_r_ab.nreverse_full_pn_op_abp,2,xtheta_r_ab.reverse_full_pn_op_aqb tr_aq rail_r_ab src_r_ab,pch w=2.4e-06 l=5e-07
+tr_aq,n.xtheta_r_ab.nreverse_full_pn_op_abn,2,xtheta_r_ab.reverse_full_pn_op_aqb tr_aq 0 0,nch w=1.2e-06 l=5e-07
+tr_aq,r.xtheta_r_ab.rreverse_full_pn_op_dr,1,tr_aq xtheta_r_ab.reverse_full_pn_op_ad,1e+06
+tr_aq,n.xtheta_r_ab.nreverse_full_pn_op_gpa,2,xtheta_r_ab.reverse_full_pn_op_pb tr_aq rail_r_ab src_r_ab,pch w=2.4e-06 l=5e-07
+tr_aq,c.xtheta_r_ab.cpar_reverse_full_pn_op_aq,1,tr_aq 0,5e-14
+tr_aq,n.xcd.nfr_full_cdw12r_st_mp,2,xcd.fr_full_cdw12r_st_x tr_aq 0 0,nch w=4e-06 l=1e-06
+tr_aq,n.xcd.nfr_full_cdw12r_kp,2,xcd.fr_full_cdw12r_kx tr_aq rest_cd 0,nch w=4e-06 l=1e-06
+xcd.fr_full_cdw12f_hcg,n.xcd.nfr_full_cdw12f_cbuf2_p,1,xcd.fr_full_cdw12f_hcg xcd.fr_full_cdw12f_hcb rail_cd src_cd,pch w=2.4e-06 l=5e-07
+xcd.fr_full_cdw12f_hcg,n.xcd.nfr_full_cdw12f_cbuf2_n,1,xcd.fr_full_cdw12f_hcg xcd.fr_full_cdw12f_hcb 0 0,nch w=1.2e-06 l=5e-07
+xcd.fr_full_cdw12f_hcg,n.xcd.nfr_full_cdw12f_kh,2,xcd.fr_full_cdw12f_vm xcd.fr_full_cdw12f_hcg xcd.fr_full_cdw12f_kx 0,nch w=2e-06 l=4e-06

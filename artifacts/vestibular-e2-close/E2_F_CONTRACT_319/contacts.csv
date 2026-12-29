@@ -1,0 +1,5 @@
+﻿case,E2_inc_line,target,original_DGSB,candidate_DGSB,dummy,dummy_DGSB,params,Id_column
+f_cut_sigma,1873,n.xcd.nfr_full_cdw12f_hsf_sw,xcd.fr_full_cdw12f_hsf_sd sf_aqb rail_cd src_cd,xcd.fr_full_cdw12f_hsf_sd rail_cd rail_cd src_cd,n.xcd.nfr_full_cdw12f_dummy_hsf_sw,rail_cd sf_aqb rail_cd src_cd,pch w=4e-06 l=5e-07,i(@n.xcd.nfr_full_cdw12f_hsf_sw[id])
+f_cut_theta,1932,n.xcd.nfr_full_cdw12f_st_mp,xcd.fr_full_cdw12f_st_x tf_aq 0 0,xcd.fr_full_cdw12f_st_x 0 0 0,n.xcd.nfr_full_cdw12f_dummy_st_mp,0 tf_aq 0 0,nch w=4e-06 l=1e-06,i(@n.xcd.nfr_full_cdw12f_st_mp[id])
+f_cut_theta,1940,n.xcd.nfr_full_cdw12f_kp,xcd.fr_full_cdw12f_kx tf_aq rest_cd 0,xcd.fr_full_cdw12f_kx 0 rest_cd 0,n.xcd.nfr_full_cdw12f_dummy_kp,rest_cd tf_aq rest_cd 0,nch w=4e-06 l=1e-06,i(@n.xcd.nfr_full_cdw12f_kp[id])
+f_cut_shunt,1939,n.xcd.nfr_full_cdw12f_kh,xcd.fr_full_cdw12f_vm xcd.fr_full_cdw12f_hcg xcd.fr_full_cdw12f_kx 0,xcd.fr_full_cdw12f_vm 0 xcd.fr_full_cdw12f_kx 0,n.xcd.nfr_full_cdw12f_dummy_kh,rest_cd xcd.fr_full_cdw12f_hcg rest_cd 0,nch w=2e-06 l=4e-06,i(@n.xcd.nfr_full_cdw12f_kh[id])

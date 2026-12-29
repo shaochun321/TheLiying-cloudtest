@@ -1,0 +1,9 @@
+﻿net,device,D,G,S,B,model,W,L
+sf_aqb,n.xcd.nfr_full_cdw12r_hcf_sw,xcd.fr_full_cdw12r_hcf_sd,sf_aqb,rail_cd,src_cd,pch,w=4e-06,l=5e-07
+tf_aq,n.xcd.nfr_full_cdw12f_kp,xcd.fr_full_cdw12f_kx,tf_aq,rest_cd,0,nch,w=4e-06,l=1e-06
+tf_aq,n.xcd.nfr_full_cdw12f_st_mp,xcd.fr_full_cdw12f_st_x,tf_aq,0,0,nch,w=4e-06,l=1e-06
+sr_aqb,n.xcd.nfr_full_cdw12f_hcf_sw,xcd.fr_full_cdw12f_hcf_sd,sr_aqb,rail_cd,src_cd,pch,w=4e-06,l=5e-07
+sr_aqb,n.xcd.nfr_full_cdw12r_hsf_sw,xcd.fr_full_cdw12r_hsf_sd,sr_aqb,rail_cd,src_cd,pch,w=4e-06,l=5e-07
+tr_aq,n.xcd.nfr_full_cdw12r_kp,xcd.fr_full_cdw12r_kx,tr_aq,rest_cd,0,nch,w=4e-06,l=1e-06
+tr_aq,n.xcd.nfr_full_cdw12r_st_mp,xcd.fr_full_cdw12r_st_x,tr_aq,0,0,nch,w=4e-06,l=1e-06
+sf_aqb,n.xcd.nfr_full_cdw12f_dummy_hsf_sw,rail_cd,sf_aqb,rail_cd,src_cd,pch,w=4e-06,l=5e-07

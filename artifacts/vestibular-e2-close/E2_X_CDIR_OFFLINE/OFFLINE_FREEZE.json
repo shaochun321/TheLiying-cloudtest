@@ -1,0 +1,40 @@
+{
+  "added": 0,
+  "admission": false,
+  "base_commit": "c84b05a830ae70d4238c5a159921106f4da1b989",
+  "cases": [
+    "S",
+    "f",
+    "r"
+  ],
+  "identity": {
+    "BUDGET.json": "83f75ad9b2070adc71d8e1bba88ef252b623a35119facbea9af1403e9fba257f",
+    "E2.inc": "7f6a717b524263e1231ee56b49e6186bca126f9458ffba582ead836f8389aaf0",
+    "E2_ALL_KEYS.txt": "aae85c914953397334e6c5fecb19b20685499f6b04df0f62b14847698a26ae5b",
+    "E2_X_CDIR_S.cir": "7bde829234d4954f97899410a0103fbed88c8e703e17c37994ab3d406ce5250c",
+    "E2_X_CDIR_f.cir": "49f1dbbdcc239911c677922bf5e6c1a36dabbdf46b3be5db05ccf549d3357e60",
+    "E2_X_CDIR_r.cir": "ef377e71c6fea7554102dbefcc39793c7a62738332c092270e57e6138edefb0e",
+    "NUMERIC_REFERENCE.json": "43de4d65bdbbc164653195b43fe8d9019fc19365bde186bb5c98ce2233f043a7",
+    "OP_GATES.csv": "c29b2cf5b23041b0f561a0fa45acff2e757f9f8420e5b9323d761ebe03885c13",
+    "PARENT_OP.csv": "19ddf487383bb6f35c6389a4b2783316b4159c8791798cbe96fccb113b51853e",
+    "REPORT.md": "0a2cb08ec3ffbd80696d5c04b00d4a46f028b6c4547c90d99ecff536a4792736",
+    "S.pwl.inc": "37038b22b33a4fcee451ecad3f3a76a859769c2522fc5c6ab51783dd5f5fbc28",
+    "assemble.py": "79cd88fab1219782f6f2addea90cd3fc4189453d9cd5c3204f2025a1febf6630",
+    "bindings.csv": "d201e9994a26ad03a16e3794e0ac70b630b8c1d92627741617d294db656211ee",
+    "c05_ekv26_typ.lib": "f6acb2379baacfdb5f53cfc30015f3b7c5690bb1118a5e32a678b76c0b739634",
+    "ekv26_linux.osdi": "7c07ae3728941189b77bf0ecfca5ebe56473d01eedc6ea59c46cc32bfdb9a43f",
+    "f.pwl.inc": "ba34e345ccff6d604fa058d395e66184c66050fbef62e8d9771d5198545ed669",
+    "incidence.csv": "c915da3d84bbe9f1bf1dfeaa796fd31c5cf32953f8e9a1b68b718b3d5a0b8855",
+    "inputs.csv": "d28d031cc415b2b1a64c8678f9230f8999f120fc2e280f836a96939219e01989",
+    "mapping.csv": "062d4ae7fc1fd1564f3e854012a346d83157bd86a3ba810613e95c2c692a9944",
+    "numeric_review.py": "176f0a370302cdc7940984005a429cb0883061ad81a169f4bdc783f3de81c620",
+    "observations.csv": "5412aaa2d97af1a35ce60d50619a44058e50262c99d8c26108b12fbd49bca22b",
+    "op_check.py": "6bf4d53d9f7b0a4aad5955ed07b04fb856d738d2c21f877fc60cbbe1e28e2d2a",
+    "provenance.csv": "7a9bed0d961769c214d96de8b67b75f531fd920a434c20416e48297c88161662",
+    "r.pwl.inc": "89384d173ec6b97ebde48c4be689d8420e104c302cce19dca03183b658eb2782",
+    "supply.csv": "55c93dc3dd28dd38cc932491efa899cc243f98e3f2c67ea8b791e31a97520579"
+  },
+  "native": "UNMEASURED",
+  "ordinal_before": 316,
+  "scope": "E2_X_CDIR_OFFLINE_ONLY"
+}

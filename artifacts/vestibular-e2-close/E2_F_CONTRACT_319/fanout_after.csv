@@ -1,0 +1,16 @@
+﻿case,node,gates_before,gates_after,WL_um2_before,WL_um2_after,all_gate_devices_after,dynamic_equivalence
+f_cut_sigma,sf_aqb,2,2,4.0,4.0,"n.xcd.nfr_full_cdw12f_dummy_hsf_sw,n.xcd.nfr_full_cdw12r_hcf_sw",UNMEASURED
+f_cut_sigma,sr_aqb,2,2,4.0,4.0,"n.xcd.nfr_full_cdw12f_hcf_sw,n.xcd.nfr_full_cdw12r_hsf_sw",UNMEASURED
+f_cut_sigma,tf_aq,5,5,11.0,11.0,"n.xcd.nfr_full_cdw12f_kp,n.xcd.nfr_full_cdw12f_st_mp,n.xtheta_f_ab.nreverse_full_pn_op_abn,n.xtheta_f_ab.nreverse_full_pn_op_abp,n.xtheta_f_ab.nreverse_full_pn_op_gpa",UNMEASURED
+f_cut_sigma,tr_aq,5,5,11.0,11.0,"n.xcd.nfr_full_cdw12r_kp,n.xcd.nfr_full_cdw12r_st_mp,n.xtheta_r_ab.nreverse_full_pn_op_abn,n.xtheta_r_ab.nreverse_full_pn_op_abp,n.xtheta_r_ab.nreverse_full_pn_op_gpa",UNMEASURED
+f_cut_sigma,xcd.fr_full_cdw12f_hcg,1,1,8.0,8.0,n.xcd.nfr_full_cdw12f_kh,UNMEASURED
+f_cut_theta,sf_aqb,2,2,4.0,4.0,"n.xcd.nfr_full_cdw12f_hsf_sw,n.xcd.nfr_full_cdw12r_hcf_sw",UNMEASURED
+f_cut_theta,sr_aqb,2,2,4.0,4.0,"n.xcd.nfr_full_cdw12f_hcf_sw,n.xcd.nfr_full_cdw12r_hsf_sw",UNMEASURED
+f_cut_theta,tf_aq,5,5,11.0,11.0,"n.xcd.nfr_full_cdw12f_dummy_kp,n.xcd.nfr_full_cdw12f_dummy_st_mp,n.xtheta_f_ab.nreverse_full_pn_op_abn,n.xtheta_f_ab.nreverse_full_pn_op_abp,n.xtheta_f_ab.nreverse_full_pn_op_gpa",UNMEASURED
+f_cut_theta,tr_aq,5,5,11.0,11.0,"n.xcd.nfr_full_cdw12r_kp,n.xcd.nfr_full_cdw12r_st_mp,n.xtheta_r_ab.nreverse_full_pn_op_abn,n.xtheta_r_ab.nreverse_full_pn_op_abp,n.xtheta_r_ab.nreverse_full_pn_op_gpa",UNMEASURED
+f_cut_theta,xcd.fr_full_cdw12f_hcg,1,1,8.0,8.0,n.xcd.nfr_full_cdw12f_kh,UNMEASURED
+f_cut_shunt,sf_aqb,2,2,4.0,4.0,"n.xcd.nfr_full_cdw12f_hsf_sw,n.xcd.nfr_full_cdw12r_hcf_sw",UNMEASURED
+f_cut_shunt,sr_aqb,2,2,4.0,4.0,"n.xcd.nfr_full_cdw12f_hcf_sw,n.xcd.nfr_full_cdw12r_hsf_sw",UNMEASURED
+f_cut_shunt,tf_aq,5,5,11.0,11.0,"n.xcd.nfr_full_cdw12f_kp,n.xcd.nfr_full_cdw12f_st_mp,n.xtheta_f_ab.nreverse_full_pn_op_abn,n.xtheta_f_ab.nreverse_full_pn_op_abp,n.xtheta_f_ab.nreverse_full_pn_op_gpa",UNMEASURED
+f_cut_shunt,tr_aq,5,5,11.0,11.0,"n.xcd.nfr_full_cdw12r_kp,n.xcd.nfr_full_cdw12r_st_mp,n.xtheta_r_ab.nreverse_full_pn_op_abn,n.xtheta_r_ab.nreverse_full_pn_op_abp,n.xtheta_r_ab.nreverse_full_pn_op_gpa",UNMEASURED
+f_cut_shunt,xcd.fr_full_cdw12f_hcg,1,1,8.0,8.0,n.xcd.nfr_full_cdw12f_dummy_kh,UNMEASURED

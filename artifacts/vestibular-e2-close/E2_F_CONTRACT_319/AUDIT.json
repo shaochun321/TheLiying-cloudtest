@@ -1,0 +1,23 @@
+{
+  "scope": "OFFLINE_ONLY",
+  "candidate_netlists": 0,
+  "native_starts_added": 0,
+  "base_ordinal": 319,
+  "base_freeze": "69496813e3cf30b80a31ad6c663b8faa26ef2b4329be1e6f9555072a0f246273",
+  "frozen_matches": 43,
+  "baseline_cases": [
+    317,
+    318,
+    319
+  ],
+  "existing_Id": 250,
+  "OP": 222,
+  "reference_nodes_unchanged": true,
+  "gate_geometry_matched": true,
+  "abstract_reversal_exact": true,
+  "all_untargeted_cards_unchanged": true,
+  "dynamic_equivalence": "UNMEASURED",
+  "structural_scope": "in-memory projected incidence and observation metadata, not simulator elaboration",
+  "baseline_graph": "5c58d408f035fed19d6cd0deb9be19398373bff82512749e08896b86f85c14cc",
+  "baseline_observations": "5a24615766d04ea4b1f4955d02ace1d22afe7ffc90916b981312f0fabcaabd38"
+}

@@ -1,0 +1,54 @@
+{
+  "derive.py": {
+    "bytes": 8148,
+    "sha256": "75bcc1062fa7412b57dca8723dcbac666e7ff47d5a1af19d1db814c9ba1dc90b"
+  },
+  "decision.csv": {
+    "bytes": 753,
+    "sha256": "815e327854c2747d56a30589aac1b72b80c345f47b723105437947ecaff83d96"
+  },
+  "CONTRACT.md": {
+    "bytes": 15594,
+    "sha256": "9dbc9199c3475782d006452fbbbd64d638b465cb0f4c0b8d322b9786b323b80c"
+  },
+  "AUDIT.json": {
+    "bytes": 780,
+    "sha256": "1793ccc9fcc994ccca09008d591a395b0bf4264e9894984587567f34a0181ef3"
+  },
+  "E2_R_319_partition.csv": {
+    "bytes": 2394,
+    "sha256": "a55c3ef1b7f162b102962ef20d414bfdc71f73a73a74f5c3f944866aabb4aa30"
+  },
+  "E2_318_319_recovery_edges.csv": {
+    "bytes": 5782,
+    "sha256": "08fdfd2963ef6f529a193ed60be855cdc2f811eede33e7467ba4749d62a174db"
+  },
+  "counts.csv": {
+    "bytes": 707,
+    "sha256": "72632e58843e0c78e283588f618c0c33265e6544c9fc7945868dd9fea95c0ca8"
+  },
+  "fanout_after.csv": {
+    "bytes": 2281,
+    "sha256": "568efb9008de7f92d9802cf328ac01715310422c8f563c76bec43020a123fe21"
+  },
+  "paths318.csv": {
+    "bytes": 566,
+    "sha256": "0f0408b9ac2ad77839eb5ad8c599652b958affb9f129d244384ba0146bb64b74"
+  },
+  "load.csv": {
+    "bytes": 932,
+    "sha256": "29a240abfcbab6377d57327846eadf6a647ad43e4c144d39c9a435bb023d7c0c"
+  },
+  "contacts.csv": {
+    "bytes": 1077,
+    "sha256": "790e63abf08232d2177fd7ff8719d6e9bd8621a94b62689617100e38bf58d3e1"
+  },
+  "fanout.csv": {
+    "bytes": 3430,
+    "sha256": "ec686e7ffdfc5278005e59c9cc05a7a8b7f0b41f6dc90db5a00892302025c564"
+  },
+  "sources.csv": {
+    "bytes": 8793,
+    "sha256": "1de127776b88ed134c394266ac99923a7aa0981cc5d35ddc56213d0faf74efc0"
+  }
+}

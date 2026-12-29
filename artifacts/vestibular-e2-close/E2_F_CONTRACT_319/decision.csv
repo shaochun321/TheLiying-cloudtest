@@ -1,0 +1,4 @@
+﻿候选,受控变量,仍需观测的输入,主要终点,可支持的最窄结论,禁止外推,状态
+f_cut_sigma,仅 hsf_sw 栅接 rail_cd,sf_aqb、tf_aq、sr_aqb、hc_f、hc_r,有效 q 与 drive、负载各自变化,匹配 Σ 写入的条件必要性,空间输入全断、任意方向、历史存储本身唯一必要,UNMEASURED
+f_cut_theta,st_mp 与 kp 栅接 0,tf_aq 本地输出、hs_f、hc_f、写入过程,有效 q 与 drive、负载各自变化,整个 Θ_f 读口的条件必要性,单独 st_mp 的贡献,UNMEASURED
+f_cut_shunt,仅 kh 栅接 0,两历史、hcb/hcg、kp、首次 q 与早期 sh1,机会后新增 q、膜净电荷和带载分列,分流对同读窗再发或模拟再积分的影响,sh1 独自充分、普遍不应期,UNMEASURED
