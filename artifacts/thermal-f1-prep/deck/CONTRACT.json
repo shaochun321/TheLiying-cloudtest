@@ -1,0 +1,44 @@
+{
+  "base_ordinal": 327,
+  "cases": [
+    "01_expand",
+    "02_focus"
+  ],
+  "early": {
+    "01_expand": "2",
+    "02_focus": "13"
+  },
+  "end_s": 40.7,
+  "load_F": 1e-06,
+  "load_ohm": 100000.0,
+  "native_authorized": false,
+  "op": "unpowered",
+  "prefix": "gpt/thermal-g3/v6/2026-12-14/thermal-f/f1-warm-bac-v1/",
+  "ramp_s": 0.02,
+  "rest": [
+    9.0,
+    10.0
+  ],
+  "scope": "F1_THERMAL",
+  "tail": [
+    40.6,
+    40.7
+  ],
+  "targets": {
+    "01_expand": [
+      "12r",
+      "23f"
+    ],
+    "02_focus": [
+      "12f",
+      "23r"
+    ]
+  },
+  "thresholds": {
+    "active_rail_V": 0.091490314693045,
+    "event_time_tolerance_s": 0.00125,
+    "open_abs_sense_charge_fraction": 0.05,
+    "quiet_rail_V": 0.0091490314693045,
+    "restored_signal_tolerance_V": 0.001
+  }
+}

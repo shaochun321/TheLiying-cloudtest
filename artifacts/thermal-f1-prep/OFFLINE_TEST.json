@@ -1,0 +1,77 @@
+{
+  "active_native_process_at_check": false,
+  "cos_access": false,
+  "existing_suite": {
+    "command": "python3 -B tests/check_offline.py",
+    "inventory_sha256": "43938384a3a97e2c675ed21634ae030750e4e645e84d7eb7ee6aaa958df2d248",
+    "method": "existing working tree, prior RUN300 modifications excluded from commit",
+    "passed": 69,
+    "required": 69,
+    "skipped": 0
+  },
+  "local_replay": {
+    "01_expand": {
+      "blocks": 4,
+      "channels": 238,
+      "gets": 8,
+      "partial_header": true,
+      "rows": 2321,
+      "sha256": "73a1497bd11cf7a52477e16c5cbf144cc64ee8dfccb796b4de21dcda493db83d",
+      "warm_checked": true
+    },
+    "02_focus": {
+      "blocks": 4,
+      "channels": 238,
+      "gets": 8,
+      "partial_header": true,
+      "rows": 2321,
+      "sha256": "8e027a3a69ee8986e1cb9531868efbce9b57ccaf101a0c0ed32309775334fdd4",
+      "warm_checked": true
+    },
+    "gap_integration": "aligned with Vm endpoints",
+    "native_starts": 0,
+    "network": false,
+    "scope": "synthetic parser + local roundtrip only"
+  },
+  "model_geometry": "RUN179 cbuf1 L=12um inherited beyond the 10um published range",
+  "prior": 327,
+  "real_raw_header": "UNMEASURED",
+  "regressed_ledger": [
+    296,
+    327
+  ],
+  "remote_admission": "PENDING",
+  "scientific_readout": "UNMEASURED",
+  "scope": "F1-PREP local only",
+  "starts_added": 0,
+  "static_rebuild": {
+    "all_node_observations": 1025,
+    "cards": 3471,
+    "checked_arms": 4,
+    "keys": 4201,
+    "load_pairs": 1,
+    "nmos_pmos": 1663,
+    "output_drivers": 4,
+    "outside_nominal_geometry": [
+      "ncdw12f_cbuf1_p",
+      "ncdw12f_cbuf1_n",
+      "ncdw12r_cbuf1_p",
+      "ncdw12r_cbuf1_n",
+      "ncdw23f_cbuf1_p",
+      "ncdw23f_cbuf1_n",
+      "ncdw23r_cbuf1_p",
+      "ncdw23r_cbuf1_n"
+    ],
+    "parasitics": 1009,
+    "shared_supply": "vsrc/vdd/vmid/vrest/0",
+    "unmatched_nodes": 0,
+    "verified_station_addresses": 3,
+    "waveform_profile_Ks_per_station": 21
+  },
+  "status": "PASS_OFFLINE_ONLY",
+  "versions": {
+    "numpy": "2.3.5",
+    "python": "3.12.14",
+    "zstandard": "0.25.0"
+  }
+}

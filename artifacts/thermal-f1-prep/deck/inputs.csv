@@ -1,0 +1,7 @@
+case,station,address,run179_line,on_s,off_s,delta_K,edge_s,integral_delta_K_s
+01_expand,1,B,259,13.6,20.6,3,0.05,21
+01_expand,2,A,288,10.6,17.6,3,0.05,21
+01_expand,3,C,259,13.6,20.6,3,0.05,21
+02_focus,1,B,288,10.6,17.6,3,0.05,21
+02_focus,2,A,259,13.6,20.6,3,0.05,21
+02_focus,3,C,288,10.6,17.6,3,0.05,21
