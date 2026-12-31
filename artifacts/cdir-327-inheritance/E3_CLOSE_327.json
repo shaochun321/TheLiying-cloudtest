@@ -1,0 +1,65 @@
+{
+  "record": "丽映 · E3 正向收口与接口边界附录",
+  "scope": "石耳 Z 轴 G270，当前正向接线、时序及本级 100 nF 并联 100 kΩ 负载",
+  "decision": "阶段性通过",
+  "basis": "用户本轮正式验收。正向基础功能、匹配写入和 Θ 联合读对本场首发的局部物理因果验证。",
+  "native_ordinal_before": 327,
+  "native_starts_added": 0,
+  "native_ordinal_after": 327,
+  "reference": "E3_Z_CDIR_f · ordinal #323",
+  "reference_freeze_sha256": "654300e09d2f2a743bc7ba79e35b1460947a490e929c3ec1a571ae40c700b681",
+  "interventions": [
+    "E3A_Z_G270_f_01_cut_sigma · ordinal #325",
+    "E3A_Z_G270_f_02_cut_theta · ordinal #326",
+    "E3A_Z_G270_f_03_cut_shunt · ordinal #327"
+  ],
+  "interventions_freeze_sha256": "b2bc7509236218688378090e78151c75f8d29829f2b91459dbfc703ff9c4fbfd",
+  "limits": [
+    {
+      "test": "ordinal #327 首发前序筛查",
+      "data_ok": true,
+      "pre_screen": false,
+      "earlier_than_ref": true,
+      "advance_ns": 4.388,
+      "bracket_ns": [
+        3.756,
+        5.019
+      ],
+      "reference": "source/327/native/scores/PAIR.json"
+    },
+    {
+      "test": "kh 对额外发放的唯一因果归属",
+      "status": "UNMEASURED"
+    },
+    {
+      "test": "普适外部运动方向识别",
+      "status": "UNMEASURED"
+    },
+    {
+      "test": "下一级真实带载及可承受扇出",
+      "status": "UNMEASURED"
+    }
+  ],
+  "clues": [
+    {
+      "key": "kh",
+      "observation": "断栅场内部四发。分流限制再发的解释留作备查，首发时序筛查未过。"
+    },
+    {
+      "key": "sh1",
+      "observation": "指膜复位支路，须与 op_sh1p/n 保持整形对区分。撤放后存在负净流段，独立不应期未测。"
+    },
+    {
+      "key": "再积分",
+      "observation": "三个完整间隙膜净回充约 11.075 nC，发放周期约 21.796、22.468、23.274 ms。第四发后右删失。"
+    }
+  ],
+  "records": [
+    "source/E3A_CLOSE_327/E3A_REPORT.md",
+    "source/E3A_CLOSE_327/gates.csv",
+    "source/E3A_CLOSE_327/cycles_327.csv",
+    "results/identity.csv",
+    "results/bounds.json"
+  ],
+  "note": "本文件为增补裁决，原始 PAIR.json 的 causal_necessity 保持 UNMEASURED。未修改冻结、原始分数、输入和原生账本。未实现新增端子及下级电路。"
+}
