@@ -1,0 +1,42 @@
+{
+  "status": "OFFLINE_KEY_RESERVATION_ONLY",
+  "bucket": "thermal-g3-results-1516996281",
+  "region": "ap-guangzhou",
+  "prefix": "gpt/thermal-g3/v6/2026-12-14/thermal-f/f2-warm-bac-v1/",
+  "filename": "F2_ALL_KEYS.txt",
+  "sha256": "fd59797f813e91e56563f5c1d3e99344a54c3a759e3c556410c98c0f26223cdd",
+  "unique_keys": 6300,
+  "methods_per_key": [
+    "GET",
+    "PUT"
+  ],
+  "suggested_valid_seconds": 259200,
+  "directories": {
+    "00_storage_probe": 3,
+    "01_transit": 2099,
+    "02_common": 2099,
+    "03_local": 2099
+  },
+  "per_case": {
+    "raw": 2048,
+    "meta": 48,
+    "transport": 1,
+    "admission": 1,
+    "index": 1
+  },
+  "case_labels": {
+    "01_transit": "B→A→C 穿行",
+    "02_common": "三站共同激活",
+    "03_local": "单侧局部 A→B"
+  },
+  "scope_source": "F0_RELATIONS_327.md §09, F1 completed #328 and #329",
+  "slot_template_sha256": "a7c599826b93d32c747441276478005ded2f36f4e14b77be84d2da6db874e34b",
+  "overlap_with_prior_local_key_lists": 0,
+  "remote_checked": false,
+  "cache_plan": {
+    "local_max_bytes": 3221225472,
+    "extra_cos_keys": 0,
+    "implemented": false
+  },
+  "solver_starts_added": 0
+}

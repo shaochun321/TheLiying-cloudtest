@@ -1,0 +1,43 @@
+{
+  "authorization_in_deck": false,
+  "base_ordinal": 332,
+  "cases": [
+    "03_local"
+  ],
+  "end_s": 40.7,
+  "experiment": "F2_THERMAL_03_local_R1",
+  "load_F": 1e-06,
+  "load_ohm": 100000.0,
+  "onsets_BAC": {
+    "03_local": [
+      13.6,
+      10.6,
+      null
+    ]
+  },
+  "op": "unpowered",
+  "prefix": "gpt/thermal-g3/v6/2026-12-14/thermal-f/f2-warm-bac-v1-r1/",
+  "ramp_s": 0.02,
+  "replaces_no_record": true,
+  "rest": [
+    9.0,
+    10.0
+  ],
+  "scope": "F2_THERMAL",
+  "tail": [
+    40.6,
+    40.7
+  ],
+  "targets": {
+    "03_local": [
+      "12r"
+    ]
+  },
+  "thresholds": {
+    "active_rail_V": 0.091490314693045,
+    "event_time_tolerance_s": 0.00125,
+    "open_abs_sense_charge_fraction": 0.05,
+    "quiet_rail_V": 0.0091490314693045,
+    "restored_signal_tolerance_V": 0.001
+  }
+}

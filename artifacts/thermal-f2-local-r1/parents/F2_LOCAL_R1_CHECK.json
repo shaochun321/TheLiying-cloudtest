@@ -1,0 +1,71 @@
+{
+  "status": "KEYS_ONLY_NOT_LAUNCHED",
+  "candidate": "F2_THERMAL_03_local_R1",
+  "case": "03_local",
+  "proposed_ordinal": 333,
+  "previous_ordinal": 332,
+  "launch_count_delta": 0,
+  "previous_batch_sha256": "f6e9390f52b65e0f7c65f4d0d037488aa58def148c52d4432e107927000c2fd3",
+  "source_sha256": {
+    "BENCH.cir": "b3e169ffab7c0995eb50bd393428766a50ca1ff7f6dc5778c6d05f4f3504027a",
+    "ambient.inc": "aa5859b38b40dab74bff4e786d8c24220ffba7fbbd3cd394c80ce7a417b1ae63",
+    "F2.inc": "477ddaafcd8042fdaf72a2687719a6e9a804c94a6f8f0a27095f707a3c396519",
+    "observations.csv": "518c81bf9f900fd07e4b419ff07adbe7a9e4bdc8f1ab5deb9388a5f689e742b5",
+    "score.py": "72a346cffa846afe821bd05c8b0e545f595677bcb64b948bb3f1a1fa9ba00c99",
+    "replay_cache.py": "2d9809cf806f756bd431fb8c4f0fa59f552c8d38f899c99d869c702b13c4e436"
+  },
+  "predecessor_verified": {
+    "01_transit": "9c16d3b03a489dc109bcbdd7f422dc2ea4522c7ebad46e5d9c87aa745982643f",
+    "02_common": "c50b900d0bbc75b8ded01ee584dd7f95572aedaa2fadcc43f5ebf8784111f33a"
+  },
+  "prior_incomplete": {
+    "local_commits": 486,
+    "signed_receipts": 485,
+    "last_local_block": {
+      "t": 1798798887.5916836,
+      "slot": 485,
+      "first_row": 372480,
+      "rows": 768,
+      "raw_sha256": "1359046774a4d4c32a1d48f1e72d90d3b4cc3e06c41b6b9966d6a3eb822fcc65",
+      "object": {
+        "bytes": 4414321,
+        "sha256": "9df0dc1133295721e389ce02aef73347c0b2c1e5477fdd654a67d9751d21276e"
+      }
+    },
+    "remote_485": "UNKNOWN",
+    "pending_local_hash_verified": true,
+    "do_not_overwrite": true
+  },
+  "disk_and_memory_snapshot": {
+    "free": 817639424,
+    "tmp": 5226180608,
+    "ram": 8424706048,
+    "cgroup_max": 8589934592,
+    "current": 183967744,
+    "peak": 183967744,
+    "admitted": true
+  },
+  "check_time": "2027-01-01T21:22:20+08:00",
+  "cache_limit_bytes": 3221225472,
+  "bucket": "thermal-g3-results-1516996281",
+  "region": "ap-guangzhou",
+  "prefix": "gpt/thermal-g3/v6/2026-12-14/thermal-f/f2-warm-bac-v1-r1/",
+  "keys_sha256": "59fb63454c648ff366f5d27353fe2ae0caba735f834d0c2fcad78201a5db1a67",
+  "unique_keys": 2102,
+  "methods": [
+    "GET",
+    "PUT"
+  ],
+  "suggested_valid_seconds": 259200,
+  "counts": {
+    "probe": 3,
+    "data": 2048,
+    "metadata": 48,
+    "transport": 1,
+    "admission": 1,
+    "index": 1
+  },
+  "foreign_or_predecessor_overlap": 0,
+  "no_remote_operations": true,
+  "signed_scope_received": false
+}

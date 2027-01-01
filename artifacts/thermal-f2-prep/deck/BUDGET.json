@@ -1,0 +1,43 @@
+{
+  "block_bound": 7949831,
+  "columns": 1271,
+  "data_slots": 2048,
+  "devices": {
+    "b": 9,
+    "c": 1248,
+    "n": 1663,
+    "r": 544,
+    "v": 7
+  },
+  "id": 238,
+  "index_bound": 24368,
+  "initial_row_capacity": 1572864,
+  "keys": 6300,
+  "metadata_slots": 48,
+  "rows": 768,
+  "scenarios": [
+    {
+      "blocks": 1072,
+      "points": 822783,
+      "raw_payload_bytes": 8366057544
+    },
+    {
+      "blocks": 1303,
+      "points": 1000000,
+      "raw_payload_bytes": 10168000000
+    },
+    {
+      "blocks": 1954,
+      "points": 1500000,
+      "raw_payload_bytes": 15252000000
+    },
+    {
+      "blocks": 2605,
+      "points": 2000000,
+      "raw_payload_bytes": 20336000000
+    }
+  ],
+  "source_I": 7,
+  "stride": 10168,
+  "voltage": 1025
+}

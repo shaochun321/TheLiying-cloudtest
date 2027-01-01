@@ -1,0 +1,54 @@
+node,gates,nominal_WL_um2,explicit_cap_F,including_local_gates
+cdw12f_op_aq,3,3.0,5e-14,ncdw12f_op_abp ncdw12f_op_abn ncdw12f_op_gpa
+cdw12f_op_aqb,3,3.0,5e-14,nagw12f_eni_p nagw12f_eni_n nagw12f_bias
+cdw12f_op_p,0,0,5e-14,
+cdw12r_op_aq,3,3.0,5e-14,ncdw12r_op_abp ncdw12r_op_abn ncdw12r_op_gpa
+cdw12r_op_aqb,3,3.0,5e-14,nagw12r_eni_p nagw12r_eni_n nagw12r_bias
+cdw12r_op_p,0,0,5e-14,
+cdw23f_op_aq,3,3.0,5e-14,ncdw23f_op_abp ncdw23f_op_abn ncdw23f_op_gpa
+cdw23f_op_aqb,3,3.0,5e-14,nagw23f_eni_p nagw23f_eni_n nagw23f_bias
+cdw23f_op_p,0,0,5e-14,
+cdw23r_op_aq,3,3.0,5e-14,ncdw23r_op_abp ncdw23r_op_abn ncdw23r_op_gpa
+cdw23r_op_aqb,3,3.0,5e-14,nagw23r_eni_p nagw23r_eni_n nagw23r_bias
+cdw23r_op_p,0,0,5e-14,
+gw1_col_qb,6,9.8,5e-14,ngw1_col_ki2p ngw1_col_ki2n ngw1_col_rp ngw1_col_sh2 ngw1_op_tsw nhsw1_sw
+gw1_op_aq,4,7.0,5e-14,ngw1_op_abp ngw1_op_abn ngw1_op_gpa nthw12r_st_mp
+gw1_op_aqb,3,3.0,5e-14,nspwi1_eni_p nspwi1_eni_n nspwi1_bias
+gw2_col_qb,6,9.8,5e-14,ngw2_col_ki2p ngw2_col_ki2n ngw2_col_rp ngw2_col_sh2 ngw2_op_tsw nhsw2_sw
+gw2_op_aq,5,11.0,5e-14,ngw2_op_abp ngw2_op_abn ngw2_op_gpa nthw12f_st_mp nthw23r_st_mp
+gw2_op_aqb,3,3.0,5e-14,nspwi2_eni_p nspwi2_eni_n nspwi2_bias
+gw3_col_qb,6,9.8,5e-14,ngw3_col_ki2p ngw3_col_ki2n ngw3_col_rp ngw3_col_sh2 ngw3_op_tsw nhsw3_sw
+gw3_op_aq,4,7.0,5e-14,ngw3_op_abp ngw3_op_abn ngw3_op_gpa nthw23f_st_mp
+gw3_op_aqb,3,3.0,5e-14,nspwi3_eni_p nspwi3_eni_n nspwi3_bias
+hw1,1,8.0,4.7000005e-07,nthw12f_st_mh
+hw2,2,16.0,4.7000005e-07,nthw12r_st_mh nthw23f_st_mh
+hw3,1,8.0,4.7000005e-07,nthw23r_st_mh
+sgw12f_op_aq,3,3.0,5e-14,nsgw12f_op_abp nsgw12f_op_abn nsgw12f_op_gpa
+sgw12f_op_aqb,2,4.0,5e-14,ncdw12f_hsf_sw ncdw12r_hcf_sw
+sgw12f_op_p,0,0,5e-14,
+sgw12r_op_aq,3,3.0,5e-14,nsgw12r_op_abp nsgw12r_op_abn nsgw12r_op_gpa
+sgw12r_op_aqb,2,4.0,5e-14,ncdw12f_hcf_sw ncdw12r_hsf_sw
+sgw12r_op_p,0,0,5e-14,
+sgw23f_op_aq,3,3.0,5e-14,nsgw23f_op_abp nsgw23f_op_abn nsgw23f_op_gpa
+sgw23f_op_aqb,2,4.0,5e-14,ncdw23f_hsf_sw ncdw23r_hcf_sw
+sgw23f_op_p,0,0,5e-14,
+sgw23r_op_aq,3,3.0,5e-14,nsgw23r_op_abp nsgw23r_op_abn nsgw23r_op_gpa
+sgw23r_op_aqb,2,4.0,5e-14,ncdw23f_hcf_sw ncdw23r_hsf_sw
+sgw23r_op_p,0,0,5e-14,
+spw1,2,40.0,1.0000004999999999e-07,nsgw12f_ota_m1 nsgw12r_ota_m2
+spw2,2,40.0,1.0000004999999999e-07,nsgw23f_ota_m1 nsgw23r_ota_m2
+spw3,0,0,1.0000004999999999e-07,
+spws12,2,40.0,1.05e-12,nsgw12f_ota_m2 nsgw12r_ota_m1
+spws23,2,40.0,1.05e-12,nsgw23f_ota_m2 nsgw23r_ota_m1
+thw12f_op_aq,5,11.0,5e-14,nthw12f_op_abp nthw12f_op_abn nthw12f_op_gpa ncdw12f_st_mp ncdw12f_kp
+thw12f_op_aqb,0,0,5e-14,
+thw12f_op_p,0,0,5e-14,
+thw12r_op_aq,5,11.0,5e-14,nthw12r_op_abp nthw12r_op_abn nthw12r_op_gpa ncdw12r_st_mp ncdw12r_kp
+thw12r_op_aqb,0,0,5e-14,
+thw12r_op_p,0,0,5e-14,
+thw23f_op_aq,5,11.0,5e-14,nthw23f_op_abp nthw23f_op_abn nthw23f_op_gpa ncdw23f_st_mp ncdw23f_kp
+thw23f_op_aqb,0,0,5e-14,
+thw23f_op_p,0,0,5e-14,
+thw23r_op_aq,5,11.0,5e-14,nthw23r_op_abp nthw23r_op_abn nthw23r_op_gpa ncdw23r_st_mp ncdw23r_kp
+thw23r_op_aqb,0,0,5e-14,
+thw23r_op_p,0,0,5e-14,

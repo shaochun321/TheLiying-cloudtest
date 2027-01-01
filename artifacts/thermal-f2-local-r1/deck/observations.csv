@@ -1,0 +1,1272 @@
+candidate_raw_name,unit,node_or_DGSB
+time,s,native
+v(agw12f_cg),V,node
+v(agw12f_ena),V,node
+v(agw12f_local_p),V,node
+v(agw12r_cg),V,node
+v(agw12r_ena),V,node
+v(agw12r_local_p),V,node
+v(agw23f_cg),V,node
+v(agw23f_ena),V,node
+v(agw23f_local_p),V,node
+v(agw23r_cg),V,node
+v(agw23r_ena),V,node
+v(agw23r_local_p),V,node
+v(cdw12f_h),V,node
+v(cdw12f_hc),V,node
+v(cdw12f_hcb),V,node
+v(cdw12f_hcf_h1),V,node
+v(cdw12f_hcf_sd),V,node
+v(cdw12f_hcg),V,node
+v(cdw12f_hs),V,node
+v(cdw12f_hsf_h1),V,node
+v(cdw12f_hsf_sd),V,node
+v(cdw12f_kd1),V,node
+v(cdw12f_knb),V,node
+v(cdw12f_ko1),V,node
+v(cdw12f_ktail),V,node
+v(cdw12f_kx),V,node
+v(cdw12f_mi),V,node
+v(cdw12f_op_ad),V,node
+v(cdw12f_op_adn),V,node
+v(cdw12f_op_an),V,node
+v(cdw12f_op_aq),V,node
+v(cdw12f_op_aqb),V,node
+v(cdw12f_op_at),V,node
+v(cdw12f_op_p),V,node
+v(cdw12f_op_pb),V,node
+v(cdw12f_op_tt),V,node
+v(cdw12f_q),V,node
+v(cdw12f_qb),V,node
+v(cdw12f_rec),V,node
+v(cdw12f_rt),V,node
+v(cdw12f_st_x),V,node
+v(cdw12f_vm),V,node
+v(cdw12f_vmd),V,node
+v(cdw12f_vms),V,node
+v(cdw12r_h),V,node
+v(cdw12r_hc),V,node
+v(cdw12r_hcb),V,node
+v(cdw12r_hcf_h1),V,node
+v(cdw12r_hcf_sd),V,node
+v(cdw12r_hcg),V,node
+v(cdw12r_hs),V,node
+v(cdw12r_hsf_h1),V,node
+v(cdw12r_hsf_sd),V,node
+v(cdw12r_kd1),V,node
+v(cdw12r_knb),V,node
+v(cdw12r_ko1),V,node
+v(cdw12r_ktail),V,node
+v(cdw12r_kx),V,node
+v(cdw12r_mi),V,node
+v(cdw12r_op_ad),V,node
+v(cdw12r_op_adn),V,node
+v(cdw12r_op_an),V,node
+v(cdw12r_op_aq),V,node
+v(cdw12r_op_aqb),V,node
+v(cdw12r_op_at),V,node
+v(cdw12r_op_p),V,node
+v(cdw12r_op_pb),V,node
+v(cdw12r_op_tt),V,node
+v(cdw12r_q),V,node
+v(cdw12r_qb),V,node
+v(cdw12r_rec),V,node
+v(cdw12r_rt),V,node
+v(cdw12r_st_x),V,node
+v(cdw12r_vm),V,node
+v(cdw12r_vmd),V,node
+v(cdw12r_vms),V,node
+v(cdw23f_h),V,node
+v(cdw23f_hc),V,node
+v(cdw23f_hcb),V,node
+v(cdw23f_hcf_h1),V,node
+v(cdw23f_hcf_sd),V,node
+v(cdw23f_hcg),V,node
+v(cdw23f_hs),V,node
+v(cdw23f_hsf_h1),V,node
+v(cdw23f_hsf_sd),V,node
+v(cdw23f_kd1),V,node
+v(cdw23f_knb),V,node
+v(cdw23f_ko1),V,node
+v(cdw23f_ktail),V,node
+v(cdw23f_kx),V,node
+v(cdw23f_mi),V,node
+v(cdw23f_op_ad),V,node
+v(cdw23f_op_adn),V,node
+v(cdw23f_op_an),V,node
+v(cdw23f_op_aq),V,node
+v(cdw23f_op_aqb),V,node
+v(cdw23f_op_at),V,node
+v(cdw23f_op_p),V,node
+v(cdw23f_op_pb),V,node
+v(cdw23f_op_tt),V,node
+v(cdw23f_q),V,node
+v(cdw23f_qb),V,node
+v(cdw23f_rec),V,node
+v(cdw23f_rt),V,node
+v(cdw23f_st_x),V,node
+v(cdw23f_vm),V,node
+v(cdw23f_vmd),V,node
+v(cdw23f_vms),V,node
+v(cdw23r_h),V,node
+v(cdw23r_hc),V,node
+v(cdw23r_hcb),V,node
+v(cdw23r_hcf_h1),V,node
+v(cdw23r_hcf_sd),V,node
+v(cdw23r_hcg),V,node
+v(cdw23r_hs),V,node
+v(cdw23r_hsf_h1),V,node
+v(cdw23r_hsf_sd),V,node
+v(cdw23r_kd1),V,node
+v(cdw23r_knb),V,node
+v(cdw23r_ko1),V,node
+v(cdw23r_ktail),V,node
+v(cdw23r_kx),V,node
+v(cdw23r_mi),V,node
+v(cdw23r_op_ad),V,node
+v(cdw23r_op_adn),V,node
+v(cdw23r_op_an),V,node
+v(cdw23r_op_aq),V,node
+v(cdw23r_op_aqb),V,node
+v(cdw23r_op_at),V,node
+v(cdw23r_op_p),V,node
+v(cdw23r_op_pb),V,node
+v(cdw23r_op_tt),V,node
+v(cdw23r_q),V,node
+v(cdw23r_qb),V,node
+v(cdw23r_rec),V,node
+v(cdw23r_rt),V,node
+v(cdw23r_st_x),V,node
+v(cdw23r_vm),V,node
+v(cdw23r_vmd),V,node
+v(cdw23r_vms),V,node
+v(gw1_and_a0_nb),V,node
+v(gw1_and_a1_nb),V,node
+v(gw1_and_a2_nb),V,node
+v(gw1_and_a3_nb),V,node
+v(gw1_and_a4_nb),V,node
+v(gw1_and_a5_nb),V,node
+v(gw1_and_a6_nb),V,node
+v(gw1_and_a7_nb),V,node
+v(gw1_and_a8_nb),V,node
+v(gw1_and_g0),V,node
+v(gw1_and_g1),V,node
+v(gw1_and_g2),V,node
+v(gw1_and_g3),V,node
+v(gw1_and_g4),V,node
+v(gw1_and_g5),V,node
+v(gw1_and_g6),V,node
+v(gw1_and_g7),V,node
+v(gw1_and_g8),V,node
+v(gw1_b1),V,node
+v(gw1_b10),V,node
+v(gw1_b10_n),V,node
+v(gw1_b10_q),V,node
+v(gw1_b10_t),V,node
+v(gw1_b1_n),V,node
+v(gw1_b1_q),V,node
+v(gw1_b1_t),V,node
+v(gw1_b2),V,node
+v(gw1_b2_n),V,node
+v(gw1_b2_q),V,node
+v(gw1_b2_t),V,node
+v(gw1_b3),V,node
+v(gw1_b3_n),V,node
+v(gw1_b3_q),V,node
+v(gw1_b3_t),V,node
+v(gw1_b4),V,node
+v(gw1_b4_n),V,node
+v(gw1_b4_q),V,node
+v(gw1_b4_t),V,node
+v(gw1_b5),V,node
+v(gw1_b5_n),V,node
+v(gw1_b5_q),V,node
+v(gw1_b5_t),V,node
+v(gw1_b6),V,node
+v(gw1_b6_n),V,node
+v(gw1_b6_q),V,node
+v(gw1_b6_t),V,node
+v(gw1_b7),V,node
+v(gw1_b7_n),V,node
+v(gw1_b7_q),V,node
+v(gw1_b7_t),V,node
+v(gw1_b8),V,node
+v(gw1_b8_n),V,node
+v(gw1_b8_q),V,node
+v(gw1_b8_t),V,node
+v(gw1_b9),V,node
+v(gw1_b9_n),V,node
+v(gw1_b9_q),V,node
+v(gw1_b9_t),V,node
+v(gw1_cin_cg),V,node
+v(gw1_cin_ena),V,node
+v(gw1_cin_local_p),V,node
+v(gw1_col_h),V,node
+v(gw1_col_kd1),V,node
+v(gw1_col_knb),V,node
+v(gw1_col_ko1),V,node
+v(gw1_col_ktail),V,node
+v(gw1_col_q),V,node
+v(gw1_col_qb),V,node
+v(gw1_col_rec),V,node
+v(gw1_col_rt),V,node
+v(gw1_col_vm),V,node
+v(gw1_col_vmd),V,node
+v(gw1_col_vms),V,node
+v(gw1_e10_h),V,node
+v(gw1_e10_kd1),V,node
+v(gw1_e10_knb),V,node
+v(gw1_e10_ko1),V,node
+v(gw1_e10_ktail),V,node
+v(gw1_e10_q),V,node
+v(gw1_e10_qb),V,node
+v(gw1_e10_rec),V,node
+v(gw1_e10_rt),V,node
+v(gw1_e10_vm),V,node
+v(gw1_e10_vmd),V,node
+v(gw1_e10_vms),V,node
+v(gw1_e1_h),V,node
+v(gw1_e1_kd1),V,node
+v(gw1_e1_knb),V,node
+v(gw1_e1_ko1),V,node
+v(gw1_e1_ktail),V,node
+v(gw1_e1_q),V,node
+v(gw1_e1_qb),V,node
+v(gw1_e1_rec),V,node
+v(gw1_e1_rt),V,node
+v(gw1_e1_vm),V,node
+v(gw1_e1_vmd),V,node
+v(gw1_e1_vms),V,node
+v(gw1_e2_h),V,node
+v(gw1_e2_kd1),V,node
+v(gw1_e2_knb),V,node
+v(gw1_e2_ko1),V,node
+v(gw1_e2_ktail),V,node
+v(gw1_e2_q),V,node
+v(gw1_e2_qb),V,node
+v(gw1_e2_rec),V,node
+v(gw1_e2_rt),V,node
+v(gw1_e2_vm),V,node
+v(gw1_e2_vmd),V,node
+v(gw1_e2_vms),V,node
+v(gw1_e3_h),V,node
+v(gw1_e3_kd1),V,node
+v(gw1_e3_knb),V,node
+v(gw1_e3_ko1),V,node
+v(gw1_e3_ktail),V,node
+v(gw1_e3_q),V,node
+v(gw1_e3_qb),V,node
+v(gw1_e3_rec),V,node
+v(gw1_e3_rt),V,node
+v(gw1_e3_vm),V,node
+v(gw1_e3_vmd),V,node
+v(gw1_e3_vms),V,node
+v(gw1_e4_h),V,node
+v(gw1_e4_kd1),V,node
+v(gw1_e4_knb),V,node
+v(gw1_e4_ko1),V,node
+v(gw1_e4_ktail),V,node
+v(gw1_e4_q),V,node
+v(gw1_e4_qb),V,node
+v(gw1_e4_rec),V,node
+v(gw1_e4_rt),V,node
+v(gw1_e4_vm),V,node
+v(gw1_e4_vmd),V,node
+v(gw1_e4_vms),V,node
+v(gw1_e5_h),V,node
+v(gw1_e5_kd1),V,node
+v(gw1_e5_knb),V,node
+v(gw1_e5_ko1),V,node
+v(gw1_e5_ktail),V,node
+v(gw1_e5_q),V,node
+v(gw1_e5_qb),V,node
+v(gw1_e5_rec),V,node
+v(gw1_e5_rt),V,node
+v(gw1_e5_vm),V,node
+v(gw1_e5_vmd),V,node
+v(gw1_e5_vms),V,node
+v(gw1_e6_h),V,node
+v(gw1_e6_kd1),V,node
+v(gw1_e6_knb),V,node
+v(gw1_e6_ko1),V,node
+v(gw1_e6_ktail),V,node
+v(gw1_e6_q),V,node
+v(gw1_e6_qb),V,node
+v(gw1_e6_rec),V,node
+v(gw1_e6_rt),V,node
+v(gw1_e6_vm),V,node
+v(gw1_e6_vmd),V,node
+v(gw1_e6_vms),V,node
+v(gw1_e7_h),V,node
+v(gw1_e7_kd1),V,node
+v(gw1_e7_knb),V,node
+v(gw1_e7_ko1),V,node
+v(gw1_e7_ktail),V,node
+v(gw1_e7_q),V,node
+v(gw1_e7_qb),V,node
+v(gw1_e7_rec),V,node
+v(gw1_e7_rt),V,node
+v(gw1_e7_vm),V,node
+v(gw1_e7_vmd),V,node
+v(gw1_e7_vms),V,node
+v(gw1_e8_h),V,node
+v(gw1_e8_kd1),V,node
+v(gw1_e8_knb),V,node
+v(gw1_e8_ko1),V,node
+v(gw1_e8_ktail),V,node
+v(gw1_e8_q),V,node
+v(gw1_e8_qb),V,node
+v(gw1_e8_rec),V,node
+v(gw1_e8_rt),V,node
+v(gw1_e8_vm),V,node
+v(gw1_e8_vmd),V,node
+v(gw1_e8_vms),V,node
+v(gw1_e9_h),V,node
+v(gw1_e9_kd1),V,node
+v(gw1_e9_knb),V,node
+v(gw1_e9_ko1),V,node
+v(gw1_e9_ktail),V,node
+v(gw1_e9_q),V,node
+v(gw1_e9_qb),V,node
+v(gw1_e9_rec),V,node
+v(gw1_e9_rt),V,node
+v(gw1_e9_vm),V,node
+v(gw1_e9_vmd),V,node
+v(gw1_e9_vms),V,node
+v(gw1_gb),V,node
+v(gw1_op_ad),V,node
+v(gw1_op_adn),V,node
+v(gw1_op_an),V,node
+v(gw1_op_aq),V,node
+v(gw1_op_aqb),V,node
+v(gw1_op_at),V,node
+v(gw1_op_p),V,node
+v(gw1_op_pb),V,node
+v(gw1_op_tt),V,node
+v(gw2_and_a0_nb),V,node
+v(gw2_and_a1_nb),V,node
+v(gw2_and_a2_nb),V,node
+v(gw2_and_a3_nb),V,node
+v(gw2_and_a4_nb),V,node
+v(gw2_and_a5_nb),V,node
+v(gw2_and_a6_nb),V,node
+v(gw2_and_a7_nb),V,node
+v(gw2_and_a8_nb),V,node
+v(gw2_and_g0),V,node
+v(gw2_and_g1),V,node
+v(gw2_and_g2),V,node
+v(gw2_and_g3),V,node
+v(gw2_and_g4),V,node
+v(gw2_and_g5),V,node
+v(gw2_and_g6),V,node
+v(gw2_and_g7),V,node
+v(gw2_and_g8),V,node
+v(gw2_b1),V,node
+v(gw2_b10),V,node
+v(gw2_b10_n),V,node
+v(gw2_b10_q),V,node
+v(gw2_b10_t),V,node
+v(gw2_b1_n),V,node
+v(gw2_b1_q),V,node
+v(gw2_b1_t),V,node
+v(gw2_b2),V,node
+v(gw2_b2_n),V,node
+v(gw2_b2_q),V,node
+v(gw2_b2_t),V,node
+v(gw2_b3),V,node
+v(gw2_b3_n),V,node
+v(gw2_b3_q),V,node
+v(gw2_b3_t),V,node
+v(gw2_b4),V,node
+v(gw2_b4_n),V,node
+v(gw2_b4_q),V,node
+v(gw2_b4_t),V,node
+v(gw2_b5),V,node
+v(gw2_b5_n),V,node
+v(gw2_b5_q),V,node
+v(gw2_b5_t),V,node
+v(gw2_b6),V,node
+v(gw2_b6_n),V,node
+v(gw2_b6_q),V,node
+v(gw2_b6_t),V,node
+v(gw2_b7),V,node
+v(gw2_b7_n),V,node
+v(gw2_b7_q),V,node
+v(gw2_b7_t),V,node
+v(gw2_b8),V,node
+v(gw2_b8_n),V,node
+v(gw2_b8_q),V,node
+v(gw2_b8_t),V,node
+v(gw2_b9),V,node
+v(gw2_b9_n),V,node
+v(gw2_b9_q),V,node
+v(gw2_b9_t),V,node
+v(gw2_cin_cg),V,node
+v(gw2_cin_ena),V,node
+v(gw2_cin_local_p),V,node
+v(gw2_col_h),V,node
+v(gw2_col_kd1),V,node
+v(gw2_col_knb),V,node
+v(gw2_col_ko1),V,node
+v(gw2_col_ktail),V,node
+v(gw2_col_q),V,node
+v(gw2_col_qb),V,node
+v(gw2_col_rec),V,node
+v(gw2_col_rt),V,node
+v(gw2_col_vm),V,node
+v(gw2_col_vmd),V,node
+v(gw2_col_vms),V,node
+v(gw2_e10_h),V,node
+v(gw2_e10_kd1),V,node
+v(gw2_e10_knb),V,node
+v(gw2_e10_ko1),V,node
+v(gw2_e10_ktail),V,node
+v(gw2_e10_q),V,node
+v(gw2_e10_qb),V,node
+v(gw2_e10_rec),V,node
+v(gw2_e10_rt),V,node
+v(gw2_e10_vm),V,node
+v(gw2_e10_vmd),V,node
+v(gw2_e10_vms),V,node
+v(gw2_e1_h),V,node
+v(gw2_e1_kd1),V,node
+v(gw2_e1_knb),V,node
+v(gw2_e1_ko1),V,node
+v(gw2_e1_ktail),V,node
+v(gw2_e1_q),V,node
+v(gw2_e1_qb),V,node
+v(gw2_e1_rec),V,node
+v(gw2_e1_rt),V,node
+v(gw2_e1_vm),V,node
+v(gw2_e1_vmd),V,node
+v(gw2_e1_vms),V,node
+v(gw2_e2_h),V,node
+v(gw2_e2_kd1),V,node
+v(gw2_e2_knb),V,node
+v(gw2_e2_ko1),V,node
+v(gw2_e2_ktail),V,node
+v(gw2_e2_q),V,node
+v(gw2_e2_qb),V,node
+v(gw2_e2_rec),V,node
+v(gw2_e2_rt),V,node
+v(gw2_e2_vm),V,node
+v(gw2_e2_vmd),V,node
+v(gw2_e2_vms),V,node
+v(gw2_e3_h),V,node
+v(gw2_e3_kd1),V,node
+v(gw2_e3_knb),V,node
+v(gw2_e3_ko1),V,node
+v(gw2_e3_ktail),V,node
+v(gw2_e3_q),V,node
+v(gw2_e3_qb),V,node
+v(gw2_e3_rec),V,node
+v(gw2_e3_rt),V,node
+v(gw2_e3_vm),V,node
+v(gw2_e3_vmd),V,node
+v(gw2_e3_vms),V,node
+v(gw2_e4_h),V,node
+v(gw2_e4_kd1),V,node
+v(gw2_e4_knb),V,node
+v(gw2_e4_ko1),V,node
+v(gw2_e4_ktail),V,node
+v(gw2_e4_q),V,node
+v(gw2_e4_qb),V,node
+v(gw2_e4_rec),V,node
+v(gw2_e4_rt),V,node
+v(gw2_e4_vm),V,node
+v(gw2_e4_vmd),V,node
+v(gw2_e4_vms),V,node
+v(gw2_e5_h),V,node
+v(gw2_e5_kd1),V,node
+v(gw2_e5_knb),V,node
+v(gw2_e5_ko1),V,node
+v(gw2_e5_ktail),V,node
+v(gw2_e5_q),V,node
+v(gw2_e5_qb),V,node
+v(gw2_e5_rec),V,node
+v(gw2_e5_rt),V,node
+v(gw2_e5_vm),V,node
+v(gw2_e5_vmd),V,node
+v(gw2_e5_vms),V,node
+v(gw2_e6_h),V,node
+v(gw2_e6_kd1),V,node
+v(gw2_e6_knb),V,node
+v(gw2_e6_ko1),V,node
+v(gw2_e6_ktail),V,node
+v(gw2_e6_q),V,node
+v(gw2_e6_qb),V,node
+v(gw2_e6_rec),V,node
+v(gw2_e6_rt),V,node
+v(gw2_e6_vm),V,node
+v(gw2_e6_vmd),V,node
+v(gw2_e6_vms),V,node
+v(gw2_e7_h),V,node
+v(gw2_e7_kd1),V,node
+v(gw2_e7_knb),V,node
+v(gw2_e7_ko1),V,node
+v(gw2_e7_ktail),V,node
+v(gw2_e7_q),V,node
+v(gw2_e7_qb),V,node
+v(gw2_e7_rec),V,node
+v(gw2_e7_rt),V,node
+v(gw2_e7_vm),V,node
+v(gw2_e7_vmd),V,node
+v(gw2_e7_vms),V,node
+v(gw2_e8_h),V,node
+v(gw2_e8_kd1),V,node
+v(gw2_e8_knb),V,node
+v(gw2_e8_ko1),V,node
+v(gw2_e8_ktail),V,node
+v(gw2_e8_q),V,node
+v(gw2_e8_qb),V,node
+v(gw2_e8_rec),V,node
+v(gw2_e8_rt),V,node
+v(gw2_e8_vm),V,node
+v(gw2_e8_vmd),V,node
+v(gw2_e8_vms),V,node
+v(gw2_e9_h),V,node
+v(gw2_e9_kd1),V,node
+v(gw2_e9_knb),V,node
+v(gw2_e9_ko1),V,node
+v(gw2_e9_ktail),V,node
+v(gw2_e9_q),V,node
+v(gw2_e9_qb),V,node
+v(gw2_e9_rec),V,node
+v(gw2_e9_rt),V,node
+v(gw2_e9_vm),V,node
+v(gw2_e9_vmd),V,node
+v(gw2_e9_vms),V,node
+v(gw2_gb),V,node
+v(gw2_op_ad),V,node
+v(gw2_op_adn),V,node
+v(gw2_op_an),V,node
+v(gw2_op_aq),V,node
+v(gw2_op_aqb),V,node
+v(gw2_op_at),V,node
+v(gw2_op_p),V,node
+v(gw2_op_pb),V,node
+v(gw2_op_tt),V,node
+v(gw3_and_a0_nb),V,node
+v(gw3_and_a1_nb),V,node
+v(gw3_and_a2_nb),V,node
+v(gw3_and_a3_nb),V,node
+v(gw3_and_a4_nb),V,node
+v(gw3_and_a5_nb),V,node
+v(gw3_and_a6_nb),V,node
+v(gw3_and_a7_nb),V,node
+v(gw3_and_a8_nb),V,node
+v(gw3_and_g0),V,node
+v(gw3_and_g1),V,node
+v(gw3_and_g2),V,node
+v(gw3_and_g3),V,node
+v(gw3_and_g4),V,node
+v(gw3_and_g5),V,node
+v(gw3_and_g6),V,node
+v(gw3_and_g7),V,node
+v(gw3_and_g8),V,node
+v(gw3_b1),V,node
+v(gw3_b10),V,node
+v(gw3_b10_n),V,node
+v(gw3_b10_q),V,node
+v(gw3_b10_t),V,node
+v(gw3_b1_n),V,node
+v(gw3_b1_q),V,node
+v(gw3_b1_t),V,node
+v(gw3_b2),V,node
+v(gw3_b2_n),V,node
+v(gw3_b2_q),V,node
+v(gw3_b2_t),V,node
+v(gw3_b3),V,node
+v(gw3_b3_n),V,node
+v(gw3_b3_q),V,node
+v(gw3_b3_t),V,node
+v(gw3_b4),V,node
+v(gw3_b4_n),V,node
+v(gw3_b4_q),V,node
+v(gw3_b4_t),V,node
+v(gw3_b5),V,node
+v(gw3_b5_n),V,node
+v(gw3_b5_q),V,node
+v(gw3_b5_t),V,node
+v(gw3_b6),V,node
+v(gw3_b6_n),V,node
+v(gw3_b6_q),V,node
+v(gw3_b6_t),V,node
+v(gw3_b7),V,node
+v(gw3_b7_n),V,node
+v(gw3_b7_q),V,node
+v(gw3_b7_t),V,node
+v(gw3_b8),V,node
+v(gw3_b8_n),V,node
+v(gw3_b8_q),V,node
+v(gw3_b8_t),V,node
+v(gw3_b9),V,node
+v(gw3_b9_n),V,node
+v(gw3_b9_q),V,node
+v(gw3_b9_t),V,node
+v(gw3_cin_cg),V,node
+v(gw3_cin_ena),V,node
+v(gw3_cin_local_p),V,node
+v(gw3_col_h),V,node
+v(gw3_col_kd1),V,node
+v(gw3_col_knb),V,node
+v(gw3_col_ko1),V,node
+v(gw3_col_ktail),V,node
+v(gw3_col_q),V,node
+v(gw3_col_qb),V,node
+v(gw3_col_rec),V,node
+v(gw3_col_rt),V,node
+v(gw3_col_vm),V,node
+v(gw3_col_vmd),V,node
+v(gw3_col_vms),V,node
+v(gw3_e10_h),V,node
+v(gw3_e10_kd1),V,node
+v(gw3_e10_knb),V,node
+v(gw3_e10_ko1),V,node
+v(gw3_e10_ktail),V,node
+v(gw3_e10_q),V,node
+v(gw3_e10_qb),V,node
+v(gw3_e10_rec),V,node
+v(gw3_e10_rt),V,node
+v(gw3_e10_vm),V,node
+v(gw3_e10_vmd),V,node
+v(gw3_e10_vms),V,node
+v(gw3_e1_h),V,node
+v(gw3_e1_kd1),V,node
+v(gw3_e1_knb),V,node
+v(gw3_e1_ko1),V,node
+v(gw3_e1_ktail),V,node
+v(gw3_e1_q),V,node
+v(gw3_e1_qb),V,node
+v(gw3_e1_rec),V,node
+v(gw3_e1_rt),V,node
+v(gw3_e1_vm),V,node
+v(gw3_e1_vmd),V,node
+v(gw3_e1_vms),V,node
+v(gw3_e2_h),V,node
+v(gw3_e2_kd1),V,node
+v(gw3_e2_knb),V,node
+v(gw3_e2_ko1),V,node
+v(gw3_e2_ktail),V,node
+v(gw3_e2_q),V,node
+v(gw3_e2_qb),V,node
+v(gw3_e2_rec),V,node
+v(gw3_e2_rt),V,node
+v(gw3_e2_vm),V,node
+v(gw3_e2_vmd),V,node
+v(gw3_e2_vms),V,node
+v(gw3_e3_h),V,node
+v(gw3_e3_kd1),V,node
+v(gw3_e3_knb),V,node
+v(gw3_e3_ko1),V,node
+v(gw3_e3_ktail),V,node
+v(gw3_e3_q),V,node
+v(gw3_e3_qb),V,node
+v(gw3_e3_rec),V,node
+v(gw3_e3_rt),V,node
+v(gw3_e3_vm),V,node
+v(gw3_e3_vmd),V,node
+v(gw3_e3_vms),V,node
+v(gw3_e4_h),V,node
+v(gw3_e4_kd1),V,node
+v(gw3_e4_knb),V,node
+v(gw3_e4_ko1),V,node
+v(gw3_e4_ktail),V,node
+v(gw3_e4_q),V,node
+v(gw3_e4_qb),V,node
+v(gw3_e4_rec),V,node
+v(gw3_e4_rt),V,node
+v(gw3_e4_vm),V,node
+v(gw3_e4_vmd),V,node
+v(gw3_e4_vms),V,node
+v(gw3_e5_h),V,node
+v(gw3_e5_kd1),V,node
+v(gw3_e5_knb),V,node
+v(gw3_e5_ko1),V,node
+v(gw3_e5_ktail),V,node
+v(gw3_e5_q),V,node
+v(gw3_e5_qb),V,node
+v(gw3_e5_rec),V,node
+v(gw3_e5_rt),V,node
+v(gw3_e5_vm),V,node
+v(gw3_e5_vmd),V,node
+v(gw3_e5_vms),V,node
+v(gw3_e6_h),V,node
+v(gw3_e6_kd1),V,node
+v(gw3_e6_knb),V,node
+v(gw3_e6_ko1),V,node
+v(gw3_e6_ktail),V,node
+v(gw3_e6_q),V,node
+v(gw3_e6_qb),V,node
+v(gw3_e6_rec),V,node
+v(gw3_e6_rt),V,node
+v(gw3_e6_vm),V,node
+v(gw3_e6_vmd),V,node
+v(gw3_e6_vms),V,node
+v(gw3_e7_h),V,node
+v(gw3_e7_kd1),V,node
+v(gw3_e7_knb),V,node
+v(gw3_e7_ko1),V,node
+v(gw3_e7_ktail),V,node
+v(gw3_e7_q),V,node
+v(gw3_e7_qb),V,node
+v(gw3_e7_rec),V,node
+v(gw3_e7_rt),V,node
+v(gw3_e7_vm),V,node
+v(gw3_e7_vmd),V,node
+v(gw3_e7_vms),V,node
+v(gw3_e8_h),V,node
+v(gw3_e8_kd1),V,node
+v(gw3_e8_knb),V,node
+v(gw3_e8_ko1),V,node
+v(gw3_e8_ktail),V,node
+v(gw3_e8_q),V,node
+v(gw3_e8_qb),V,node
+v(gw3_e8_rec),V,node
+v(gw3_e8_rt),V,node
+v(gw3_e8_vm),V,node
+v(gw3_e8_vmd),V,node
+v(gw3_e8_vms),V,node
+v(gw3_e9_h),V,node
+v(gw3_e9_kd1),V,node
+v(gw3_e9_knb),V,node
+v(gw3_e9_ko1),V,node
+v(gw3_e9_ktail),V,node
+v(gw3_e9_q),V,node
+v(gw3_e9_qb),V,node
+v(gw3_e9_rec),V,node
+v(gw3_e9_rt),V,node
+v(gw3_e9_vm),V,node
+v(gw3_e9_vmd),V,node
+v(gw3_e9_vms),V,node
+v(gw3_gb),V,node
+v(gw3_op_ad),V,node
+v(gw3_op_adn),V,node
+v(gw3_op_an),V,node
+v(gw3_op_aq),V,node
+v(gw3_op_aqb),V,node
+v(gw3_op_at),V,node
+v(gw3_op_p),V,node
+v(gw3_op_pb),V,node
+v(gw3_op_tt),V,node
+v(hsw1_h1),V,node
+v(hsw1_sd),V,node
+v(hsw2_h1),V,node
+v(hsw2_sd),V,node
+v(hsw3_h1),V,node
+v(hsw3_sd),V,node
+v(hw1),V,node
+v(hw2),V,node
+v(hw3),V,node
+v(ilim_n),V,node
+v(ilimp_n),V,node
+v(iref_n),V,node
+v(irefp_n),V,node
+v(istep_n),V,node
+v(load_neg),V,node
+v(load_pos),V,node
+v(por_hold),V,node
+v(por_ok),V,node
+v(porc),V,node
+v(porx),V,node
+v(s1_anb),V,node
+v(s1_atl),V,node
+v(s1_da),V,node
+v(s1_db),V,node
+v(s1_m),V,node
+v(s1_s),V,node
+v(s1_te),V,node
+v(s1_tea),V,node
+v(s1_th),V,node
+v(s1_tl),V,node
+v(s1_tn),V,node
+v(s1_tp),V,node
+v(s1_ya),V,node
+v(s1_yb),V,node
+v(s1_za),V,node
+v(s1_zb),V,node
+v(s2_anb),V,node
+v(s2_atl),V,node
+v(s2_da),V,node
+v(s2_db),V,node
+v(s2_m),V,node
+v(s2_s),V,node
+v(s2_te),V,node
+v(s2_tea),V,node
+v(s2_th),V,node
+v(s2_tl),V,node
+v(s2_tn),V,node
+v(s2_tp),V,node
+v(s2_ya),V,node
+v(s2_yb),V,node
+v(s2_za),V,node
+v(s2_zb),V,node
+v(s3_anb),V,node
+v(s3_atl),V,node
+v(s3_da),V,node
+v(s3_db),V,node
+v(s3_m),V,node
+v(s3_s),V,node
+v(s3_te),V,node
+v(s3_tea),V,node
+v(s3_th),V,node
+v(s3_tl),V,node
+v(s3_tn),V,node
+v(s3_tp),V,node
+v(s3_ya),V,node
+v(s3_yb),V,node
+v(s3_za),V,node
+v(s3_zb),V,node
+v(sgw12f_h),V,node
+v(sgw12f_kd1),V,node
+v(sgw12f_knb),V,node
+v(sgw12f_ko1),V,node
+v(sgw12f_ktail),V,node
+v(sgw12f_op_ad),V,node
+v(sgw12f_op_adn),V,node
+v(sgw12f_op_an),V,node
+v(sgw12f_op_aq),V,node
+v(sgw12f_op_aqb),V,node
+v(sgw12f_op_at),V,node
+v(sgw12f_op_p),V,node
+v(sgw12f_op_pb),V,node
+v(sgw12f_op_tt),V,node
+v(sgw12f_ota_d1),V,node
+v(sgw12f_ota_nb),V,node
+v(sgw12f_ota_tail),V,node
+v(sgw12f_q),V,node
+v(sgw12f_qb),V,node
+v(sgw12f_rec),V,node
+v(sgw12f_rt),V,node
+v(sgw12f_vm),V,node
+v(sgw12f_vmd),V,node
+v(sgw12f_vms),V,node
+v(sgw12r_h),V,node
+v(sgw12r_kd1),V,node
+v(sgw12r_knb),V,node
+v(sgw12r_ko1),V,node
+v(sgw12r_ktail),V,node
+v(sgw12r_op_ad),V,node
+v(sgw12r_op_adn),V,node
+v(sgw12r_op_an),V,node
+v(sgw12r_op_aq),V,node
+v(sgw12r_op_aqb),V,node
+v(sgw12r_op_at),V,node
+v(sgw12r_op_p),V,node
+v(sgw12r_op_pb),V,node
+v(sgw12r_op_tt),V,node
+v(sgw12r_ota_d1),V,node
+v(sgw12r_ota_nb),V,node
+v(sgw12r_ota_tail),V,node
+v(sgw12r_q),V,node
+v(sgw12r_qb),V,node
+v(sgw12r_rec),V,node
+v(sgw12r_rt),V,node
+v(sgw12r_vm),V,node
+v(sgw12r_vmd),V,node
+v(sgw12r_vms),V,node
+v(sgw23f_h),V,node
+v(sgw23f_kd1),V,node
+v(sgw23f_knb),V,node
+v(sgw23f_ko1),V,node
+v(sgw23f_ktail),V,node
+v(sgw23f_op_ad),V,node
+v(sgw23f_op_adn),V,node
+v(sgw23f_op_an),V,node
+v(sgw23f_op_aq),V,node
+v(sgw23f_op_aqb),V,node
+v(sgw23f_op_at),V,node
+v(sgw23f_op_p),V,node
+v(sgw23f_op_pb),V,node
+v(sgw23f_op_tt),V,node
+v(sgw23f_ota_d1),V,node
+v(sgw23f_ota_nb),V,node
+v(sgw23f_ota_tail),V,node
+v(sgw23f_q),V,node
+v(sgw23f_qb),V,node
+v(sgw23f_rec),V,node
+v(sgw23f_rt),V,node
+v(sgw23f_vm),V,node
+v(sgw23f_vmd),V,node
+v(sgw23f_vms),V,node
+v(sgw23r_h),V,node
+v(sgw23r_kd1),V,node
+v(sgw23r_knb),V,node
+v(sgw23r_ko1),V,node
+v(sgw23r_ktail),V,node
+v(sgw23r_op_ad),V,node
+v(sgw23r_op_adn),V,node
+v(sgw23r_op_an),V,node
+v(sgw23r_op_aq),V,node
+v(sgw23r_op_aqb),V,node
+v(sgw23r_op_at),V,node
+v(sgw23r_op_p),V,node
+v(sgw23r_op_pb),V,node
+v(sgw23r_op_tt),V,node
+v(sgw23r_ota_d1),V,node
+v(sgw23r_ota_nb),V,node
+v(sgw23r_ota_tail),V,node
+v(sgw23r_q),V,node
+v(sgw23r_qb),V,node
+v(sgw23r_rec),V,node
+v(sgw23r_rt),V,node
+v(sgw23r_vm),V,node
+v(sgw23r_vmd),V,node
+v(sgw23r_vms),V,node
+v(spw1),V,node
+v(spw2),V,node
+v(spw3),V,node
+v(spwi1_cg),V,node
+v(spwi1_ena),V,node
+v(spwi1_local_p),V,node
+v(spwi2_cg),V,node
+v(spwi2_ena),V,node
+v(spwi2_local_p),V,node
+v(spwi3_cg),V,node
+v(spwi3_ena),V,node
+v(spwi3_local_p),V,node
+v(spws12),V,node
+v(spws23),V,node
+v(thw12f_h),V,node
+v(thw12f_kd1),V,node
+v(thw12f_knb),V,node
+v(thw12f_ko1),V,node
+v(thw12f_ktail),V,node
+v(thw12f_mi),V,node
+v(thw12f_op_ad),V,node
+v(thw12f_op_adn),V,node
+v(thw12f_op_an),V,node
+v(thw12f_op_aq),V,node
+v(thw12f_op_aqb),V,node
+v(thw12f_op_at),V,node
+v(thw12f_op_p),V,node
+v(thw12f_op_pb),V,node
+v(thw12f_op_tt),V,node
+v(thw12f_q),V,node
+v(thw12f_qb),V,node
+v(thw12f_rec),V,node
+v(thw12f_rt),V,node
+v(thw12f_st_x),V,node
+v(thw12f_vm),V,node
+v(thw12f_vmd),V,node
+v(thw12f_vms),V,node
+v(thw12r_h),V,node
+v(thw12r_kd1),V,node
+v(thw12r_knb),V,node
+v(thw12r_ko1),V,node
+v(thw12r_ktail),V,node
+v(thw12r_mi),V,node
+v(thw12r_op_ad),V,node
+v(thw12r_op_adn),V,node
+v(thw12r_op_an),V,node
+v(thw12r_op_aq),V,node
+v(thw12r_op_aqb),V,node
+v(thw12r_op_at),V,node
+v(thw12r_op_p),V,node
+v(thw12r_op_pb),V,node
+v(thw12r_op_tt),V,node
+v(thw12r_q),V,node
+v(thw12r_qb),V,node
+v(thw12r_rec),V,node
+v(thw12r_rt),V,node
+v(thw12r_st_x),V,node
+v(thw12r_vm),V,node
+v(thw12r_vmd),V,node
+v(thw12r_vms),V,node
+v(thw23f_h),V,node
+v(thw23f_kd1),V,node
+v(thw23f_knb),V,node
+v(thw23f_ko1),V,node
+v(thw23f_ktail),V,node
+v(thw23f_mi),V,node
+v(thw23f_op_ad),V,node
+v(thw23f_op_adn),V,node
+v(thw23f_op_an),V,node
+v(thw23f_op_aq),V,node
+v(thw23f_op_aqb),V,node
+v(thw23f_op_at),V,node
+v(thw23f_op_p),V,node
+v(thw23f_op_pb),V,node
+v(thw23f_op_tt),V,node
+v(thw23f_q),V,node
+v(thw23f_qb),V,node
+v(thw23f_rec),V,node
+v(thw23f_rt),V,node
+v(thw23f_st_x),V,node
+v(thw23f_vm),V,node
+v(thw23f_vmd),V,node
+v(thw23f_vms),V,node
+v(thw23r_h),V,node
+v(thw23r_kd1),V,node
+v(thw23r_knb),V,node
+v(thw23r_ko1),V,node
+v(thw23r_ktail),V,node
+v(thw23r_mi),V,node
+v(thw23r_op_ad),V,node
+v(thw23r_op_adn),V,node
+v(thw23r_op_an),V,node
+v(thw23r_op_aq),V,node
+v(thw23r_op_aqb),V,node
+v(thw23r_op_at),V,node
+v(thw23r_op_p),V,node
+v(thw23r_op_pb),V,node
+v(thw23r_op_tt),V,node
+v(thw23r_q),V,node
+v(thw23r_qb),V,node
+v(thw23r_rec),V,node
+v(thw23r_rt),V,node
+v(thw23r_st_x),V,node
+v(thw23r_vm),V,node
+v(thw23r_vmd),V,node
+v(thw23r_vms),V,node
+v(vdd),V,node
+v(vmid),V,node
+v(vrest),V,node
+v(vsrc),V,node
+v(vthe),V,node
+v(vthr),V,node
+i(@nagw12f_bias[id]),A,agw12f_local_p cdw12f_op_aqb agw12f_cg vsrc
+i(@nagw12f_cp[id]),A,load_pos agw12f_cg vdd vsrc
+i(@nagw12f_eni_n[id]),A,agw12f_ena cdw12f_op_aqb 0 0
+i(@nagw12f_eni_p[id]),A,agw12f_ena cdw12f_op_aqb vdd vsrc
+i(@nagw12f_off[id]),A,agw12f_cg agw12f_ena vdd vsrc
+i(@nagw12f_refn[id]),A,agw12f_local_p iref_n 0 0
+i(@nagw12f_refp[id]),A,agw12f_local_p agw12f_local_p vdd vsrc
+i(@nagw12r_bias[id]),A,agw12r_local_p cdw12r_op_aqb agw12r_cg vsrc
+i(@nagw12r_cp[id]),A,load_neg agw12r_cg vdd vsrc
+i(@nagw12r_eni_n[id]),A,agw12r_ena cdw12r_op_aqb 0 0
+i(@nagw12r_eni_p[id]),A,agw12r_ena cdw12r_op_aqb vdd vsrc
+i(@nagw12r_off[id]),A,agw12r_cg agw12r_ena vdd vsrc
+i(@nagw12r_refn[id]),A,agw12r_local_p iref_n 0 0
+i(@nagw12r_refp[id]),A,agw12r_local_p agw12r_local_p vdd vsrc
+i(@nagw23f_bias[id]),A,agw23f_local_p cdw23f_op_aqb agw23f_cg vsrc
+i(@nagw23f_cp[id]),A,load_pos agw23f_cg vdd vsrc
+i(@nagw23f_eni_n[id]),A,agw23f_ena cdw23f_op_aqb 0 0
+i(@nagw23f_eni_p[id]),A,agw23f_ena cdw23f_op_aqb vdd vsrc
+i(@nagw23f_off[id]),A,agw23f_cg agw23f_ena vdd vsrc
+i(@nagw23f_refn[id]),A,agw23f_local_p iref_n 0 0
+i(@nagw23f_refp[id]),A,agw23f_local_p agw23f_local_p vdd vsrc
+i(@nagw23r_bias[id]),A,agw23r_local_p cdw23r_op_aqb agw23r_cg vsrc
+i(@nagw23r_cp[id]),A,load_neg agw23r_cg vdd vsrc
+i(@nagw23r_eni_n[id]),A,agw23r_ena cdw23r_op_aqb 0 0
+i(@nagw23r_eni_p[id]),A,agw23r_ena cdw23r_op_aqb vdd vsrc
+i(@nagw23r_off[id]),A,agw23r_cg agw23r_ena vdd vsrc
+i(@nagw23r_refn[id]),A,agw23r_local_p iref_n 0 0
+i(@nagw23r_refp[id]),A,agw23r_local_p agw23r_local_p vdd vsrc
+i(@ncdw12f_cbuf1_n[id]),A,cdw12f_hcb cdw12f_hc 0 0
+i(@ncdw12f_cbuf1_p[id]),A,cdw12f_hcb cdw12f_hc vdd vsrc
+i(@ncdw12f_dis[id]),A,cdw12f_vm cdw12f_q cdw12f_vmd 0
+i(@ncdw12f_hcf_sw[id]),A,cdw12f_hcf_sd sgw12r_op_aqb vdd vsrc
+i(@ncdw12f_hsf_sw[id]),A,cdw12f_hsf_sd sgw12f_op_aqb vdd vsrc
+i(@ncdw12f_kh[id]),A,cdw12f_vm cdw12f_hcg cdw12f_kx 0
+i(@ncdw12f_km1[id]),A,cdw12f_kd1 cdw12f_vm cdw12f_ktail 0
+i(@ncdw12f_km2[id]),A,cdw12f_ko1 cdw12f_h cdw12f_ktail 0
+i(@ncdw12f_kp[id]),A,cdw12f_kx thw12f_op_aq vrest 0
+i(@ncdw12f_op_tsw[id]),A,cdw12f_op_tt cdw12f_qb vdd vsrc
+i(@ncdw12f_porm[id]),A,cdw12f_vm por_hold vrest 0
+i(@ncdw12f_rm_md[id]),A,cdw12f_mi cdw12f_mi vdd vsrc
+i(@ncdw12f_rm_mo[id]),A,cdw12f_vm cdw12f_mi vdd vsrc
+i(@ncdw12f_sh1[id]),A,cdw12f_vm cdw12f_rec cdw12f_vms 0
+i(@ncdw12f_sh2[id]),A,cdw12f_vms cdw12f_qb vrest 0
+i(@ncdw12f_st_mh[id]),A,cdw12f_mi cdw12f_hs cdw12f_st_x 0
+i(@ncdw12f_st_mp[id]),A,cdw12f_st_x thw12f_op_aq 0 0
+i(@ncdw12r_cbuf1_n[id]),A,cdw12r_hcb cdw12r_hc 0 0
+i(@ncdw12r_cbuf1_p[id]),A,cdw12r_hcb cdw12r_hc vdd vsrc
+i(@ncdw12r_dis[id]),A,cdw12r_vm cdw12r_q cdw12r_vmd 0
+i(@ncdw12r_hcf_sw[id]),A,cdw12r_hcf_sd sgw12f_op_aqb vdd vsrc
+i(@ncdw12r_hsf_sw[id]),A,cdw12r_hsf_sd sgw12r_op_aqb vdd vsrc
+i(@ncdw12r_kh[id]),A,cdw12r_vm cdw12r_hcg cdw12r_kx 0
+i(@ncdw12r_km1[id]),A,cdw12r_kd1 cdw12r_vm cdw12r_ktail 0
+i(@ncdw12r_km2[id]),A,cdw12r_ko1 cdw12r_h cdw12r_ktail 0
+i(@ncdw12r_kp[id]),A,cdw12r_kx thw12r_op_aq vrest 0
+i(@ncdw12r_op_tsw[id]),A,cdw12r_op_tt cdw12r_qb vdd vsrc
+i(@ncdw12r_porm[id]),A,cdw12r_vm por_hold vrest 0
+i(@ncdw12r_rm_md[id]),A,cdw12r_mi cdw12r_mi vdd vsrc
+i(@ncdw12r_rm_mo[id]),A,cdw12r_vm cdw12r_mi vdd vsrc
+i(@ncdw12r_sh1[id]),A,cdw12r_vm cdw12r_rec cdw12r_vms 0
+i(@ncdw12r_sh2[id]),A,cdw12r_vms cdw12r_qb vrest 0
+i(@ncdw12r_st_mh[id]),A,cdw12r_mi cdw12r_hs cdw12r_st_x 0
+i(@ncdw12r_st_mp[id]),A,cdw12r_st_x thw12r_op_aq 0 0
+i(@ncdw23f_cbuf1_n[id]),A,cdw23f_hcb cdw23f_hc 0 0
+i(@ncdw23f_cbuf1_p[id]),A,cdw23f_hcb cdw23f_hc vdd vsrc
+i(@ncdw23f_dis[id]),A,cdw23f_vm cdw23f_q cdw23f_vmd 0
+i(@ncdw23f_hcf_sw[id]),A,cdw23f_hcf_sd sgw23r_op_aqb vdd vsrc
+i(@ncdw23f_hsf_sw[id]),A,cdw23f_hsf_sd sgw23f_op_aqb vdd vsrc
+i(@ncdw23f_kh[id]),A,cdw23f_vm cdw23f_hcg cdw23f_kx 0
+i(@ncdw23f_km1[id]),A,cdw23f_kd1 cdw23f_vm cdw23f_ktail 0
+i(@ncdw23f_km2[id]),A,cdw23f_ko1 cdw23f_h cdw23f_ktail 0
+i(@ncdw23f_kp[id]),A,cdw23f_kx thw23f_op_aq vrest 0
+i(@ncdw23f_op_tsw[id]),A,cdw23f_op_tt cdw23f_qb vdd vsrc
+i(@ncdw23f_porm[id]),A,cdw23f_vm por_hold vrest 0
+i(@ncdw23f_rm_md[id]),A,cdw23f_mi cdw23f_mi vdd vsrc
+i(@ncdw23f_rm_mo[id]),A,cdw23f_vm cdw23f_mi vdd vsrc
+i(@ncdw23f_sh1[id]),A,cdw23f_vm cdw23f_rec cdw23f_vms 0
+i(@ncdw23f_sh2[id]),A,cdw23f_vms cdw23f_qb vrest 0
+i(@ncdw23f_st_mh[id]),A,cdw23f_mi cdw23f_hs cdw23f_st_x 0
+i(@ncdw23f_st_mp[id]),A,cdw23f_st_x thw23f_op_aq 0 0
+i(@ncdw23r_cbuf1_n[id]),A,cdw23r_hcb cdw23r_hc 0 0
+i(@ncdw23r_cbuf1_p[id]),A,cdw23r_hcb cdw23r_hc vdd vsrc
+i(@ncdw23r_dis[id]),A,cdw23r_vm cdw23r_q cdw23r_vmd 0
+i(@ncdw23r_hcf_sw[id]),A,cdw23r_hcf_sd sgw23f_op_aqb vdd vsrc
+i(@ncdw23r_hsf_sw[id]),A,cdw23r_hsf_sd sgw23r_op_aqb vdd vsrc
+i(@ncdw23r_kh[id]),A,cdw23r_vm cdw23r_hcg cdw23r_kx 0
+i(@ncdw23r_km1[id]),A,cdw23r_kd1 cdw23r_vm cdw23r_ktail 0
+i(@ncdw23r_km2[id]),A,cdw23r_ko1 cdw23r_h cdw23r_ktail 0
+i(@ncdw23r_kp[id]),A,cdw23r_kx thw23r_op_aq vrest 0
+i(@ncdw23r_op_tsw[id]),A,cdw23r_op_tt cdw23r_qb vdd vsrc
+i(@ncdw23r_porm[id]),A,cdw23r_vm por_hold vrest 0
+i(@ncdw23r_rm_md[id]),A,cdw23r_mi cdw23r_mi vdd vsrc
+i(@ncdw23r_rm_mo[id]),A,cdw23r_vm cdw23r_mi vdd vsrc
+i(@ncdw23r_sh1[id]),A,cdw23r_vm cdw23r_rec cdw23r_vms 0
+i(@ncdw23r_sh2[id]),A,cdw23r_vms cdw23r_qb vrest 0
+i(@ncdw23r_st_mh[id]),A,cdw23r_mi cdw23r_hs cdw23r_st_x 0
+i(@ncdw23r_st_mp[id]),A,cdw23r_st_x thw23r_op_aq 0 0
+i(@ngw1_cin_cp[id]),A,gw1_col_vm gw1_cin_cg vdd vsrc
+i(@ngw1_col_dis[id]),A,gw1_col_vm gw1_col_q gw1_col_vmd 0
+i(@ngw1_col_porm[id]),A,gw1_col_vm por_hold vrest 0
+i(@ngw1_col_sh1[id]),A,gw1_col_vm gw1_col_rec gw1_col_vms 0
+i(@ngw1_col_sh2[id]),A,gw1_col_vms gw1_col_qb vrest 0
+i(@ngw1_op_tsw[id]),A,gw1_op_tt gw1_col_qb vdd vsrc
+i(@ngw2_cin_cp[id]),A,gw2_col_vm gw2_cin_cg vdd vsrc
+i(@ngw2_col_dis[id]),A,gw2_col_vm gw2_col_q gw2_col_vmd 0
+i(@ngw2_col_porm[id]),A,gw2_col_vm por_hold vrest 0
+i(@ngw2_col_sh1[id]),A,gw2_col_vm gw2_col_rec gw2_col_vms 0
+i(@ngw2_col_sh2[id]),A,gw2_col_vms gw2_col_qb vrest 0
+i(@ngw2_op_tsw[id]),A,gw2_op_tt gw2_col_qb vdd vsrc
+i(@ngw3_cin_cp[id]),A,gw3_col_vm gw3_cin_cg vdd vsrc
+i(@ngw3_col_dis[id]),A,gw3_col_vm gw3_col_q gw3_col_vmd 0
+i(@ngw3_col_porm[id]),A,gw3_col_vm por_hold vrest 0
+i(@ngw3_col_sh1[id]),A,gw3_col_vm gw3_col_rec gw3_col_vms 0
+i(@ngw3_col_sh2[id]),A,gw3_col_vms gw3_col_qb vrest 0
+i(@ngw3_op_tsw[id]),A,gw3_op_tt gw3_col_qb vdd vsrc
+i(@nhsw1_sw[id]),A,hsw1_sd gw1_col_qb vdd vsrc
+i(@nhsw2_sw[id]),A,hsw2_sd gw2_col_qb vdd vsrc
+i(@nhsw3_sw[id]),A,hsw3_sd gw3_col_qb vdd vsrc
+i(@ns1_am1[id]),A,s1_da s1_s s1_atl 0
+i(@ns1_am2[id]),A,s1_db s1_m s1_atl 0
+i(@ns1_ta[id]),A,s1_ya s1_db s1_tl 0
+i(@ns1_tb[id]),A,s1_yb s1_da s1_tl 0
+i(@ns2_am1[id]),A,s2_da s2_s s2_atl 0
+i(@ns2_am2[id]),A,s2_db s2_m s2_atl 0
+i(@ns2_ta[id]),A,s2_ya s2_db s2_tl 0
+i(@ns2_tb[id]),A,s2_yb s2_da s2_tl 0
+i(@ns3_am1[id]),A,s3_da s3_s s3_atl 0
+i(@ns3_am2[id]),A,s3_db s3_m s3_atl 0
+i(@ns3_ta[id]),A,s3_ya s3_db s3_tl 0
+i(@ns3_tb[id]),A,s3_yb s3_da s3_tl 0
+i(@nsgw12f_dis[id]),A,sgw12f_vm sgw12f_q sgw12f_vmd 0
+i(@nsgw12f_km1[id]),A,sgw12f_kd1 sgw12f_vm sgw12f_ktail 0
+i(@nsgw12f_km2[id]),A,sgw12f_ko1 sgw12f_h sgw12f_ktail 0
+i(@nsgw12f_op_tsw[id]),A,sgw12f_op_tt sgw12f_qb vdd vsrc
+i(@nsgw12f_ota_m1[id]),A,sgw12f_ota_d1 spw1 sgw12f_ota_tail 0
+i(@nsgw12f_ota_m2[id]),A,sgw12f_vm spws12 sgw12f_ota_tail 0
+i(@nsgw12f_ota_m3[id]),A,sgw12f_ota_d1 sgw12f_ota_d1 vdd vsrc
+i(@nsgw12f_ota_m4[id]),A,sgw12f_vm sgw12f_ota_d1 vdd vsrc
+i(@nsgw12f_porm[id]),A,sgw12f_vm por_hold vrest 0
+i(@nsgw12f_sh1[id]),A,sgw12f_vm sgw12f_rec sgw12f_vms 0
+i(@nsgw12f_sh2[id]),A,sgw12f_vms sgw12f_qb vrest 0
+i(@nsgw12r_dis[id]),A,sgw12r_vm sgw12r_q sgw12r_vmd 0
+i(@nsgw12r_km1[id]),A,sgw12r_kd1 sgw12r_vm sgw12r_ktail 0
+i(@nsgw12r_km2[id]),A,sgw12r_ko1 sgw12r_h sgw12r_ktail 0
+i(@nsgw12r_op_tsw[id]),A,sgw12r_op_tt sgw12r_qb vdd vsrc
+i(@nsgw12r_ota_m1[id]),A,sgw12r_ota_d1 spws12 sgw12r_ota_tail 0
+i(@nsgw12r_ota_m2[id]),A,sgw12r_vm spw1 sgw12r_ota_tail 0
+i(@nsgw12r_ota_m3[id]),A,sgw12r_ota_d1 sgw12r_ota_d1 vdd vsrc
+i(@nsgw12r_ota_m4[id]),A,sgw12r_vm sgw12r_ota_d1 vdd vsrc
+i(@nsgw12r_porm[id]),A,sgw12r_vm por_hold vrest 0
+i(@nsgw12r_sh1[id]),A,sgw12r_vm sgw12r_rec sgw12r_vms 0
+i(@nsgw12r_sh2[id]),A,sgw12r_vms sgw12r_qb vrest 0
+i(@nsgw23f_dis[id]),A,sgw23f_vm sgw23f_q sgw23f_vmd 0
+i(@nsgw23f_km1[id]),A,sgw23f_kd1 sgw23f_vm sgw23f_ktail 0
+i(@nsgw23f_km2[id]),A,sgw23f_ko1 sgw23f_h sgw23f_ktail 0
+i(@nsgw23f_op_tsw[id]),A,sgw23f_op_tt sgw23f_qb vdd vsrc
+i(@nsgw23f_ota_m1[id]),A,sgw23f_ota_d1 spw2 sgw23f_ota_tail 0
+i(@nsgw23f_ota_m2[id]),A,sgw23f_vm spws23 sgw23f_ota_tail 0
+i(@nsgw23f_ota_m3[id]),A,sgw23f_ota_d1 sgw23f_ota_d1 vdd vsrc
+i(@nsgw23f_ota_m4[id]),A,sgw23f_vm sgw23f_ota_d1 vdd vsrc
+i(@nsgw23f_porm[id]),A,sgw23f_vm por_hold vrest 0
+i(@nsgw23f_sh1[id]),A,sgw23f_vm sgw23f_rec sgw23f_vms 0
+i(@nsgw23f_sh2[id]),A,sgw23f_vms sgw23f_qb vrest 0
+i(@nsgw23r_dis[id]),A,sgw23r_vm sgw23r_q sgw23r_vmd 0
+i(@nsgw23r_km1[id]),A,sgw23r_kd1 sgw23r_vm sgw23r_ktail 0
+i(@nsgw23r_km2[id]),A,sgw23r_ko1 sgw23r_h sgw23r_ktail 0
+i(@nsgw23r_op_tsw[id]),A,sgw23r_op_tt sgw23r_qb vdd vsrc
+i(@nsgw23r_ota_m1[id]),A,sgw23r_ota_d1 spws23 sgw23r_ota_tail 0
+i(@nsgw23r_ota_m2[id]),A,sgw23r_vm spw2 sgw23r_ota_tail 0
+i(@nsgw23r_ota_m3[id]),A,sgw23r_ota_d1 sgw23r_ota_d1 vdd vsrc
+i(@nsgw23r_ota_m4[id]),A,sgw23r_vm sgw23r_ota_d1 vdd vsrc
+i(@nsgw23r_porm[id]),A,sgw23r_vm por_hold vrest 0
+i(@nsgw23r_sh1[id]),A,sgw23r_vm sgw23r_rec sgw23r_vms 0
+i(@nsgw23r_sh2[id]),A,sgw23r_vms sgw23r_qb vrest 0
+i(@nspwi1_bias[id]),A,spwi1_local_p gw1_op_aqb spwi1_cg vsrc
+i(@nspwi1_cp[id]),A,spw1 spwi1_cg vdd vsrc
+i(@nspwi1_eni_n[id]),A,spwi1_ena gw1_op_aqb 0 0
+i(@nspwi1_eni_p[id]),A,spwi1_ena gw1_op_aqb vdd vsrc
+i(@nspwi1_off[id]),A,spwi1_cg spwi1_ena vdd vsrc
+i(@nspwi1_refn[id]),A,spwi1_local_p iref_n 0 0
+i(@nspwi1_refp[id]),A,spwi1_local_p spwi1_local_p vdd vsrc
+i(@nspwi2_bias[id]),A,spwi2_local_p gw2_op_aqb spwi2_cg vsrc
+i(@nspwi2_cp[id]),A,spw2 spwi2_cg vdd vsrc
+i(@nspwi2_eni_n[id]),A,spwi2_ena gw2_op_aqb 0 0
+i(@nspwi2_eni_p[id]),A,spwi2_ena gw2_op_aqb vdd vsrc
+i(@nspwi2_off[id]),A,spwi2_cg spwi2_ena vdd vsrc
+i(@nspwi2_refn[id]),A,spwi2_local_p iref_n 0 0
+i(@nspwi2_refp[id]),A,spwi2_local_p spwi2_local_p vdd vsrc
+i(@nspwi3_bias[id]),A,spwi3_local_p gw3_op_aqb spwi3_cg vsrc
+i(@nspwi3_cp[id]),A,spw3 spwi3_cg vdd vsrc
+i(@nspwi3_eni_n[id]),A,spwi3_ena gw3_op_aqb 0 0
+i(@nspwi3_eni_p[id]),A,spwi3_ena gw3_op_aqb vdd vsrc
+i(@nspwi3_off[id]),A,spwi3_cg spwi3_ena vdd vsrc
+i(@nspwi3_refn[id]),A,spwi3_local_p iref_n 0 0
+i(@nspwi3_refp[id]),A,spwi3_local_p spwi3_local_p vdd vsrc
+i(@nthw12f_dis[id]),A,thw12f_vm thw12f_q thw12f_vmd 0
+i(@nthw12f_km1[id]),A,thw12f_kd1 thw12f_vm thw12f_ktail 0
+i(@nthw12f_km2[id]),A,thw12f_ko1 thw12f_h thw12f_ktail 0
+i(@nthw12f_op_tsw[id]),A,thw12f_op_tt thw12f_qb vdd vsrc
+i(@nthw12f_porm[id]),A,thw12f_vm por_hold vrest 0
+i(@nthw12f_rm_md[id]),A,thw12f_mi thw12f_mi vdd vsrc
+i(@nthw12f_rm_mo[id]),A,thw12f_vm thw12f_mi vdd vsrc
+i(@nthw12f_sh1[id]),A,thw12f_vm thw12f_rec thw12f_vms 0
+i(@nthw12f_sh2[id]),A,thw12f_vms thw12f_qb vrest 0
+i(@nthw12f_st_mh[id]),A,thw12f_mi hw1 thw12f_st_x 0
+i(@nthw12f_st_mp[id]),A,thw12f_st_x gw2_op_aq 0 0
+i(@nthw12r_dis[id]),A,thw12r_vm thw12r_q thw12r_vmd 0
+i(@nthw12r_km1[id]),A,thw12r_kd1 thw12r_vm thw12r_ktail 0
+i(@nthw12r_km2[id]),A,thw12r_ko1 thw12r_h thw12r_ktail 0
+i(@nthw12r_op_tsw[id]),A,thw12r_op_tt thw12r_qb vdd vsrc
+i(@nthw12r_porm[id]),A,thw12r_vm por_hold vrest 0
+i(@nthw12r_rm_md[id]),A,thw12r_mi thw12r_mi vdd vsrc
+i(@nthw12r_rm_mo[id]),A,thw12r_vm thw12r_mi vdd vsrc
+i(@nthw12r_sh1[id]),A,thw12r_vm thw12r_rec thw12r_vms 0
+i(@nthw12r_sh2[id]),A,thw12r_vms thw12r_qb vrest 0
+i(@nthw12r_st_mh[id]),A,thw12r_mi hw2 thw12r_st_x 0
+i(@nthw12r_st_mp[id]),A,thw12r_st_x gw1_op_aq 0 0
+i(@nthw23f_dis[id]),A,thw23f_vm thw23f_q thw23f_vmd 0
+i(@nthw23f_km1[id]),A,thw23f_kd1 thw23f_vm thw23f_ktail 0
+i(@nthw23f_km2[id]),A,thw23f_ko1 thw23f_h thw23f_ktail 0
+i(@nthw23f_op_tsw[id]),A,thw23f_op_tt thw23f_qb vdd vsrc
+i(@nthw23f_porm[id]),A,thw23f_vm por_hold vrest 0
+i(@nthw23f_rm_md[id]),A,thw23f_mi thw23f_mi vdd vsrc
+i(@nthw23f_rm_mo[id]),A,thw23f_vm thw23f_mi vdd vsrc
+i(@nthw23f_sh1[id]),A,thw23f_vm thw23f_rec thw23f_vms 0
+i(@nthw23f_sh2[id]),A,thw23f_vms thw23f_qb vrest 0
+i(@nthw23f_st_mh[id]),A,thw23f_mi hw2 thw23f_st_x 0
+i(@nthw23f_st_mp[id]),A,thw23f_st_x gw3_op_aq 0 0
+i(@nthw23r_dis[id]),A,thw23r_vm thw23r_q thw23r_vmd 0
+i(@nthw23r_km1[id]),A,thw23r_kd1 thw23r_vm thw23r_ktail 0
+i(@nthw23r_km2[id]),A,thw23r_ko1 thw23r_h thw23r_ktail 0
+i(@nthw23r_op_tsw[id]),A,thw23r_op_tt thw23r_qb vdd vsrc
+i(@nthw23r_porm[id]),A,thw23r_vm por_hold vrest 0
+i(@nthw23r_rm_md[id]),A,thw23r_mi thw23r_mi vdd vsrc
+i(@nthw23r_rm_mo[id]),A,thw23r_vm thw23r_mi vdd vsrc
+i(@nthw23r_sh1[id]),A,thw23r_vm thw23r_rec thw23r_vms 0
+i(@nthw23r_sh2[id]),A,thw23r_vms thw23r_qb vrest 0
+i(@nthw23r_st_mh[id]),A,thw23r_mi hw3 thw23r_st_x 0
+i(@nthw23r_st_mp[id]),A,thw23r_st_x gw2_op_aq 0 0
+i(vqes1),A,source
+i(vqes2),A,source
+i(vqes3),A,source
+i(vqhs1),A,source
+i(vqhs2),A,source
+i(vqhs3),A,source
+i(vsrc),A,source

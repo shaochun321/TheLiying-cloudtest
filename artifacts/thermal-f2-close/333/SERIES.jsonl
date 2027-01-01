@@ -1,0 +1,5 @@
+{"t": 1798810948.5086164, "state": "SERIAL_ARMED", "case": null, "ordinals": [333], "freeze": "4c5b32ece623e141befdb11f556c239d3691a6ed9ff37d20b2610369352b0cd4", "pid": 1861}
+{"t": 1798810948.5102596, "state": "ADMISSION", "case": "03_local", "ordinal": 333}
+{"t": 1798810948.5116262, "state": "SUPERVISOR", "case": "03_local", "pid": 1862}
+{"t": 1798824238.3554852, "state": "ARCHIVED_AND_SCORED", "case": "03_local", "spatial_pair": "OBSERVED", "overlap": null}
+{"t": 1798824238.3570755, "state": "QUEUE_COMPLETE", "case": null}

@@ -1,0 +1,9 @@
+{"t": 1798780451.1491725, "state": "SERIAL_ARMED", "case": null, "ordinals": [330, 331, 332], "freeze": "f6e9390f52b65e0f7c65f4d0d037488aa58def148c52d4432e107927000c2fd3", "pid": 143417}
+{"t": 1798780451.150569, "state": "ADMISSION", "case": "01_transit", "ordinal": 330}
+{"t": 1798780451.151893, "state": "SUPERVISOR", "case": "01_transit", "pid": 143418}
+{"t": 1798790766.3604245, "state": "ARCHIVED_AND_SCORED", "case": "01_transit", "spatial_pair": "OBSERVED", "overlap": {"widths_s": [3.3249340823668696, 3.33350685319429], "both_s": 0.3703346443571611, "exclusive_s": [2.9545994380097085, 2.963172208837129], "shared_fraction": 0.11123764495057432, "occupancy": "both"}}
+{"t": 1798790766.3647723, "state": "ADMISSION", "case": "02_common", "ordinal": 331}
+{"t": 1798790766.3752, "state": "SUPERVISOR", "case": "02_common", "pid": 144221}
+{"t": 1798796073.498496, "state": "ARCHIVED_AND_SCORED", "case": "02_common", "spatial_pair": "OBSERVED", "overlap": null}
+{"t": 1798796073.5041661, "state": "ADMISSION", "case": "03_local", "ordinal": 332}
+{"t": 1798796073.5086927, "state": "SUPERVISOR", "case": "03_local", "pid": 144622}

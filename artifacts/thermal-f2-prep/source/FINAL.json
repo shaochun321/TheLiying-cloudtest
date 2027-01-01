@@ -1,0 +1,235 @@
+{
+  "native_total": 179,
+  "native_added": 1,
+  "execution": {
+    "returncode": 0,
+    "resource_stop": null,
+    "elapsed_s": 4460.636489311,
+    "last_reference_s": 40.6938
+  },
+  "status": "PASS_WARM_SIGMA_EDGE",
+  "pass": true,
+  "endpoint_s": 40.7,
+  "accepted_rows": 822783,
+  "logic_threshold_V": 1.4975742974917765,
+  "parent_events_s": {
+    "1": [
+      15.605097454522546,
+      16.009834480308314,
+      16.414505302981517,
+      16.818777831335183,
+      17.22291004557065,
+      17.62716977638168,
+      18.03159232664864,
+      18.437040176145338,
+      18.84318448945881,
+      19.250753308245397
+    ],
+    "2": [
+      12.630401509854334,
+      13.03733538926858,
+      13.443949697627042,
+      13.850983897482985,
+      14.257071276060245,
+      14.662800460171711,
+      15.067998331730726,
+      15.473294784407772,
+      15.878327422128322,
+      16.28318942951521
+    ]
+  },
+  "ensemble_counts": {
+    "1": [
+      15,
+      15,
+      14,
+      13,
+      13,
+      12,
+      10,
+      9,
+      7,
+      5
+    ],
+    "2": [
+      15,
+      15,
+      14,
+      13,
+      13,
+      12,
+      10,
+      9,
+      7,
+      5
+    ]
+  },
+  "theta_events_s": {
+    "f": [],
+    "r": [
+      16.418773205525,
+      17.381087566363895
+    ]
+  },
+  "arms": {
+    "full": {
+      "sense_min_V": -0.026474025230979192,
+      "sense_max_V": 0.04190550660201531,
+      "abs_sense_charge_C": 1.1819020899339977e-06,
+      "sigma_s": {
+        "f": [
+          17.99169484088023,
+          18.439759590177975,
+          18.895058617585747,
+          19.353659992123596,
+          19.812492940412824,
+          20.271620657092186,
+          20.731488010516202
+        ],
+        "r": [
+          12.829686401047933,
+          13.387485153376486,
+          13.952198504357499,
+          14.512988185887343,
+          15.072362420737496
+        ]
+      },
+      "cdir_s": {
+        "f": [],
+        "r": [
+          16.516835764385252,
+          16.92435735397062,
+          17.33650849259606,
+          17.756504966443476,
+          18.18888226069015
+        ]
+      },
+      "matched_rail_peak_V": 0.10581022533456452,
+      "opposite_rail_peak_V": 3.328088693521636e-09,
+      "matched_rail_final_V": 3.25577809157096e-09,
+      "opposite_rail_final_V": 3.25577809157096e-09,
+      "load_released": true,
+      "relation_released": true
+    },
+    "open": {
+      "sense_min_V": -1.1830143629154577e-06,
+      "sense_max_V": 1.186040275547029e-06,
+      "abs_sense_charge_C": 1.1875405512361828e-12,
+      "sigma_s": {
+        "f": [],
+        "r": []
+      },
+      "cdir_s": {
+        "f": [],
+        "r": []
+      },
+      "matched_rail_peak_V": 3.328088693521636e-09,
+      "opposite_rail_peak_V": 3.328088693521636e-09,
+      "matched_rail_final_V": 3.25577809157096e-09,
+      "opposite_rail_final_V": 3.25577809157096e-09,
+      "load_released": true,
+      "relation_released": true
+    },
+    "restored": {
+      "sense_min_V": -0.026474025230979192,
+      "sense_max_V": 0.04190550660201531,
+      "abs_sense_charge_C": 1.1819020899339977e-06,
+      "sigma_s": {
+        "f": [
+          17.99169484088023,
+          18.439759590177975,
+          18.895058617585747,
+          19.353659992123596,
+          19.812492940412824,
+          20.271620657092186,
+          20.731488010516202
+        ],
+        "r": [
+          12.829686401047933,
+          13.387485153376486,
+          13.952198504357499,
+          14.512988185887343,
+          15.072362420737496
+        ]
+      },
+      "cdir_s": {
+        "f": [],
+        "r": [
+          16.516835764385252,
+          16.92435735397062,
+          17.33650849259606,
+          17.756504966443476,
+          18.18888226069015
+        ]
+      },
+      "matched_rail_peak_V": 0.10581022533456452,
+      "opposite_rail_peak_V": 3.328088693521636e-09,
+      "matched_rail_final_V": 3.25577809157096e-09,
+      "opposite_rail_final_V": 3.25577809157096e-09,
+      "load_released": true,
+      "relation_released": true
+    },
+    "swap": {
+      "sense_min_V": -0.026474025230976306,
+      "sense_max_V": 0.04190550660200976,
+      "abs_sense_charge_C": 1.181902089933978e-06,
+      "sigma_s": {
+        "f": [
+          12.829686401048612,
+          13.387485153377538,
+          13.952198504359473,
+          14.51298818588991,
+          15.072362420740793
+        ],
+        "r": [
+          17.99169484088038,
+          18.43975959017827,
+          18.895058617586184,
+          19.353659992124232,
+          19.812492940413616,
+          20.27162065709308,
+          20.73148801051714
+        ]
+      },
+      "cdir_s": {
+        "f": [],
+        "r": []
+      },
+      "matched_rail_peak_V": 3.328088693521636e-09,
+      "opposite_rail_peak_V": 3.328088693521636e-09,
+      "matched_rail_final_V": 3.25577809157096e-09,
+      "opposite_rail_final_V": 3.25577809157096e-09,
+      "load_released": true,
+      "relation_released": true
+    }
+  },
+  "checks": {
+    "live_warm_parents_in_reverse_order": true,
+    "reverse_theta_after_both_g0": true,
+    "full_ordered_relationship": true,
+    "full_matching_rail_driven": true,
+    "full_opposite_cdir_and_rail_quiet": true,
+    "full_return_to_rest": true,
+    "restored_ordered_relationship": true,
+    "restored_matching_rail_driven": true,
+    "restored_opposite_cdir_and_rail_quiet": true,
+    "restored_return_to_rest": true,
+    "open_sense_charge_suppressed": true,
+    "open_sigma_and_cdir_quiet": true,
+    "open_both_loads_quiet": true,
+    "restored_signals_match_companion": true,
+    "sense_swap_exchanges_sigma_events": true,
+    "sense_swap_suppresses_matching_cdir": true
+  },
+  "open_abs_sense_charge_fraction": 1.0047706670038124e-06,
+  "restored_max_difference_V": 0.0,
+  "raw": {
+    "raw_path": "/tmp/thermal-g3-sigma-run179-20261130/accepted.raw",
+    "raw_bytes": 552912668,
+    "raw_sha256": "d571b787a1622b5b1c96fba9bea775d6e4085e1eb0615dd6c9bb0238a9264beb",
+    "archive_status": "BYTE_EXACT_RESTORE_VERIFIED",
+    "archive_path": "/tmp/thermal-g3-sigma-run179-20261130/accepted.raw.zst",
+    "archive_bytes": 321530797,
+    "archive_sha256": "8b0a291dd9d4858412d1e21e5a7d862320ccf9bf7fc8b9a6904090e438c6bf0d"
+  }
+}

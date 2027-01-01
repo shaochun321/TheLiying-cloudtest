@@ -1,0 +1,114 @@
+{
+  "cos": false,
+  "local_replay": {
+    "01_transit": {
+      "blocks": 4,
+      "channels": 238,
+      "extra_gets": 8,
+      "extra_gets_by_mode": [
+        8,
+        0,
+        6
+      ],
+      "partial_header": true,
+      "rows": 2321,
+      "score_hashes": {
+        "CLIPS.json": "63bf3bb74e29ad51e27286c702bf8a4d6f4a0f9849c84455c16ca9b4a9aa43c9",
+        "EVENTS.json": "cf1a15477dc951f6b935a684e3477faeca2d57291561c1008a58259689b9ea94",
+        "OPPORTUNITY.json": "bf926f18b45f07d1588502aa532f292a930473d445bca012d778ca8677c3b520",
+        "PAIR.json": "3ea009d18a3f56cb040322f7d8506f11900b6e3319841930409dbb0b9223d19d",
+        "RELATIONS.json": "07281e61653e1e559165630eef11a11f49ae7caaa0658a3866bb30bc5817cea7",
+        "SCORE.json": "961e7958a69e35fe84a10682edcf60067a1bd96f1d8a1529ea2cc7314764097f"
+      },
+      "sha256": "beecf9698b1b69efb47f974b0a2b982c3d591342757befd6728c1a3a7d6472fe",
+      "warm_checked": true
+    },
+    "02_common": {
+      "blocks": 4,
+      "channels": 238,
+      "extra_gets": 8,
+      "extra_gets_by_mode": [
+        8,
+        0,
+        6
+      ],
+      "partial_header": true,
+      "rows": 2321,
+      "score_hashes": {
+        "CLIPS.json": "4d197e15f2a7ed2929b0918e46a7155321638ee85b6c7c986999021aa1c533ff",
+        "EVENTS.json": "67ee7bc893b292b8a49c0b591a8d5e04d6a6cb89d90973466d9ffb1481758748",
+        "OPPORTUNITY.json": "c4d16f70d9541d00fbd6fbdf803aa14032fd2a687cc1d0cffb29eae03e662808",
+        "PAIR.json": "56c87483bc376b6b8e138c23a1bbdd23fd89d891f411f42de553de1cd46030ef",
+        "RELATIONS.json": "13c3e6c89cb692c9c08b96632d59e06533b324ef2b3ab02cc44773c683a9c236",
+        "SCORE.json": "a24c8bc9a8050f950419e90e2f245da1a13306cfcd4488e65ff5735bba520925"
+      },
+      "sha256": "df9c3270f6ab6ff577d2f2e2b931c6555be21714bad9be107646b372072b2def",
+      "warm_checked": true
+    },
+    "03_local": {
+      "blocks": 4,
+      "channels": 238,
+      "extra_gets": 8,
+      "extra_gets_by_mode": [
+        8,
+        0,
+        6
+      ],
+      "partial_header": true,
+      "rows": 2321,
+      "score_hashes": {
+        "CLIPS.json": "55412636afb52b7bf43e6a4a806fd4335e9f75d532b5e008f74c4c3d0c27acce",
+        "EVENTS.json": "552ada1ff60489d4a1227fc3155180d635fc092261f89d5a870ebdd2809c0458",
+        "OPPORTUNITY.json": "91007c8e0dfc4162bc8fb347bcbd0a6df93f7627862b250fe4db18772d5c7f6d",
+        "PAIR.json": "762462844c8073143e6d8a6675cabf938980e9bc7517403a14224a736e6665a4",
+        "RELATIONS.json": "816ec3fdaccbf7ad7d76e3ef0b3508612fdf6f0462c518ea2cdbe17a0b10a014",
+        "SCORE.json": "cd146b7140d576ce6348d8fee3abeec7db4bda474eb1d20ef02ea64168cc818c"
+      },
+      "sha256": "1439d8db9435e4c8d17ecc630019e395776912002a2a2f89445762ffe2ecf91e",
+      "warm_checked": true
+    },
+    "cache_controls": {
+      "corrupt_rejected": true,
+      "pressure_eviction": true,
+      "verified_miss": true,
+      "wrong_case_rejected": true
+    },
+    "gap_integration": "aligned with Vm endpoints",
+    "native_starts": 0,
+    "network": false,
+    "scope": "synthetic parser + local roundtrip only"
+  },
+  "new_starts": 0,
+  "offline_regression": {
+    "errors": 0,
+    "failures": 0,
+    "invocation": "python3 -B tests/check_offline.py",
+    "ran": 69,
+    "skips": 0
+  },
+  "static": {
+    "all_node_observations": 1025,
+    "cards": 3471,
+    "checked_arms": 4,
+    "driven_station_Ks": 21,
+    "keys": 6300,
+    "load_pairs": 1,
+    "local_C_Ks": 0,
+    "nmos_pmos": 1663,
+    "output_drivers": 4,
+    "outside_nominal_geometry": [
+      "ncdw12f_cbuf1_p",
+      "ncdw12f_cbuf1_n",
+      "ncdw12r_cbuf1_p",
+      "ncdw12r_cbuf1_n",
+      "ncdw23f_cbuf1_p",
+      "ncdw23f_cbuf1_n",
+      "ncdw23r_cbuf1_p",
+      "ncdw23r_cbuf1_n"
+    ],
+    "parasitics": 1009,
+    "shared_supply": "vsrc/vdd/vmid/vrest/0",
+    "unmatched_nodes": 0,
+    "verified_station_addresses": 3
+  }
+}

@@ -1,0 +1,5 @@
+arm,origin,destination,theta_storage,theta_arrival,sigma_high,sigma_low,match_low,conflict_low,cdir_read,output_enter,output_hold,output_hold_low,driver,shared_load
+12f,B,A,hw1,gw2_op_aq,spw1,spws12,sgw12f_op_aqb,sgw12r_op_aqb,thw12f_op_aq,cdw12f_op_p,cdw12f_op_aq,cdw12f_op_aqb,nagw12f_cp,load_pos
+12r,A,B,hw2,gw1_op_aq,spws12,spw1,sgw12r_op_aqb,sgw12f_op_aqb,thw12r_op_aq,cdw12r_op_p,cdw12r_op_aq,cdw12r_op_aqb,nagw12r_cp,load_neg
+23f,A,C,hw2,gw3_op_aq,spw2,spws23,sgw23f_op_aqb,sgw23r_op_aqb,thw23f_op_aq,cdw23f_op_p,cdw23f_op_aq,cdw23f_op_aqb,nagw23f_cp,load_pos
+23r,C,A,hw3,gw2_op_aq,spws23,spw2,sgw23r_op_aqb,sgw23f_op_aqb,thw23r_op_aq,cdw23r_op_p,cdw23r_op_aq,cdw23r_op_aqb,nagw23r_cp,load_neg
